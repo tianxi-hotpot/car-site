@@ -1,0 +1,269 @@
+# 照片清單：每行是「車名 | 代號 | 照片」，只要改最後一格。
+# 照片可以填：
+#   Wikimedia Commons 的檔名或網址   例：https://commons.wikimedia.org/wiki/File:Toyota_Prius.jpg
+#   自己放進 img 資料夾的照片         例：img/my-car.jpg
+#   空白                            不放照片，改放車款頁連結
+# 以 ? 開頭的是搜尋條件（搜尋字 ~ 檔名必須符合的規則），由 photos.py 自動找。找不到就留空。
+# 代號裡的 * 代表任意文字，可以一次對應同一車架的多款車。
+
+# 汽車
+Toyota Corolla Cross | toyota-corolla-cross-2026 | 2024 Toyota Corolla Cross HEV Premium Luxury.jpg
+Toyota RAV4 | toyota-rav4-2027 | 2026 Toyota Rav4 XLE Premium in Wind Chill Pearl, front right, 2026-10-27.jpg
+Toyota Yaris Cross | toyota-yaris-cross-2026 | 2024 Toyota Yaris Cross 1.5 G in Greenish Gun Metal, front left.jpg
+Toyota Corolla Altis | toyota-corolla-altis-2026 | Toyota Corolla Altis (E210) white in Taichung 20210214.jpg
+Toyota Vios | toyota-vios-2026 | 2023 Toyota Vios G 01.jpg
+Toyota Camry | toyota-camry-2027 | TOYOTA CAMRY (XV80) China.jpg
+Toyota Crown Sport | toyota-crown-sport-2027 | Toyota CROWN SPORT Z (6AA-AZSH36W-BNXGB) front.jpg
+Toyota Crown Crossover | toyota-crown-crossover-2027 | Toyota CROWN CROSSOVER Z (6AA-AZSH35-AEXGB) front.jpg
+Toyota Corolla Sport | toyota-corolla-sport-2026 | ?Toyota Corolla Sport MZEA12H ZWE219H~corolla sport.*(MZEA12H|ZWE219H)
+Toyota Prius PHEV | toyota-prius-phev-2026 | Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg
+Toyota Urban Cruiser | toyota-urban-2026 | Toyota Urban Cruiser (electric) Auto Zuerich 2025 DSC 3550.jpg
+Toyota bZ | toyota-bz-2026 | 2026 Toyota bZ4X IMG 5806.jpg
+Toyota Sienna | toyota-sienna-2026 | Toyota Sienna Hybrid XL40 black (3).jpg
+Toyota Granvia | toyota-granvia-2026 | ?Toyota GranAce GDH303W~granace.*GDH303
+Toyota Alphard | toyota-alphard-2026 | Toyota ALPHARD Z 2WD (3BA-AGH40W-PFXLK) front.jpg
+Toyota Hilux | toyota-hilux-2026 | 2025 Toyota Hilux Travo Overland Double-Cab 2.8 Plus 4TREX.jpg
+Toyota Land Cruiser | toyota-land-cruiser-2026 | Toyota LAND CRUISER ZX (3DA-GDJ250W-GZZAY) (2).jpg
+Toyota GR86 | toyota-gr86-2026 | Toyota GR86 RZ (3BA-ZN8-A2E8) front.jpg
+Toyota GR Yaris | toyota-gr-yaris-2026 | Toyota GR YARIS RZ High performance (4BA-GXPA16-AGFGZ(H)) front.jpg
+Toyota GR Supra | toyota-gr-supra-2026 | ?Toyota GR Supra DB02 RZ front~supra.*(DB02|DB42|DB06)
+Honda HR-V | honda-hr-v-2026 | Honda HR-V RV4 1.5 RS e-HEV Sand Khaki Pearl - front.jpg
+Honda CR-V | honda-cr-v-2026 | Honda CR-V (6th generation) hybrid DSC 7919.jpg
+Honda Fit | honda-fit-2026 | Honda FIT e-HEV HOME (6AA-GR3) front.jpg
+Honda Civic e:HEV | honda-civic-2027 | Honda CIVIC e-HEV (6AA-FL4) front.jpg
+Honda ZR-V | honda-zr-v-2026 | ?Honda ZR-V RZ4 RZ6 front~zr-v.*(RZ[3-6]|2023|2024)
+Honda Prelude | honda-prelude-2027 | Honda Prelude (6AA-BF1) front.jpg
+Mazda CX-5（第三代） | mazda-cx-5-2026 | Mazda CX-5 G 2WD (5AA-KMYSDP) front.jpg
+Mazda CX-30 | mazda-cx-30-2027 | Mazda CX-30 20S PROACTIVE Touring Selection 2WD (5BA-DMEP) front.jpg
+Mazda Mazda3 四門 | mazda-3-4d-2027 | Mazda3 SEDAN 20S L Package 2WD (5BA-BPFP) left.jpg
+Mazda Mazda3 五門 | mazda-3-5d-2027 | MAZDA3 Fastback 15C front.jpg
+Mazda CX-60 | mazda-cx-60-2027 | 2024 Mazda CX-60 3.3 e-Skyactiv-D AWD MHEV Turbo Sport in Soul Red Crystal, front left, 07-10-2024.jpg
+Mazda CX-90 | mazda-cx-90-2027 | 2024 Mazda CX-90 Mild Hybrid Inline 6 Turbo GS-L AWD in Deep Crystal Blue Mica, Front Left, 09-10-2023.jpg
+Mazda MX-5 | mazda-mx-5-2027 | Mazda ROADSTER RF RS (5BA-NDERC) front.jpg
+Mazda Mazda2 | mazda-2-2026 | MAZDA2 15 BD"ROOKIE DRIVE" (5BA-DJLFS) front.jpg
+Nissan Kicks | nissan-kicks-2026 | Nissan KICKS AUTECH (6AA-P15) front.jpg
+Nissan Sentra | nissan-sentra-2026 | 2024 Nissan Sentra (B18) IMG 3331.jpg
+Nissan X-Trail | nissan-x-trail-2026 | Nissan X-Trail (T33) 1X7A7179.jpg
+Hyundai Tucson L | hyundai-tucson-l-2026 | 23 Hyundai Tucson (NX4, LWB) fl 1.jpg
+Hyundai Venue | hyundai-venue-2026 | 2025 Hyundai Venue Turbo (front), Pakuwon Mall, West Surabaya.jpg
+Hyundai Mufasa | hyundai-mufasa-2026 | 2023 Beijing-Hyundai Mufasa (front).jpg
+Hyundai Custin | hyundai-custin-2026 | ?Hyundai Custin~hyundai cust(in|o)
+Hyundai Inster | hyundai-inster-2026 | Hyundai INSTER Buttercream Yellow Pearl in Hyundai Minato-Mirai HQ Showroom front.jpg
+Hyundai Santa Fe | hyundai-santa-fe-2027 | 2024 Hyundai Santa Fe (MX5) 01.jpg
+Hyundai Palisade | hyundai-palisade-2026 | Hyundai Palisade 2.5T Prestige LX3 Cast Iron Brown Pearl (2).jpg
+Hyundai Staria | hyundai-staria-2027 | Hyundai Staria US4 Shimmering Silver Metallic (1).jpg
+Kia Sportage | kia-sportage-2026 | Kia Sportage Hybrid NQ5 PE 1.6 HEV (1).jpg
+Kia Picanto | kia-picanto-2026 | ?Kia Picanto JA facelift 2024~picanto.*(\(JA.*facelift|2023|2024|2025|III, Facelift 20)
+Kia Stonic | kia-stonic-2026 | 2025 Kia Stonic GT-Line IMG 6270.jpg
+Kia Sorento | kia-sorento-2026 | 2024 Kia Sorento (MQ4) Ditzingen Mobil IMG 9809.jpg
+Kia Carnival | kia-carnival-2027 | 2024 Kia Carnival (KA4) 1.jpg
+Kia EV6 | kia-ev6-2027 | 2025 Kia EV6 GT-Line Auto Zuerich 2024 DSC 6468.jpg
+Kia EV9 | kia-ev9-2027 | 2024 Kia EV9, front 11.15.24.jpg
+Ford Territory | ford-territory-2026 | Ford Territory CX743MCA 1.5 Titanium X Blue Panther 01.jpg
+Ford Kuga | ford-kuga-2026 | 2024 Ford Kuga in Magnetic Grey, front right, 06-05-2025.jpg
+Ford Focus | ford-focus-5d-2026 | Ford Focus Mk IV Facelift Leonberg 2022 1X7A0451.jpg
+Ford Mustang | ford-mustang-2026 | 2024 Ford Mustang GT, Kingsville, Ontario, 2025-06-29.jpg
+Ford Tourneo Connect | ford-tourneo-conect-2026 | Ford Tourneo Connect Active (3rd generation) Auto Zuerich 2021 IMG 0400.jpg
+Mitsubishi Xforce | mitsubishi-xforce-2026 | 2024 Mitsubishi Xforce Ultimate (front).jpg
+Mitsubishi Outlander | mitsubishi-outlander-2026 | 2025 Mitsubishi Outlander PHEV (fourth generation) IMG 3128 (cropped).jpg
+Mitsubishi Zinger | mitsubishi-cmc-zinger-2026 | 
+Foxtron Bria | foxtron-bria-2026 | ?Foxtron Model B Bria~foxtron (model b|bria)
+Foxtron Cavira | foxtron-cavira-2026 | ?Foxtron Cavira~foxtron cavira
+Tesla Model Y | tesla-model-y-2026 | 2025 Tesla Model Y RWD front.jpg
+Tesla Model 3 | tesla-model-3-2026 | Tesla Model 3 'Highland' (2024).jpg
+MG HS | mg-hs-2026 | MG HS PHEV (second generation) Auto Zuerich 2024 DSC 6110.jpg
+MG ZS | mg-zs-2027 | 
+MG G50 Plus | mg-g50-plus-2026 | ?MG G50 Plus~mg g50 plus
+Subaru Forester | subaru-forester-2027 | 2025 Subaru Forester Sport (United States) front view.jpg
+Subaru Crosstrek | subaru-crosstrek-2026 | Subaru CROSSTREK Limited (5AA-GUE) front.jpg
+Subaru E-Outback | subaru-e-outback-2027 | 2026 Subaru Trailseeker (Prototype) at the 2025 NYC Auto Show.jpg
+Subaru WRX | subaru-wrx-2026 | 2022 Subaru WRX front.jpg
+Subaru BRZ | subaru-brz-2027 | Subaru BRZ S (3BA-ZD8) front.jpg
+Suzuki Swift | suzuki-swift-2026 | Suzuki SWIFT HYBRID MZ (5AA-ZCEDS) front.jpg
+Suzuki Jimny | suzuki-jimny-2026 | Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) front.jpg
+Suzuki S-Cross | suzuki-sx4-s-cross-2026 | 2022 Suzuki SX4 S-Cross AllGrip Hybrid 03.jpg
+Suzuki Vitara | suzuki-vitara-2026 | 2024 Suzuki Vitara (4th generation) IMG 1893.jpg
+Suzuki e Vitara | suzuki-e-vitara-2026 | 2025 Suzuki e Vitara front view.jpg
+Volkswagen Golf | volkswagen-golf-2026 | Volkswagen Golf VIII Facelift IMG 8947.jpg
+Volkswagen Polo | volkswagen-polo-2026 | ?Volkswagen Polo VI Facelift~polo.*(vi facelift|vi, facelift|aw.*facelift)
+Volkswagen T-Cross | volkswagen-t-cross-2027 | VW T-Cross Style (Facelift) – f 22022025.jpg
+Volkswagen T-Roc | volkswagen-t-roc-2026 | ?Volkswagen T-Roc 2025 second generation II~t-roc (ii|\(ii|.*second generation|.*2025|.*2026)
+Volkswagen Tiguan | volkswagen-tiguan-2026 | Volkswagen Tiguan III IMG 8394.jpg
+Volkswagen Passat Variant | volkswagen-passat-variant-2026 | Volkswagen Passat Variant B9 1X7A1960.jpg
+Volkswagen ID. Buzz | volkswagen-id-buzz-2026 | 2022 Volkswagen ID. Buzz front view.jpg
+Škoda Octavia | skoda-octavia-2026 | ?Škoda Octavia IV Facelift -Combi~octavia iv (rs |sportline )?facelift(?!.*combi)
+Škoda Octavia Combi | skoda-octavia-combi-2026 | Škoda Octavia IV Combi Facelift IMG 9434.jpg
+Škoda Fabia | skoda-fabia-2027 | ?Škoda Fabia IV~fabia iv
+Škoda Scala | skoda-scala-2027 | Škoda Scala Facelift IMG 8845.jpg
+Škoda Kamiq | skoda-kamiq-2027 | Škoda Kamiq Facelift IMG 8638.jpg
+Škoda Karoq | skoda-karoq-2027 | Skoda Karoq Facelift 1X7A0329.jpg
+Škoda Kodiaq | skoda-kodiaq-2026 | Škoda Kodiaq II IMG 9433.jpg
+Škoda Superb Combi | skoda-superb-combi-2026 | ?Škoda Superb IV Combi~^file:š?s?koda superb iv combi
+Lexus NX | lexus-nx-2026 | Lexus NX 350h (AAZH20,AAZH25) IMG 6346.jpg
+Lexus ES | lexus-es-2026 | ?Lexus ES 2026 350e 300h XZ20~lexus es.*(2026|2025|xz20|350e|500e)
+Lexus LBX | lexus-lbx-2026 | Lexus LBX"Cool" (6AA-MAYH10-AWXMB(C)) front.jpg
+Lexus UX | lexus-ux-2026 | ?Lexus UX 300h MZAH11 MZAH16~lexus ux ?300h
+Lexus RX | lexus-rx-2026 | 2023 Lexus RX 350 (front).jpg
+Lexus RZ | lexus-rz-2026 | ?Lexus RZ 450e XEBM15 front~lexus rz ?[345][05]0e(?!.*prototype)
+Lexus IS | lexus-is-2026 | ?Lexus IS 2026 facelift 300h~lexus is ?[235][05]0h?.*(2026|2025)
+Lexus LM | lexus-lm-2026 | ?Lexus LM 500h TAWH15~lexus lm ?(500h|350h)
+BMW iX3 | bmw-ix3-2027 | BMW iX3 NA5 IMG 6545.jpg
+BMW 3 系列 | bmw-3-series-sedan-2026 | ?BMW G20 LCI~bmw.*g20.*(lci|facelift)
+BMW 1 系列 | bmw-1-series-2026 | ?BMW 1 Series F70~bmw.*f70
+BMW 5 系列 | bmw-5-series-sedan-2026 | BMW G60 520i 1X7A2443.jpg
+BMW 7 系列 / i7 | bmw-7-series-2026 | BMW 7 Series (G70).jpg
+BMW X1 | bmw-x1-2026 | BMW X1 (U11) – f 15122024.jpg
+BMW X3 | bmw-x3-2026 | ?BMW X3 G45~bmw.*(g45|x3.*2024|x3.*2025)
+BMW X5 | bmw-x5-2026 | ?BMW X5 G05 LCI Facelift~bmw(?!.*x5 m).*g05.*(lci|facelift)
+BMW iX1 | bmw-ix1-2026 | 2023-04 BMW iX1 U11 front view.jpg
+BMW i4 | bmw-i4-2026 | ?BMW i4 G26~bmw i4.*(g26|edrive|m50|2022|2024)
+BMW i5 | bmw-i5-2026 | ?BMW i5 G60~bmw i5(?!.*touring)
+Mercedes-Benz GLC | m-benz-glc-2026 | ?Mercedes-Benz X254 GLC~x254(?!.*coup)
+Mercedes-Benz A-Class | m-benz-a-class-2026 | ?Mercedes-Benz W177 facelift~w177.*(facelift|mopf|2022|2023|2024)
+Mercedes-Benz CLA | m-benz-cla-2026 | ?Mercedes-Benz C178 CLA 2025 electric~(c178|x178|cla.*(2025|2026))(?!.*shooting)
+Mercedes-Benz C-Class | m-benz-c-class-sedan-2026 | ?Mercedes-Benz W206~w206(?!.*s206)
+Mercedes-Benz E-Class | m-benz-e-class-sedan-2026 | ?Mercedes-Benz W214~w214
+Mercedes-Benz S-Class | m-benz-s-class-2026 | ?Mercedes-Benz W223 facelift 2026~w223.*(facelift|2026)
+Mercedes-Benz GLA | m-benz-gla-2026 | ?Mercedes-Benz H247 facelift~h247.*(facelift|mopf|2023|2024)
+Mercedes-Benz GLB | m-benz-glb-2026 | 
+Mercedes-Benz GLE | m-benz-gle-2026 | ?Mercedes-Benz V167 facelift GLE~v167.*(facelift|mopf|2023|2024)
+Mercedes-Benz EQA | m-benz-eqa-2026 | ?Mercedes-Benz EQA H243 facelift~(h243|eqa).*(facelift|2024|2025)
+Audi A3 Sportback | audi-a3-sportback-2026 | ?Audi A3 Sportback 8Y facelift~a3 sportback.*(facelift|2024|2025)
+Audi A5 | audi-a5-sedan-2026 | ?Audi A5 B10 Limousine sedan~audi a5.*b10(?!.*avant)
+Audi A6 | audi-a6-sedan-2026 | ?Audi A6 C9 sedan 2025~audi a6(?!.*(avant|e-tron)).*(c9|2025|2026)
+Audi A6 Sportback e-tron | audi-a6-sportback-e-tron-2026 | ?Audi A6 Sportback e-tron~a6 (sportback e-tron|e-tron sportback)
+Audi Q3 | audi-q3-2026 | ?Audi Q3 third generation 2025~audi q3(?!.*sportback).*(iii|2025|2026|third)
+Audi Q5 | audi-q5-2026 | ?Audi Q5 GU 2024 2025 third generation~audi s?q5(?!.*sportback).*(iii|2025|gu\b|third)
+Audi Q4 e-tron | audi-q4-e-tron-2026 | ?Audi Q4 e-tron~audi q4(?!.*sportback)
+Audi Q7 | audi-q7-2026 | ?Audi Q7 4M facelift 2024~audi q7.*(2024|2025|second facelift)
+Volvo EX30 | volvo-ex30-2026 | ?Volvo EX30~volvo ex30(?!.*cross country)
+Volvo XC40 | volvo-xc40-2027 | ?Volvo XC40 facelift 2022 2023~volvo xc40.*(facelift|2023|2024|2025)
+Volvo XC60 | volvo-xc60-2027 | ?Volvo XC60 facelift 2025~volvo xc60.*(2025|2026)
+Volvo XC90 | volvo-xc90-2027 | ?Volvo XC90 facelift 2025~volvo xc90.*(2025|2026)
+Volvo EX40 | volvo-ex40-2027 | ?Volvo EX40~volvo ex40
+Volvo EX90 | volvo-ex90-2027 | ?Volvo EX90~volvo ex90
+Porsche Macan | porsche-macan-2026 | ?Porsche Macan electric J1.2 XAB 2024~porsche macan.*(electric|elektro|xab|ii\b|2024|2025)
+Porsche Cayenne | porsche-cayenne-2027 | ?Porsche Cayenne E3 facelift 2023~porsche cayenne(?!.*(coup|electric)).*(facelift|2023|2024|e3.*ii)
+Porsche Taycan | porsche-taycan-2027 | ?Porsche Taycan facelift 2024~porsche taycan(?!.*(turismo)).*(facelift|2024|2025)
+Porsche Panamera | porsche-panamera-2027 | ?Porsche Panamera 976 2024~porsche panamera.*(976|2024|2025|iii)
+Porsche 911 Carrera | porsche-911-carrera-2027 | ?Porsche 911 992.2 Carrera~porsche.*(992\.2|992 ?ii|992.*facelift)
+
+# 公路車與三鐵車（同一車架外觀相同，塗裝與零件可能不同）
+Specialized Tarmac SL8 | specialized-tarmac-sl8* | ?Specialized Tarmac SL8~tarmac sl ?8
+Specialized S-Works Tarmac SL8 | specialized-s-works-tarmac-sl8* | ?Specialized S-Works Tarmac SL8~tarmac sl ?8
+Trek Madone Gen 8 | trek-madone*gen-8 | ?Trek Madone Gen 8~madone.*gen(eration)? ?8
+Giant Propel Advanced SL 0 Campagnolo | giant-propel-advanced-sl-0-campagnolo | 
+Giant Propel Advanced SL 0 RED | giant-propel-advanced-sl-0-red | 
+Giant Propel Advanced SL 1 Ultegra 特仕車 | giant-propel-advanced-sl-1-ultegra-特仕車 | 
+Giant Propel Advanced SL 1 Force 特仕車 | giant-propel-advanced-sl-1-force-特仕車 | 
+Giant Propel Advanced SL 1 | giant-propel-advanced-sl-1 | 
+Giant Propel Advanced Pro 0 Dura-Ace | giant-propel-advanced-pro-0-dura-ace | 
+Giant Propel Advanced Pro 0 Di2 | giant-propel-advanced-pro-0-di2 | 
+Giant Propel Advanced Pro 0 AXS | giant-propel-advanced-pro-0-axs | 
+Giant Propel Advanced Pro 1 AXS | giant-propel-advanced-pro-1-axs | 
+Giant Propel Advanced | giant-propel-advanced | 
+Giant TCR Advanced SL 0 RED | giant-tcr-advanced-sl-0-red | 
+Giant TCR Advanced SL 1 邁阿密霓彩 | giant-tcr-advanced-sl-1-邁阿密霓彩 | 
+Giant TCR Advanced Pro | giant-tcr-advanced-pro | 
+Giant TCR Advanced 0 AXS | giant-tcr-advanced-0-axs | 
+Giant TCR Advanced 2 KOM | giant-tcr-advanced-2-kom | 
+Giant TCR Advanced 3 | giant-tcr-advanced-3 | 
+Giant Defy Advanced Pro | giant-defy-advanced-pro | 
+Giant Defy Advanced | giant-defy-advanced | 
+Giant Contend SL | giant-contend-sl | 
+Giant Contend | giant-contend | 
+Giant SCR | giant-scr | 
+Giant Trinity Advanced SL 0 | giant-trinity-advanced-sl-0 | 
+Giant Trinity Advanced SL 1 | giant-trinity-advanced-sl-1 | 
+Giant Trinity Advanced SL 2 | giant-trinity-advanced-sl-2 | 
+Merida Reacto One | merida-reacto-one | 
+Merida Reacto 10K | merida-reacto-10k | 
+Merida Reacto Team | merida-reacto-team | 
+Merida Reacto Pro | merida-reacto-pro | 
+Merida Reacto 9000 | merida-reacto-9000 | 
+Merida Reacto 8000 | merida-reacto-8000 | 
+Merida Reacto 7000 | merida-reacto-7000 | 
+Merida Reacto 6000 | merida-reacto-6000 | 
+Merida Reacto 5000 | merida-reacto-5000 | 
+Merida Reacto 4000 | merida-reacto-4000 | 
+Merida Scultura 9000 | merida-scultura-9000 | 
+Merida Scultura 6000 | merida-scultura-6000 | 
+Merida Scultura 5000 | merida-scultura-5000 | 
+Merida Scultura 4000 | merida-scultura-4000 | 
+Merida Scultura Endurance 6000 | merida-scultura-endurance-6000 | 
+Merida Scultura Endurance 4000 | merida-scultura-endurance-4000 | 
+Merida Scultura Rim 100 | merida-scultura-rim-100 | 
+Merida Time Warp Tri Limited | merida-time-warp-tri-limited | 
+Merida Time Warp Tri 5000 | merida-time-warp-tri-5000 | 
+Specialized Aethos Comp | specialized-aethos-comp | 
+Canyon Aeroad CFR Di2 | canyon-aeroad-cfr-di2 | 
+Canyon Aeroad CF SLX 8 Di2 | canyon-aeroad-cf-slx-8-di2 | 
+Canyon Aeroad CF SLX 7 Di2 | canyon-aeroad-cf-slx-7-di2 | 
+Canyon Ultimate CF SLX 8 Di2 | canyon-ultimate-cf-slx-8-di2 | 
+Canyon Ultimate CF 7 | canyon-ultimate-cf-7 | 
+Canyon Endurace CFR Di2 | canyon-endurace-cfr-di2 | 
+Canyon Endurace CF SLX 8 Di2 | canyon-endurace-cf-slx-8-di2 | 
+Canyon Endurace CF 7 | canyon-endurace-cf-7 | 
+Canyon Endurace AllRoad | canyon-endurace-allroad | 
+Canyon Speedmax CFR Di2 | canyon-speedmax-cfr-di2 | 
+Canyon Speedmax CFR AXS | canyon-speedmax-cfr-axs | 
+Canyon Speedmax CF SLX 8 Di2 | canyon-speedmax-cf-slx-8-di2 | 
+Canyon Speedmax CF 7 Di2 Race | canyon-speedmax-cf-7-di2-race | 
+Cervélo S5 RED AXS | cerv-lo-s5-red-axs | 
+Cervélo S5 Dura-Ace Di2 | cerv-lo-s5-dura-ace-di2 | 
+Cervélo S5 Force AXS | cerv-lo-s5-force-axs | 
+Cervélo S5 Ultegra Di2 | cerv-lo-s5-ultegra-di2 | 
+Cervélo R5 RED AXS | cerv-lo-r5-red-axs | 
+Cervélo R5 Dura-Ace Di2 | cerv-lo-r5-dura-ace-di2 | 
+Cervélo R5 Force AXS | cerv-lo-r5-force-axs | 
+Cervélo R5 Ultegra Di2 | cerv-lo-r5-ultegra-di2 | 
+Cervélo Soloist RED AXS | cerv-lo-soloist-red-axs | 
+Cervélo Soloist Force AXS | cerv-lo-soloist-force-axs | 
+Cervélo Soloist Ultegra Di2 | cerv-lo-soloist-ultegra-di2 | 
+Cervélo Soloist Rival AXS | cerv-lo-soloist-rival-axs | 
+Cervélo Caledonia-5 RED AXS | cerv-lo-caledonia-5-red-axs | 
+Cervélo Caledonia-5 Dura-Ace Di2 | cerv-lo-caledonia-5-dura-ace-di2 | 
+Cervélo Caledonia-5 Force AXS | cerv-lo-caledonia-5-force-axs | 
+Cervélo Caledonia-5 Ultegra Di2 | cerv-lo-caledonia-5-ultegra-di2 | 
+Cervélo Caledonia-5 Rival AXS | cerv-lo-caledonia-5-rival-axs | 
+Cervélo P5 RED AXS 1 | cerv-lo-p5-red-axs-1 | 
+Cervélo P5 Dura-Ace Di2 | cerv-lo-p5-dura-ace-di2 | 
+Cervélo P5 Force AXS | cerv-lo-p5-force-axs | 
+Cervélo P5 Ultegra Di2 | cerv-lo-p5-ultegra-di2 | 
+Cervélo P-Series Ultegra Di2 | cerv-lo-p-series-ultegra-di2 | 
+Cervélo P-Series Rival AXS 1 | cerv-lo-p-series-rival-axs-1 | 
+Cervélo P-Series 105 Di2 | cerv-lo-p-series-105-di2 | 
+Trek Domane SLR 7 AXS Gen 5 | trek-domane-slr-7-axs-gen-5 | 
+Trek Domane SL 7 Gen 4 | trek-domane-sl-7-gen-4 | 
+Trek Domane SL 6 AXS Gen 5 | trek-domane-sl-6-axs-gen-5 | 
+Trek Domane SL 5 Gen 5 | trek-domane-sl-5-gen-5 | 
+Trek Domane SL 4 Gen 5 | trek-domane-sl-4-gen-5 | 
+Trek Domane AL 5 Gen 4 | trek-domane-al-5-gen-4 | 
+Trek Domane AL 4 Gen 4 | trek-domane-al-4-gen-4 | 
+Trek Domane AL 2 Gen 4 | trek-domane-al-2-gen-4 | 
+Trek Speed Concept SLR 7 AXS | trek-speed-concept-slr-7-axs | 
+
+# 輪組
+Giant SLR 0 50 | giant-slr-0-50 | 
+Giant SLR 1 50 | giant-slr-1-50 | 
+Giant SLR 0 40 Disc | giant-slr-0-40-disc | 
+Giant SLR 1 40 Disc | giant-slr-1-40-disc | 
+Giant Vuelta Pro 50 | giant-vuelta-pro-50 | 
+Giant Vuelta Pro 40 | giant-vuelta-pro-40 | 
+Giant Vuelta 50 | giant-vuelta-50 | 
+CADEX Ultra 50 Disc | cadex-ultra-50-disc | 
+Roval Rapide CLX III | roval-rapide-clx-iii | 
+Roval Rapide CL III | roval-rapide-cl-iii | 
+Roval Alpinist CLX III | roval-alpinist-clx-iii | 
+Shimano Dura-Ace C50 (R9270) | shimano-dura-ace-c50-r9270 | 
+Shimano Dura-Ace C36 (R9270) | shimano-dura-ace-c36-r9270 | 
+DT Swiss ARC 1100 Dicut | dt-swiss-arc-1100-dicut | 
+DT Swiss ERC 1100 Dicut 45 | dt-swiss-erc-1100-dicut-45 | 
+DT Swiss ARC 1400 Dicut | dt-swiss-arc-1400-dicut | 
+DT Swiss ERC 1400 Dicut | dt-swiss-erc-1400-dicut | 
+DT Swiss PR 1400 Dicut 碟煞（鋁） | dt-swiss-pr-1400-dicut-碟煞-鋁 | 
+Zipp 404 S | zipp-404-s | 
+Zipp 303 SW | zipp-303-sw | 
+Zipp 404 Firecrest | zipp-404-firecrest | 
+Zipp 808 Firecrest | zipp-808-firecrest | 
+Zipp 353 NSW | zipp-353-nsw | 
