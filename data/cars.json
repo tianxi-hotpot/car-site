@@ -211,8 +211,8 @@
 "price":69.5,
 "fuel":"汽油",
 "hp":106,
-"kgm":null,
-"kml":null,
+"kgm":14.1,
+"kml":17.5,
 "range":null,
 "z100":null
 },
@@ -221,7 +221,7 @@
 "price":73.5,
 "fuel":"汽油",
 "hp":106,
-"kgm":null,
+"kgm":14.1,
 "kml":null,
 "range":null,
 "z100":null
@@ -231,7 +231,7 @@
 "price":79.5,
 "fuel":"汽油",
 "hp":106,
-"kgm":null,
+"kgm":14.1,
 "kml":null,
 "range":null,
 "z100":null
@@ -384,8 +384,8 @@
 "price":100.9,
 "fuel":"汽油",
 "hp":171,
-"kgm":null,
-"kml":null,
+"kgm":20.7,
+"kml":16.3,
 "range":null,
 "z100":null
 },
@@ -394,7 +394,7 @@
 "price":110.9,
 "fuel":"汽油",
 "hp":171,
-"kgm":null,
+"kgm":20.7,
 "kml":null,
 "range":null,
 "z100":null
@@ -444,7 +444,7 @@
 "fuel":"油電",
 "hp":239,
 "kgm":null,
-"kml":null,
+"kml":20.2,
 "range":null,
 "z100":null
 },
@@ -482,7 +482,7 @@
 "fuel":"油電",
 "hp":230,
 "kgm":null,
-"kml":null,
+"kml":23.3,
 "range":null,
 "z100":null
 },
@@ -549,8 +549,8 @@
 "hp":223,
 "kgm":null,
 "kml":null,
-"range":null,
-"z100":null
+"range":97,
+"z100":6.7
 },
 {
 "name":"2.0 鉑金",
@@ -642,7 +642,7 @@
 "fuel":"油電",
 "hp":247,
 "kgm":null,
-"kml":null,
+"kml":18.7,
 "range":null,
 "z100":null
 },
@@ -679,8 +679,8 @@
 "price":175.2,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
-"kml":null,
+"kgm":45.9,
+"kml":11,
 "range":null,
 "z100":null
 },
@@ -689,7 +689,7 @@
 "price":189.9,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
+"kgm":45.9,
 "kml":null,
 "range":null,
 "z100":null
@@ -699,7 +699,7 @@
 "price":199.3,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
+"kgm":45.9,
 "kml":null,
 "range":null,
 "z100":null
@@ -709,7 +709,7 @@
 "price":205,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
+"kgm":45.9,
 "kml":null,
 "range":null,
 "z100":null
@@ -719,7 +719,7 @@
 "price":205,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
+"kgm":45.9,
 "kml":null,
 "range":null,
 "z100":null
@@ -749,7 +749,7 @@
 "fuel":"油電",
 "hp":250,
 "kgm":null,
-"kml":null,
+"kml":15.5,
 "range":null,
 "z100":null
 },
@@ -786,8 +786,8 @@
 "price":161.9,
 "fuel":"柴油",
 "hp":204,
-"kgm":null,
-"kml":null,
+"kgm":51,
+"kml":12.1,
 "range":null,
 "z100":null
 }
@@ -1109,8 +1109,8 @@
 "price":75.9,
 "fuel":"汽油",
 "hp":121,
-"kgm":null,
-"kml":null,
+"kgm":14.8,
+"kml":17.9,
 "range":null,
 "z100":null
 },
@@ -1148,7 +1148,7 @@
 "fuel":"油電",
 "hp":184,
 "kgm":32.1,
-"kml":null,
+"kml":23.7,
 "range":null,
 "z100":null
 }
@@ -1354,8 +1354,8 @@
 "price":88.8,
 "fuel":"汽油",
 "hp":165,
-"kgm":null,
-"kml":null,
+"kgm":21.7,
+"kml":15.3,
 "range":null,
 "z100":null
 },
@@ -1364,7 +1364,7 @@
 "price":99.8,
 "fuel":"汽油",
 "hp":165,
-"kgm":null,
+"kgm":21.7,
 "kml":null,
 "range":null,
 "z100":null
@@ -1392,7 +1392,7 @@
 "price":88.8,
 "fuel":"汽油",
 "hp":165,
-"kgm":null,
+"kgm":21.7,
 "kml":null,
 "range":null,
 "z100":null
@@ -1402,7 +1402,7 @@
 "price":99.8,
 "fuel":"汽油",
 "hp":165,
-"kgm":null,
+"kgm":21.7,
 "kml":null,
 "range":null,
 "z100":null
@@ -1431,8 +1431,8 @@
 "price":129.9,
 "fuel":"汽油",
 "hp":192,
-"kgm":null,
-"kml":null,
+"kgm":26.6,
+"kml":13.1,
 "range":null,
 "z100":null
 },
@@ -1441,7 +1441,7 @@
 "price":139.9,
 "fuel":"汽油",
 "hp":192,
-"kgm":null,
+"kgm":26.6,
 "kml":null,
 "range":null,
 "z100":null
@@ -1479,8 +1479,8 @@
 "price":171.9,
 "fuel":"輕油電",
 "hp":345,
-"kgm":null,
-"kml":null,
+"kgm":51,
+"kml":12.3,
 "range":null,
 "z100":null
 },
@@ -1489,7 +1489,7 @@
 "price":189.9,
 "fuel":"輕油電",
 "hp":345,
-"kgm":null,
+"kgm":51,
 "kml":null,
 "range":null,
 "z100":null
@@ -1499,7 +1499,7 @@
 "price":201.9,
 "fuel":"輕油電",
 "hp":345,
-"kgm":null,
+"kgm":51,
 "kml":null,
 "range":null,
 "z100":null
@@ -1527,8 +1527,8 @@
 "price":140,
 "fuel":"汽油",
 "hp":184,
-"kgm":null,
-"kml":null,
+"kgm":20.9,
+"kml":14.8,
 "range":null,
 "z100":null
 },
@@ -1537,7 +1537,7 @@
 "price":150,
 "fuel":"汽油",
 "hp":184,
-"kgm":null,
+"kgm":20.9,
 "kml":null,
 "range":null,
 "z100":null
@@ -1547,7 +1547,7 @@
 "price":159,
 "fuel":"汽油",
 "hp":184,
-"kgm":null,
+"kgm":20.9,
 "kml":null,
 "range":null,
 "z100":null
@@ -1796,8 +1796,8 @@
 "price":99.9,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
-"kml":null,
+"kgm":27,
+"kml":15.6,
 "range":null,
 "z100":null
 },
@@ -1806,7 +1806,7 @@
 "price":110.9,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
+"kgm":27,
 "kml":null,
 "range":null,
 "z100":null
@@ -1816,7 +1816,7 @@
 "price":119.9,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
+"kgm":27,
 "kml":null,
 "range":null,
 "z100":null
@@ -1922,8 +1922,8 @@
 "price":85.9,
 "fuel":"汽油",
 "hp":160,
-"kgm":null,
-"kml":null,
+"kgm":19.7,
+"kml":14.8,
 "range":null,
 "z100":null
 },
@@ -1932,7 +1932,7 @@
 "price":89.9,
 "fuel":"汽油",
 "hp":160,
-"kgm":null,
+"kgm":19.7,
 "kml":null,
 "range":null,
 "z100":null
@@ -1942,7 +1942,7 @@
 "price":94.9,
 "fuel":"汽油",
 "hp":160,
-"kgm":null,
+"kgm":19.7,
 "kml":null,
 "range":null,
 "z100":null
@@ -1970,8 +1970,8 @@
 "price":130.9,
 "fuel":"汽油",
 "hp":170,
-"kgm":null,
-"kml":null,
+"kgm":25.8,
+"kml":15,
 "range":null,
 "z100":null
 },
@@ -1980,7 +1980,7 @@
 "price":147.9,
 "fuel":"汽油",
 "hp":170,
-"kgm":null,
+"kgm":25.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -2087,7 +2087,7 @@
 "fuel":"油電",
 "hp":234,
 "kgm":null,
-"kml":null,
+"kml":19.2,
 "range":null,
 "z100":null
 },
@@ -2154,8 +2154,8 @@
 "price":258,
 "fuel":"油電",
 "hp":334,
-"kgm":null,
-"kml":null,
+"kgm":46.9,
+"kml":14.8,
 "range":null,
 "z100":null
 }
@@ -2183,7 +2183,7 @@
 "price":164.8,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
+"kgm":43.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -2203,7 +2203,7 @@
 "price":178.8,
 "fuel":"柴油",
 "hp":177,
-"kgm":null,
+"kgm":43.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -2317,8 +2317,8 @@
 "price":59.9,
 "fuel":"汽油",
 "hp":79,
-"kgm":null,
-"kml":null,
+"kgm":11.5,
+"kml":18,
 "range":null,
 "z100":null
 },
@@ -2327,7 +2327,7 @@
 "price":67.9,
 "fuel":"汽油",
 "hp":79,
-"kgm":null,
+"kgm":11.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -2337,7 +2337,7 @@
 "price":70.9,
 "fuel":"汽油",
 "hp":79,
-"kgm":null,
+"kgm":11.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -2365,8 +2365,8 @@
 "price":89.9,
 "fuel":"輕油電",
 "hp":115,
-"kgm":null,
-"kml":null,
+"kgm":20.4,
+"kml":19.8,
 "range":null,
 "z100":null
 }
@@ -2441,8 +2441,8 @@
 "price":167.9,
 "fuel":"柴油",
 "hp":194,
-"kgm":null,
-"kml":null,
+"kgm":45,
+"kml":14.6,
 "range":null,
 "z100":null
 },
@@ -2451,7 +2451,7 @@
 "price":187.9,
 "fuel":"柴油",
 "hp":194,
-"kgm":null,
+"kgm":45,
 "kml":null,
 "range":null,
 "z100":null
@@ -2461,7 +2461,7 @@
 "price":191.9,
 "fuel":"柴油",
 "hp":194,
-"kgm":null,
+"kgm":45,
 "kml":null,
 "range":null,
 "z100":null
@@ -2471,7 +2471,7 @@
 "price":208.9,
 "fuel":"柴油",
 "hp":194,
-"kgm":null,
+"kgm":45,
 "kml":null,
 "range":null,
 "z100":null
@@ -2481,7 +2481,7 @@
 "price":212.9,
 "fuel":"柴油",
 "hp":194,
-"kgm":null,
+"kgm":45,
 "kml":null,
 "range":null,
 "z100":null
@@ -2651,8 +2651,8 @@
 "price":93.9,
 "fuel":"汽油",
 "hp":187,
-"kgm":null,
-"kml":null,
+"kgm":25.3,
+"kml":14.6,
 "range":null,
 "z100":null
 }
@@ -2679,8 +2679,8 @@
 "price":92.9,
 "fuel":"汽油",
 "hp":182,
-"kgm":null,
-"kml":null,
+"kgm":24.5,
+"kml":16.2,
 "range":null,
 "z100":null
 }
@@ -2707,8 +2707,8 @@
 "price":191.9,
 "fuel":"汽油",
 "hp":305,
-"kgm":null,
-"kml":null,
+"kgm":48.4,
+"kml":10.5,
 "range":null,
 "z100":null
 },
@@ -2838,8 +2838,8 @@
 "price":116.9,
 "fuel":"輕油電",
 "hp":176,
-"kgm":null,
-"kml":null,
+"kgm":28.5,
+"kml":14.2,
 "range":null,
 "z100":null
 },
@@ -2848,7 +2848,7 @@
 "price":128.9,
 "fuel":"輕油電",
 "hp":176,
-"kgm":null,
+"kgm":28.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -2858,7 +2858,7 @@
 "price":138.9,
 "fuel":"輕油電",
 "hp":176,
-"kgm":null,
+"kgm":28.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -3147,8 +3147,8 @@
 "price":93.9,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
-"kml":null,
+"kgm":29.1,
+"kml":13.5,
 "range":null,
 "z100":null
 },
@@ -3157,7 +3157,7 @@
 "price":93.9,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
+"kgm":29.1,
 "kml":null,
 "range":null,
 "z100":null
@@ -3205,8 +3205,8 @@
 "price":69.9,
 "fuel":"汽油",
 "hp":120,
-"kgm":null,
-"kml":null,
+"kgm":15.3,
+"kml":15.3,
 "range":null,
 "z100":null
 },
@@ -3215,7 +3215,7 @@
 "price":72.9,
 "fuel":"汽油",
 "hp":120,
-"kgm":null,
+"kgm":15.3,
 "kml":null,
 "range":null,
 "z100":null
@@ -3243,8 +3243,8 @@
 "price":108.5,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
-"kml":null,
+"kgm":29.1,
+"kml":13.6,
 "range":null,
 "z100":null
 },
@@ -3253,7 +3253,7 @@
 "price":109.9,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
+"kgm":29.1,
 "kml":null,
 "range":null,
 "z100":null
@@ -3263,7 +3263,7 @@
 "price":113.5,
 "fuel":"汽油",
 "hp":180,
-"kgm":null,
+"kgm":29.1,
 "kml":null,
 "range":null,
 "z100":null
@@ -3291,8 +3291,8 @@
 "price":125.8,
 "fuel":"汽油",
 "hp":185,
-"kgm":null,
-"kml":null,
+"kgm":25.2,
+"kml":13.6,
 "range":null,
 "z100":null
 },
@@ -3301,7 +3301,7 @@
 "price":133.8,
 "fuel":"汽油",
 "hp":185,
-"kgm":null,
+"kgm":25.2,
 "kml":null,
 "range":null,
 "z100":null
@@ -3461,8 +3461,8 @@
 "price":73,
 "fuel":"輕油電",
 "hp":82,
-"kgm":null,
-"kml":null,
+"kgm":11,
+"kml":24.5,
 "range":null,
 "z100":null
 }
@@ -3489,8 +3489,8 @@
 "price":84.9,
 "fuel":"汽油",
 "hp":102,
-"kgm":null,
-"kml":null,
+"kgm":13.3,
+"kml":14.5,
 "range":null,
 "z100":null
 }
@@ -3517,8 +3517,8 @@
 "price":98,
 "fuel":"輕油電",
 "hp":110,
-"kgm":null,
-"kml":null,
+"kgm":24,
+"kml":19.1,
 "range":null,
 "z100":null
 }
@@ -3545,8 +3545,8 @@
 "price":104,
 "fuel":"輕油電",
 "hp":110,
-"kgm":null,
-"kml":null,
+"kgm":24,
+"kml":17.4,
 "range":null,
 "z100":null
 }
@@ -3612,8 +3612,8 @@
 "price":118.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":18.2,
 "range":null,
 "z100":null
 },
@@ -3622,7 +3622,7 @@
 "price":131.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
+"kgm":25.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -3632,7 +3632,7 @@
 "price":141.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
+"kgm":25.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -3700,8 +3700,8 @@
 "price":88.8,
 "fuel":"汽油",
 "hp":116,
-"kgm":null,
-"kml":null,
+"kgm":20.4,
+"kml":18.5,
 "range":null,
 "z100":null
 },
@@ -3710,7 +3710,7 @@
 "price":94.8,
 "fuel":"汽油",
 "hp":116,
-"kgm":null,
+"kgm":20.4,
 "kml":null,
 "range":null,
 "z100":null
@@ -3720,7 +3720,7 @@
 "price":99.8,
 "fuel":"汽油",
 "hp":116,
-"kgm":null,
+"kgm":20.4,
 "kml":null,
 "range":null,
 "z100":null
@@ -3758,17 +3758,17 @@
 "price":89.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
-"kml":null,
+"kgm":20.4,
+"kml":18.5,
 "range":null,
-"z100":null
+"z100":10.3
 },
 {
 "name":"230 TSI Tech",
 "price":99.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
+"kgm":20.4,
 "kml":null,
 "range":null,
 "z100":null
@@ -3778,7 +3778,7 @@
 "price":106.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
+"kgm":20.4,
 "kml":null,
 "range":null,
 "z100":null
@@ -3806,8 +3806,8 @@
 "price":129.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":17.7,
 "range":null,
 "z100":null
 },
@@ -3816,7 +3816,7 @@
 "price":131.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
+"kgm":25.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -3845,8 +3845,8 @@
 "price":139.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":16,
 "range":null,
 "z100":null
 },
@@ -3855,7 +3855,7 @@
 "price":150.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
+"kgm":25.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -3903,8 +3903,8 @@
 "price":157.8,
 "fuel":"汽油",
 "hp":204,
-"kgm":null,
-"kml":null,
+"kgm":32.6,
+"kml":14,
 "range":null,
 "z100":null
 },
@@ -3913,7 +3913,7 @@
 "price":182.8,
 "fuel":"汽油",
 "hp":204,
-"kgm":null,
+"kgm":32.6,
 "kml":null,
 "range":null,
 "z100":null
@@ -4010,10 +4010,10 @@
 "price":121.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":18.6,
 "range":null,
-"z100":null
+"z100":8.5
 },
 {
 "name":"RS 2.0 TSI",
@@ -4059,7 +4059,7 @@
 "price":131.8,
 "fuel":"輕油電",
 "hp":150,
-"kgm":null,
+"kgm":25.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -4107,17 +4107,17 @@
 "price":87.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
-"kml":null,
+"kgm":20.4,
+"kml":19.1,
 "range":null,
-"z100":null
+"z100":9.6
 },
 {
 "name":"1.0 TSI 豪華動能版",
 "price":92.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
+"kgm":20.4,
 "kml":null,
 "range":null,
 "z100":null
@@ -4155,10 +4155,10 @@
 "price":100.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
-"kml":null,
+"kgm":20.4,
+"kml":18.2,
 "range":null,
-"z100":null
+"z100":10.1
 },
 {
 "name":"1.5 TSI 豪華菁英版",
@@ -4193,8 +4193,8 @@
 "price":102.8,
 "fuel":"汽油",
 "hp":115,
-"kgm":null,
-"kml":null,
+"kgm":20.4,
+"kml":18.3,
 "range":null,
 "z100":null
 },
@@ -4231,10 +4231,10 @@
 "price":119.8,
 "fuel":"汽油",
 "hp":150,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":17,
 "range":null,
-"z100":null
+"z100":8.9
 }
 ],
 "dim":null
@@ -4554,7 +4554,7 @@
 "fuel":"油電",
 "hp":136,
 "kgm":null,
-"kml":null,
+"kml":26.4,
 "range":null,
 "z100":null
 },
@@ -4622,7 +4622,7 @@
 "fuel":"油電",
 "hp":199,
 "kgm":null,
-"kml":null,
+"kml":24,
 "range":null,
 "z100":null
 },
@@ -4661,8 +4661,8 @@
 "price":246,
 "fuel":"汽油",
 "hp":279,
-"kgm":null,
-"kml":null,
+"kgm":43.8,
+"kml":11.9,
 "range":null,
 "z100":null
 },
@@ -4681,7 +4681,7 @@
 "price":268,
 "fuel":"汽油",
 "hp":279,
-"kgm":null,
+"kgm":43.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -4701,7 +4701,7 @@
 "price":295,
 "fuel":"汽油",
 "hp":279,
-"kgm":null,
+"kgm":43.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -4711,7 +4711,7 @@
 "price":295,
 "fuel":"汽油",
 "hp":279,
-"kgm":null,
+"kgm":43.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -4828,7 +4828,7 @@
 "fuel":"油電",
 "hp":223,
 "kgm":null,
-"kml":null,
+"kml":18.2,
 "range":null,
 "z100":null
 },
@@ -4876,7 +4876,7 @@
 "fuel":"油電",
 "hp":250,
 "kgm":null,
-"kml":null,
+"kml":16.2,
 "range":null,
 "z100":null
 },
@@ -4988,8 +4988,8 @@
 "price":219,
 "fuel":"汽油",
 "hp":156,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":14.9,
 "range":null,
 "z100":null
 },
@@ -4998,7 +4998,7 @@
 "price":227,
 "fuel":"汽油",
 "hp":156,
-"kgm":null,
+"kgm":25.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -5057,17 +5057,17 @@
 "price":157,
 "fuel":"輕油電",
 "hp":156,
-"kgm":null,
-"kml":null,
+"kgm":24.5,
+"kml":17.4,
 "range":null,
-"z100":null
+"z100":7.8
 },
 {
 "name":"120 M Sport",
 "price":185,
 "fuel":"輕油電",
 "hp":156,
-"kgm":null,
+"kgm":24.5,
 "kml":null,
 "range":null,
 "z100":null
@@ -5116,8 +5116,8 @@
 "price":299,
 "fuel":"輕油電",
 "hp":190,
-"kgm":null,
-"kml":null,
+"kgm":31.6,
+"kml":14.5,
 "range":null,
 "z100":null
 },
@@ -5234,8 +5234,8 @@
 "price":199,
 "fuel":"汽油",
 "hp":136,
-"kgm":null,
-"kml":null,
+"kgm":23.5,
+"kml":15.5,
 "range":null,
 "z100":null
 },
@@ -5272,17 +5272,17 @@
 "price":249,
 "fuel":"輕油電",
 "hp":190,
-"kgm":null,
-"kml":null,
+"kgm":31.6,
+"kml":13.5,
 "range":null,
-"z100":null
+"z100":8.5
 },
 {
 "name":"20 xDrive M Sport",
 "price":277,
 "fuel":"輕油電",
 "hp":190,
-"kgm":null,
+"kgm":31.6,
 "kml":null,
 "range":null,
 "z100":null
@@ -5482,8 +5482,8 @@
 "price":276,
 "fuel":"輕油電",
 "hp":204,
-"kgm":null,
-"kml":null,
+"kgm":32.6,
+"kml":13.5,
 "range":null,
 "z100":null
 },
@@ -5648,8 +5648,8 @@
 "price":225,
 "fuel":"輕油電",
 "hp":170,
-"kgm":null,
-"kml":null,
+"kgm":25.5,
+"kml":16.3,
 "range":null,
 "z100":null
 },
@@ -5707,8 +5707,8 @@
 "price":301,
 "fuel":"輕油電",
 "hp":204,
-"kgm":null,
-"kml":null,
+"kgm":32.6,
+"kml":15.3,
 "range":null,
 "z100":null
 },
@@ -5833,8 +5833,8 @@
 "price":190,
 "fuel":"輕油電",
 "hp":136,
-"kgm":null,
-"kml":null,
+"kgm":23.5,
+"kml":15.9,
 "range":null,
 "z100":null
 },
@@ -5881,8 +5881,8 @@
 "price":201,
 "fuel":"輕油電",
 "hp":136,
-"kgm":null,
-"kml":null,
+"kgm":23.5,
+"kml":14.7,
 "range":null,
 "z100":null
 },
@@ -6135,8 +6135,8 @@
 "price":288,
 "fuel":"汽油",
 "hp":204,
-"kgm":null,
-"kml":null,
+"kgm":34.7,
+"kml":11.5,
 "range":null,
 "z100":null
 },
@@ -6463,8 +6463,8 @@
 "price":169,
 "fuel":"輕油電",
 "hp":163,
-"kgm":null,
-"kml":null,
+"kgm":27,
+"kml":14.8,
 "range":null,
 "z100":null
 },
@@ -6502,8 +6502,8 @@
 "price":239,
 "fuel":"輕油電",
 "hp":250,
-"kgm":null,
-"kml":null,
+"kgm":36.8,
+"kml":12.5,
 "range":null,
 "z100":null
 },
@@ -6512,7 +6512,7 @@
 "price":269,
 "fuel":"輕油電",
 "hp":250,
-"kgm":null,
+"kgm":36.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -6551,8 +6551,8 @@
 "price":299,
 "fuel":"輕油電",
 "hp":250,
-"kgm":null,
-"kml":null,
+"kgm":36.8,
+"kml":11.9,
 "range":null,
 "z100":null
 },
@@ -6561,7 +6561,7 @@
 "price":339,
 "fuel":"輕油電",
 "hp":250,
-"kgm":null,
+"kgm":36.8,
 "kml":null,
 "range":null,
 "z100":null
@@ -6764,8 +6764,8 @@
 "price":419,
 "fuel":"汽油",
 "hp":353,
-"kgm":null,
-"kml":null,
+"kgm":51,
+"kml":9.7,
 "range":null,
 "z100":null
 },
@@ -6774,7 +6774,7 @@
 "price":479,
 "fuel":"汽油",
 "hp":353,
-"kgm":null,
+"kgm":51,
 "kml":null,
 "range":null,
 "z100":null
@@ -6951,8 +6951,8 @@
 "price":626,
 "fuel":"汽油",
 "hp":353,
-"kgm":null,
-"kml":null,
+"kgm":51,
+"kml":10.7,
 "range":null,
 "z100":null
 },
@@ -6961,7 +6961,7 @@
 "price":649,
 "fuel":"汽油",
 "hp":353,
-"kgm":null,
+"kgm":51,
 "kml":null,
 "range":null,
 "z100":null
@@ -7020,17 +7020,17 @@
 "price":758,
 "fuel":"汽油",
 "hp":394,
-"kgm":null,
-"kml":null,
+"kgm":45.9,
+"kml":10,
 "range":null,
-"z100":null
+"z100":4.1
 },
 {
 "name":"T Coupe",
 "price":817,
 "fuel":"汽油",
 "hp":394,
-"kgm":null,
+"kgm":45.9,
 "kml":null,
 "range":null,
 "z100":null
