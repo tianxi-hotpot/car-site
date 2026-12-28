@@ -1,0 +1,1484 @@
+{
+"yahoo": {
+"toyota": {
+"toyota-camry": [
+2027,
+false,
+100.9,
+125.0
+],
+"toyota-crown-crossover": [
+2027,
+false,
+157.0,
+195.0
+],
+"toyota-crown-sport": [
+2027,
+false,
+169.0,
+209.0
+],
+"toyota-rav4": [
+2027,
+false,
+104.0,
+149.0
+],
+"toyota-alphard": [
+2026,
+false,
+316.0,
+330.0
+],
+"toyota-bz": [
+2026,
+false,
+128.0,
+128.0
+],
+"toyota-corolla-altis": [
+2026,
+false,
+73.5,
+91.9
+],
+"toyota-corolla-cross": [
+2026,
+false,
+80.9,
+98.9
+],
+"toyota-corolla-sport": [
+2026,
+false,
+96.9,
+96.9
+],
+"toyota-crown": [
+2026,
+false,
+157.0,
+210.0
+],
+"toyota-gr-supra": [
+2026,
+false,
+266.0,
+280.0
+],
+"toyota-gr-yaris": [
+2026,
+false,
+195.0,
+199.0
+],
+"toyota-gr86": [
+2026,
+false,
+177.0,
+178.0
+],
+"toyota-granvia": [
+2026,
+false,
+175.2,
+205.0
+],
+"toyota-hilux": [
+2026,
+true,
+161.9,
+161.9
+],
+"toyota-land-cruiser": [
+2026,
+false,
+288.0,
+290.0
+],
+"toyota-prius-phev": [
+2026,
+false,
+129.9,
+137.9
+],
+"toyota-sienna": [
+2026,
+false,
+239.0,
+296.0
+],
+"toyota-urban": [
+2026,
+false,
+127.0,
+127.0
+],
+"toyota-vios": [
+2026,
+false,
+60.9,
+67.5
+],
+"toyota-yaris-cross": [
+2026,
+false,
+69.5,
+79.5
+]
+},
+"honda": {
+"honda-civic": [
+2027,
+false,
+128.9,
+128.9
+],
+"honda-prelude": [
+2027,
+false,
+174.9,
+174.9
+],
+"honda-cr-v": [
+2026,
+true,
+99.9,
+129.9
+],
+"honda-fit": [
+2026,
+false,
+75.9,
+82.9
+],
+"honda-hr-v": [
+2026,
+false,
+79.9,
+98.5
+],
+"honda-zr-v": [
+2026,
+false,
+119.9,
+119.9
+]
+},
+"mazda": {
+"mazda-3-4d": [
+2027,
+false,
+88.8,
+99.8
+],
+"mazda-3-5d": [
+2027,
+false,
+88.8,
+99.8
+],
+"mazda-cx-30": [
+2027,
+false,
+88.8,
+108.8
+],
+"mazda-cx-60": [
+2027,
+false,
+129.9,
+171.9
+],
+"mazda-cx-90": [
+2027,
+false,
+171.9,
+201.9
+],
+"mazda-mx-5": [
+2027,
+false,
+140.0,
+159.0
+],
+"mazda-2": [
+2026,
+false,
+64.9,
+64.9
+],
+"mazda-cx-3": [
+2026,
+false,
+84.9,
+84.9
+],
+"mazda-cx-5": [
+2026,
+true,
+94.9,
+116.9
+]
+},
+"nissan": {
+"nissan-kicks": [
+2026,
+false,
+74.9,
+85.9
+],
+"nissan-sentra": [
+2026,
+false,
+78.5,
+89.9
+],
+"nissan-x-trail": [
+2026,
+true,
+99.9,
+149.9
+]
+},
+"hyundai": {
+"hyundai-kona": [
+2027,
+false,
+98.9,
+109.9
+],
+"hyundai-santa-fe": [
+2027,
+false,
+172.9,
+217.9
+],
+"hyundai-staria": [
+2027,
+false,
+164.8,
+228.8
+],
+"hyundai-custin": [
+2026,
+false,
+130.9,
+163.9
+],
+"hyundai-inster": [
+2026,
+false,
+94.9,
+109.9
+],
+"hyundai-mufasa": [
+2026,
+false,
+85.9,
+94.9
+],
+"hyundai-palisade": [
+2026,
+false,
+258.0,
+258.0
+],
+"hyundai-tucson-l": [
+2026,
+false,
+99.9,
+131.9
+],
+"hyundai-venue": [
+2026,
+false,
+73.9,
+81.9
+]
+},
+"kia": {
+"kia-carnival": [
+2027,
+false,
+167.9,
+212.9
+],
+"kia-ev6": [
+2027,
+false,
+166.9,
+208.9
+],
+"kia-ev9": [
+2027,
+false,
+279.9,
+299.9
+],
+"kia-picanto": [
+2026,
+false,
+59.9,
+70.9
+],
+"kia-sorento": [
+2026,
+false,
+169.9,
+194.9
+],
+"kia-sportage": [
+2026,
+false,
+119.9,
+138.9
+],
+"kia-stonic": [
+2026,
+false,
+89.9,
+93.9
+]
+},
+"ford": {
+"ford-ranger": [
+2027,
+false,
+179.8,
+208.8
+],
+"ford-territory": [
+2027,
+false,
+95.9,
+112.9
+],
+"ford-focus-5d": [
+2026,
+false,
+92.9,
+92.9
+],
+"ford-focus-active": [
+2026,
+false,
+91.9,
+91.9
+],
+"ford-kuga": [
+2026,
+false,
+93.9,
+93.9
+],
+"ford-mustang": [
+2026,
+false,
+191.9,
+261.9
+],
+"ford-tourneo-conect": [
+2026,
+false,
+129.8,
+129.8
+]
+},
+"mitsubishi": {
+"mitsubishi-cmc-zinger": [
+2026,
+false,
+72.9,
+92.5
+],
+"mitsubishi-colt-plus": [
+2026,
+false,
+52.6,
+58.6
+],
+"mitsubishi-outlander": [
+2026,
+true,
+116.9,
+138.9
+],
+"mitsubishi-xforce": [
+2026,
+false,
+79.9,
+84.2
+],
+"mitsubishi-eclipse-cross": [
+2025,
+false,
+110.5,
+133.9
+]
+},
+"foxtron": {
+"foxtron-bria": [
+2026,
+false,
+89.9,
+114.9
+],
+"foxtron-cavira": [
+2026,
+false,
+123.9,
+138.9
+]
+},
+"tesla": {
+"tesla-model-3": [
+2026,
+false,
+174.99,
+233.79
+],
+"tesla-model-s": [
+2026,
+false,
+324.99,
+339.99
+],
+"tesla-model-x": [
+2026,
+false,
+349.99,
+370.99
+],
+"tesla-model-y": [
+2026,
+false,
+189.99,
+249.99
+]
+},
+"mg": {
+"mg-zs": [
+2027,
+false,
+69.9,
+72.9
+],
+"mg-g50-plus": [
+2026,
+false,
+108.5,
+113.5
+],
+"mg-hs": [
+2026,
+false,
+93.9,
+124.9
+]
+},
+"subaru": {
+"subaru-brz": [
+2027,
+false,
+180.8,
+180.8
+],
+"subaru-e-outback": [
+2027,
+false,
+169.8,
+169.8
+],
+"subaru-forester": [
+2027,
+false,
+125.8,
+133.8
+],
+"subaru-crosstrek": [
+2026,
+false,
+114.8,
+114.8
+],
+"subaru-solterra": [
+2026,
+false,
+169.8,
+169.8
+],
+"subaru-wrx": [
+2026,
+false,
+166.8,
+183.8
+],
+"subaru-wrx-wagon": [
+2026,
+false,
+169.8,
+189.8
+]
+},
+"suzuki": {
+"suzuki-e-vitara": [
+2026,
+false,
+115.0,
+123.0
+],
+"suzuki-jimny": [
+2026,
+false,
+84.9,
+84.9
+],
+"suzuki-swift": [
+2026,
+false,
+73.0,
+73.0
+],
+"suzuki-sx4-s-cross": [
+2026,
+false,
+98.0,
+98.0
+],
+"suzuki-vitara": [
+2026,
+false,
+104.0,
+104.0
+],
+"suzuki-ignis": [
+2025,
+false,
+69.5,
+69.5
+]
+},
+"volkswagen": {
+"volkswagen-t-cross": [
+2027,
+false,
+89.8,
+106.8
+],
+"volkswagen-caddy": [
+2026,
+false,
+89.8,
+149.8
+],
+"volkswagen-golf": [
+2026,
+false,
+118.8,
+207.8
+],
+"volkswagen-golf-variant": [
+2026,
+false,
+131.8,
+207.8
+],
+"volkswagen-id.buzz": [
+2026,
+false,
+245.0,
+269.8
+],
+"volkswagen-multivan": [
+2026,
+false,
+210.0,
+257.0
+],
+"volkswagen-passat-variant": [
+2026,
+false,
+157.8,
+197.8
+],
+"volkswagen-polo": [
+2026,
+false,
+88.8,
+124.8
+],
+"volkswagen-t-roc": [
+2026,
+false,
+129.8,
+131.8
+],
+"volkswagen-tiguan": [
+2026,
+false,
+139.8,
+199.8
+]
+},
+"skoda": {
+"skoda-fabia": [
+2027,
+false,
+87.8,
+101.8
+],
+"skoda-kamiq": [
+2027,
+false,
+102.8,
+108.8
+],
+"skoda-karoq": [
+2027,
+false,
+119.8,
+119.8
+],
+"skoda-scala": [
+2027,
+false,
+100.8,
+106.8
+],
+"skoda-kodiaq": [
+2026,
+false,
+153.8,
+190.8
+],
+"skoda-octavia": [
+2026,
+false,
+109.8,
+151.8
+],
+"skoda-octavia-combi": [
+2026,
+false,
+119.8,
+161.8
+],
+"skoda-superb-combi": [
+2026,
+false,
+141.8,
+186.8
+],
+"skoda-superb-sedan": [
+2026,
+false,
+131.8,
+183.8
+]
+},
+"lexus": {
+"lexus-es": [
+2027,
+false,
+177.0,
+250.0
+],
+"lexus-is": [
+2027,
+false,
+189.0,
+214.0
+],
+"lexus-lbx": [
+2027,
+false,
+127.9,
+169.0
+],
+"lexus-ls": [
+2027,
+false,
+515.0,
+590.0
+],
+"lexus-rx": [
+2027,
+false,
+246.0,
+361.0
+],
+"lexus-ux": [
+2027,
+false,
+149.9,
+171.9
+],
+"lexus-lc": [
+2026,
+false,
+620.0,
+652.0
+],
+"lexus-lc-convertible": [
+2026,
+false,
+648.0,
+704.0
+],
+"lexus-lm": [
+2026,
+false,
+429.0,
+596.0
+],
+"lexus-nx": [
+2026,
+false,
+171.0,
+284.5
+],
+"lexus-rz": [
+2026,
+false,
+215.0,
+255.0
+]
+},
+"bmw": {
+"bmw-5-series-sedan": [
+2027,
+false,
+299.0,
+766.0
+],
+"bmw-5-series-touring": [
+2027,
+false,
+309.0,
+778.0
+],
+"bmw-7-series": [
+2027,
+false,
+485.0,
+649.0
+],
+"bmw-i5": [
+2027,
+false,
+330.0,
+330.0
+],
+"bmw-i5-touring": [
+2027,
+false,
+340.0,
+340.0
+],
+"bmw-i7": [
+2027,
+false,
+619.0,
+928.0
+],
+"bmw-ix3": [
+2027,
+false,
+245.0,
+312.0
+],
+"bmw-1-series": [
+2026,
+false,
+157.0,
+273.0
+],
+"bmw-2-series": [
+2026,
+false,
+217.0,
+375.0
+],
+"bmw-2-series-active-tourer": [
+2026,
+false,
+159.0,
+159.0
+],
+"bmw-2-series-gran-coupe": [
+2026,
+false,
+190.0,
+275.0
+],
+"bmw-3-series-sedan": [
+2026,
+false,
+219.0,
+620.0
+],
+"bmw-3-series-touring": [
+2026,
+false,
+199.0,
+628.0
+],
+"bmw-4-series": [
+2026,
+false,
+269.0,
+625.0
+],
+"bmw-4-series-convertible": [
+2026,
+false,
+355.0,
+355.0
+],
+"bmw-4-series-gran-coupe": [
+2026,
+false,
+271.0,
+324.0
+],
+"bmw-i4": [
+2026,
+false,
+279.0,
+333.0
+],
+"bmw-ix": [
+2026,
+false,
+338.0,
+488.0
+],
+"bmw-ix1": [
+2026,
+false,
+205.0,
+235.0
+],
+"bmw-ix2": [
+2026,
+false,
+243.0,
+243.0
+],
+"bmw-x1": [
+2026,
+false,
+199.0,
+220.0
+],
+"bmw-x2": [
+2026,
+false,
+226.0,
+289.0
+],
+"bmw-x3": [
+2026,
+false,
+249.0,
+383.0
+],
+"bmw-x5": [
+2026,
+false,
+354.0,
+399.0
+],
+"bmw-x6": [
+2026,
+false,
+406.0,
+406.0
+],
+"bmw-x7": [
+2026,
+false,
+529.0,
+553.5
+]
+},
+"m-benz": {
+"m-benz-glb": [
+2027,
+false,
+199.0,
+241.0
+],
+"m-benz-glc-electric": [
+2027,
+false,
+254.0,
+333.0
+],
+"m-benz-a-class": [
+2026,
+false,
+165.0,
+349.0
+],
+"m-benz-amg-gt": [
+2026,
+false,
+647.0,
+1076.0
+],
+"m-benz-amg-gt-4-door-coupe": [
+2026,
+false,
+579.0,
+579.0
+],
+"m-benz-amg-sl": [
+2026,
+false,
+676.0,
+676.0
+],
+"m-benz-b-class": [
+2026,
+false,
+180.0,
+180.0
+],
+"m-benz-c-class-estate": [
+2026,
+false,
+266.0,
+405.0
+],
+"m-benz-c-class-sedan": [
+2026,
+false,
+225.0,
+391.0
+],
+"m-benz-cla": [
+2026,
+true,
+187.0,
+225.0
+],
+"m-benz-cla-shooting-brake": [
+2026,
+true,
+194.0,
+227.0
+],
+"m-benz-cle-cabriolet": [
+2026,
+false,
+322.0,
+481.0
+],
+"m-benz-cle-coupe": [
+2026,
+false,
+289.0,
+465.0
+],
+"m-benz-e-class-estate": [
+2026,
+false,
+327.0,
+327.0
+],
+"m-benz-e-class-sedan": [
+2026,
+false,
+301.0,
+492.0
+],
+"m-benz-eqa": [
+2026,
+false,
+217.0,
+217.0
+],
+"m-benz-eqe": [
+2026,
+false,
+331.0,
+331.0
+],
+"m-benz-eqe-suv": [
+2026,
+false,
+300.0,
+359.0
+],
+"m-benz-eqs": [
+2026,
+false,
+588.0,
+588.0
+],
+"m-benz-eqs-suv": [
+2026,
+false,
+603.0,
+970.0
+],
+"m-benz-g-class": [
+2026,
+false,
+699.0,
+994.0
+],
+"m-benz-gla": [
+2026,
+false,
+190.0,
+274.0
+],
+"m-benz-glc": [
+2026,
+false,
+276.0,
+416.0
+],
+"m-benz-glc-coupe": [
+2026,
+false,
+297.0,
+624.0
+],
+"m-benz-gle": [
+2026,
+false,
+343.0,
+457.0
+],
+"m-benz-gle-coupe": [
+2026,
+false,
+367.0,
+490.0
+],
+"m-benz-gls": [
+2026,
+false,
+503.0,
+1254.3
+],
+"m-benz-maybach-sl": [
+2026,
+false,
+1196.0,
+1196.0
+],
+"m-benz-s-class": [
+2026,
+true,
+499.0,
+1214.0
+],
+"m-benz-v-class": [
+2026,
+false,
+263.0,
+360.0
+],
+"m-benz-vito-tourer": [
+2026,
+false,
+210.0,
+210.0
+]
+},
+"audi": {
+"audi-a3-sedan": [
+2026,
+false,
+359.3,
+359.3
+],
+"audi-a3-sportback": [
+2026,
+false,
+142.0,
+350.3
+],
+"audi-a5-avant": [
+2026,
+false,
+227.0,
+591.0
+],
+"audi-a5-sedan": [
+2026,
+false,
+227.0,
+591.0
+],
+"audi-a6-avant": [
+2026,
+false,
+298.0,
+356.0
+],
+"audi-a6-avant-e-tron": [
+2026,
+false,
+280.0,
+480.0
+],
+"audi-a6-sedan": [
+2026,
+false,
+288.0,
+346.0
+],
+"audi-a6-sportback-e-tron": [
+2026,
+false,
+280.0,
+480.0
+],
+"audi-a8": [
+2026,
+false,
+462.0,
+593.0
+],
+"audi-q2": [
+2026,
+false,
+139.9,
+169.9
+],
+"audi-q3": [
+2026,
+true,
+191.0,
+228.0
+],
+"audi-q3-sportback": [
+2026,
+true,
+198.0,
+235.0
+],
+"audi-q4-e-tron": [
+2026,
+false,
+219.0,
+240.0
+],
+"audi-q4-sportback-e-tron": [
+2026,
+false,
+226.0,
+251.0
+],
+"audi-q5": [
+2026,
+false,
+240.0,
+341.5
+],
+"audi-q5-sportback": [
+2026,
+false,
+251.0,
+352.5
+],
+"audi-q6": [
+2026,
+false,
+276.0,
+360.0
+],
+"audi-q6-sportback": [
+2026,
+false,
+287.0,
+370.0
+],
+"audi-q7": [
+2026,
+false,
+329.0,
+566.0
+],
+"audi-q8": [
+2026,
+false,
+413.0,
+820.0
+],
+"audi-a1-sportback": [
+2025,
+false,
+128.5,
+152.0
+],
+"audi-a7-sportback": [
+2025,
+false,
+372.5,
+785.0
+]
+},
+"volvo": {
+"volvo-ec40": [
+2027,
+false,
+179.0,
+199.0
+],
+"volvo-ex40": [
+2027,
+false,
+169.0,
+189.0
+],
+"volvo-ex90": [
+2027,
+false,
+295.0,
+385.0
+],
+"volvo-xc40": [
+2027,
+false,
+169.0,
+199.0
+],
+"volvo-xc60": [
+2027,
+false,
+239.0,
+299.0
+],
+"volvo-xc90": [
+2027,
+false,
+299.0,
+379.0
+],
+"volvo-ex30": [
+2026,
+false,
+139.9,
+174.99
+],
+"volvo-v60": [
+2026,
+false,
+199.0,
+279.0
+]
+},
+"porsche": {
+"porsche-911-carrera": [
+2027,
+false,
+758.0,
+1061.0
+],
+"porsche-911-carrera-4": [
+2027,
+false,
+907.0,
+1106.0
+],
+"porsche-911-gt3": [
+2027,
+false,
+1110.0,
+1438.0
+],
+"porsche-911-targa": [
+2027,
+false,
+1106.0,
+1106.0
+],
+"porsche-911-turbo": [
+2027,
+false,
+1451.0,
+1527.0
+],
+"porsche-cayenne": [
+2027,
+false,
+419.0,
+568.0
+],
+"porsche-cayenne-coupe": [
+2027,
+false,
+443.0,
+1008.0
+],
+"porsche-cayenne-coupe-electric": [
+2027,
+false,
+418.0,
+758.0
+],
+"porsche-cayenne-electric": [
+2027,
+false,
+398.0,
+748.0
+],
+"porsche-macan": [
+2027,
+false,
+337.0,
+520.0
+],
+"porsche-panamera": [
+2027,
+false,
+626.0,
+1270.0
+],
+"porsche-taycan": [
+2027,
+false,
+416.0,
+1032.0
+],
+"porsche-taycan-cross-turismo": [
+2027,
+false,
+475.0,
+761.0
+],
+"porsche-911-spirit-70": [
+2026,
+false,
+1333.0,
+1333.0
+]
+}
+},
+"links": {
+"https://sicar.com.tw/news/domestic": [
+"mazda-neihu-showroom-service-center-grand-opening",
+"skoda-2026-baseball-homerun-event-recap",
+"mitsubishi-outlander-4wd-5plus2-andy-test-drive",
+"kia-car-plus-long-term-lease-sportage-sorento-carnival",
+"volkswagen-pop-up-store-mitsui-outlet-park-taichung-port",
+"bmw-7-series-i7-launch-2026",
+"skoda-neihu-showroom-service-center-opening-2026",
+"lee-chang-yi-appointed-president-2027",
+"kia-selected-long-term-lease-2026",
+"2027-mx5-zinc-green-metallic",
+"jeep-avengers-doomsday-taiwan-2026-2027-lineup",
+"cmc-ai-cross-generational-talent-award-2026",
+"bentley-torcal-ev-suv-taiwan-launch%5D",
+"maserati-new-grecale-taiwan-launch-modena-v6-gt2-stradale-mc12",
+"foxtron-mitsubishi-asx-vr-e-2026-ancap-five-star",
+"kia-the-new-stonic-gt-line-taiwan-launch-939k",
+"mercedes-benz-glc-400-electric-andy-review-2026",
+"tesla-cybercab-taiwan-tour-2026",
+"t-city-ai-smart-vehicle-testing-center",
+"pgo-willy-150-test-ride-fuel-economy",
+"nissan-qashqai-e-power-q-presale-125900",
+"2026-bmw-golf-cup-taiwan-final",
+"kia-taiwan-sales-record-december-2026-promotion",
+"volvo-year-end-2026-promotion-ex30-xc40-nordic-travel",
+"ford-territory-1-5t-gasoline-pros-cons",
+"2027-mazda-cx30-test-drive-air-edition-review",
+"mazda-taiwan-november-2026-sales-cx5-record",
+"toyota-bz4x-starlight-cinema-test-drive-yilan-2026"
+],
+"https://www.giant-bicycles.com/tw/bikes/road-bikes/performance-and-racing": [
+"bikes-propel-advanced-sl-2027",
+"bikes-propel-advanced-sl-frameset-2027",
+"bikes-propel-advanced-pro-2027",
+"bikes-propel-advanced-pro-frameset-2027",
+"bikes-propel-advanced-2027",
+"bikes-tcr-advanced-sl-2027",
+"bikes-tcr-advanced-sl",
+"bikes-tcr-advanced-sl-frameset-2027",
+"bikes-tcr-advanced-sl-2025",
+"bikes-tcr-advanced-pro",
+"bikes-tcr-advanced-pro-2027",
+"bikes-tcr-advanced-pro-2025",
+"bikes-tcr-advanced-pro-frameset-2027",
+"bikes-tcr-advanced-2027",
+"bikes-tcr-advanced",
+"bikes-defy-advanced-pro-2027",
+"bikes-defy-advanced-pro",
+"bikes-defy-advanced-pro-frameset-2027",
+"bikes-defy-advanced-2027",
+"bikes-contend-sl-2027",
+"bikes-contend-sl",
+"bikes-contend",
+"bikes-scr-2024"
+],
+"https://www.giant-bicycles.com/tw/bikes/road-bikes/triathlon-and-time-trial": [
+"bikes-trinity-advanced-sl-2027",
+"bikes-trinity-advanced-sl-2025",
+"bikes-trinity-advanced-sl-frameset-2027",
+"bikes-trinity-advanced-sl-frameset-2025"
+],
+"https://www.merida-bikes.com/zh-tw/bikefinder/tag/reacto-rui-ke-duo-44/root/no-filters": [
+"5927/reacto-one",
+"5925/reacto-10k",
+"5926/reacto-team",
+"6619/reacto-team-ch",
+"5928/reacto-pro",
+"5929/reacto-9000",
+"6620/reacto-9000-ch",
+"5930/reacto-8000",
+"6635/reacto-8000-ch",
+"5931/reacto-7000",
+"5933/reacto-6000-ch",
+"6638/reacto-limited",
+"5934/reacto-5000-ch",
+"5935/reacto-4000"
+],
+"https://www.merida-bikes.com/zh-tw/bikefinder/tag/scultura-si-te-la-43/root/bikes-subcategory": [
+"6559/scultura-10k",
+"6560/scultura-team",
+"6564/scultura-6000",
+"6565/scultura-5000",
+"6566/scultura-4000"
+],
+"https://www.merida-bikes.com/zh-tw/bikefinder/tag/warp-tri-45": [
+"5672/time-warp-tri-limited-26",
+"5673/time-warp-tri-5000-26"
+],
+"https://www.canyon.com/en-tw/road-bikes/": [
+"endurace-cf-slx-8-di2/4432",
+"speedmax-cfr-axs/4524",
+"speedmax-cfr-di2/4525",
+"aeroad-cf-slx-8-axs/4532",
+"endurace-cf-7/4427",
+"aeroad-cf-slx-7-di2/4531",
+"aeroad-cf-slx-7-axs/4530",
+"endurace-allroad/4477",
+"endurace-cf-slx-7-axs/4431",
+"speedmax-cf-7-di2-race/4137",
+"aeroad-cf-slx-8-di2/4533",
+"aeroad-cfr-di2/4480",
+"endurace-cf-8-di2/4429",
+"ultimate-cf-slx-8-di2/4372",
+"ultimate-cf-7/4367",
+"speedmax-cfr-tt/4254",
+"aeroad-cfr-axs/4478",
+"endurace-cf-slx-9-di2/4423",
+"endurace-cfr-di2/4434",
+"speedmax-cf-slx-8-di2/4135",
+"speedmax-cf-slx-7-di2/4253"
+]
+},
+"patch": {},
+"added": [],
+"news": [],
+"fails": 0,
+"checked": "2026-12-28"
+}
