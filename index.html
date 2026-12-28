@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣車款比較</title>
+<meta name="claude:search" content="台灣在售汽車、公路車、三鐵車與輪組的價格性能比較網站。可依品牌、類型、動力與預算篩選，最多四款並排比較，並列出新車上市與預售消息。紅白配色，清單附價格區間條。Taiwan car and road bike comparison, spec sheet, price guide.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161314);--ink:light-dark(#1b1617,#f4eeee);--mute:light-dark(#6a6062,#b3a7a9);--line:light-dark(#e2dcdc,#3a3234);--soft:light-dark(#f5f1f1,#231e1f);--red:light-dark(#c8102e,#ff5a6e);--hero:light-dark(#c8102e,#8f0b20);--best:light-dark(#fde8eb,#46171f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip;padding-bottom:84px}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--hero);color:#fff;overflow:hidden}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:end;padding-top:26px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;font-weight:900;margin:0 0 10px}
+header p{margin:0 0 26px;max-width:30em}
+header svg{width:100%;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:13px 14px 10px;min-height:48px;color:var(--ink);text-decoration:none;font-weight:700;border-bottom:4px solid transparent}
+nav a[aria-current]{border-color:var(--red);color:var(--red)}
+a{color:var(--red)}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;padding-block:18px 12px}
+.f label{font-size:13px;color:var(--mute);display:block}
+input,select,button{font:inherit}
+.f input,.f select,td select{width:100%;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 10px}
+button{min-height:44px;border-radius:6px;border:1px solid var(--red);background:transparent;color:var(--red);font-weight:700;padding:0 14px;cursor:pointer;white-space:nowrap}
+button.on,button.go{background:var(--hero);border-color:var(--hero);color:#fff}
+.cnt{color:var(--mute);font-size:14px;margin:0 0 6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cnt button{min-height:32px;border:0;padding:0;text-decoration:underline}
+.r{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,2fr) minmax(0,2.2fr) auto;gap:8px 20px;align-items:center;border-top:1px solid var(--line);padding-block:13px}
+.r h3{margin:0;font-size:18px;line-height:1.3}.r small,.mute{color:var(--mute);font-size:13px}
+.p{font:600 22px/1.2 "Barlow Semi Condensed","Noto Sans TC",sans-serif}
+.p small{font:400 13px "Noto Sans TC",sans-serif}
+.t{height:6px;background:var(--soft);border-radius:3px;margin-top:6px;position:relative}.t i{position:absolute;inset-block:0;background:var(--red);border-radius:3px;min-width:6px}
+.s{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px}.s b{font:600 18px "Barlow Semi Condensed","Noto Sans TC",sans-serif}
+.us{font:700 13px "Noto Sans TC",sans-serif;border:1px solid var(--ink);border-radius:4px;padding:1px 5px;vertical-align:3px}
+.tx{font-size:14px}.tx b{font:600 18px "Barlow Semi Condensed",sans-serif}
+#more{display:block;margin:16px auto}
+#tray{position:fixed;inset:auto 0 0;background:var(--ink);color:var(--bg);z-index:9}
+#tray .w{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-block:10px}
+#tray span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-block:8px 20px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top;min-width:150px}
+.name{min-width:104px;width:120px;font-weight:500;color:var(--mute);font-size:14px;position:sticky;inset-inline-start:0;background:var(--bg)}
+thead th:not(.name){font-size:17px}td.best{background:var(--best);font-weight:700}td .p{font-size:20px}
+td .t{max-width:220px}
+h2{font-size:26px;line-height:1.2;margin:26px 0 6px}
+.n{display:grid;grid-template-columns:110px 64px minmax(0,1fr) auto;gap:4px 16px;border-top:1px solid var(--line);padding-block:14px;align-items:baseline}
+.n b{font-size:17px}.tag{font-size:13px;font-weight:700;color:var(--red)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding-block:20px;font-size:14px;color:var(--mute)}
+footer p{max-width:70ch;margin:0 0 8px}
+@media(max-width:760px){header .w{grid-template-columns:minmax(0,1fr);gap:0}header p{margin-bottom:8px}header svg{max-height:170px}.f{grid-template-columns:1fr 1fr}.f .q{grid-column:1/-1}
+.r{grid-template-columns:minmax(0,1fr) auto}.r .sp,.r .pr{grid-column:1/-1}.r .bt{grid-column:2;grid-row:1}.n{grid-template-columns:minmax(0,1fr) auto}.n>div{grid-column:1/-1}.name{width:84px;min-width:84px}}
+</style></head><body>
+<header><div class="w"><div><h1>台灣車款比較</h1><p>汽車、公路車、三鐵車與輪組，價格性能一次比清楚。</p></div>
+<svg viewBox="0 0 640 210" role="img" aria-label="一輛休旅車與一輛公路車並排在路上"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eed5d8"/></linearGradient></defs>
+<path d="M0 150Q90 92 190 128T400 96T640 126V210H0Z" fill="#a50c25" opacity=".55"/><path d="M0 184H640V210H0Z" fill="#2a1a1d"/><path d="M20 198h60m50 0h60m50 0h60m50 0h60m50 0h60m50 0h60" stroke="#fff" stroke-width="3"/>
+<ellipse cx="172" cy="186" rx="158" ry="6" fill="#000" opacity=".35"/>
+<path d="M22 166Q18 128 34 118L84 108Q112 66 142 62H222Q246 64 268 104L306 114Q324 120 324 150V166Q322 174 312 174H36Q24 174 22 166Z" fill="url(#g)"/>
+<path d="M100 106Q122 74 144 72H176V106ZM186 72H218Q236 74 252 106H186Z" fill="#33262a"/><path d="M144 72H160L134 106H100Q122 74 144 72Z" fill="#5a474c"/>
+<path d="M22 146H324V166Q322 174 312 174H36Q24 174 22 166Z" fill="#b9989d" opacity=".6"/><path d="M302 118l20 8v10h-20z" fill="#ffd9a0"/><path d="M24 126h16v14H22z" fill="#ff5a6e"/><path d="M181 108v50M194 118h16M104 118h16" stroke="#b9989d" stroke-width="3"/>
+<g fill="#1d1416"><circle cx="86" cy="164" r="25"/><circle cx="262" cy="164" r="25"/></g><g fill="#cfc3c5"><circle cx="86" cy="164" r="14"/><circle cx="262" cy="164" r="14"/></g><g fill="#1d1416"><circle cx="86" cy="164" r="4"/><circle cx="262" cy="164" r="4"/></g>
+<ellipse cx="490" cy="187" rx="118" ry="5" fill="#000" opacity=".35"/>
+<g fill="none" stroke="#1d1416"><circle cx="418" cy="142" r="42" stroke-width="9"/><circle cx="566" cy="142" r="42" stroke-width="9"/></g><path d="M418 100v84M376 142h84M388 112l60 60M448 112l-60 60M566 100v84M524 142h84M536 112l60 60M596 112l-60 60" stroke="#fff" opacity=".45"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M484 146L542 78L464 74L484 146L418 142L467 84" stroke-width="8"/><path d="M538 62L546 88Q552 116 566 142" stroke-width="8"/><path d="M464 74L459 54" stroke-width="6"/></g>
+<path d="M442 50q16-5 34 1" stroke="#1d1416" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M536 60h22q14 2 10 15t-14 9" stroke="#1d1416" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="484" cy="146" r="13" fill="none" stroke="#1d1416" stroke-width="5"/><path d="M484 146l14 20h10M418 142l66-11M418 148l66 11" stroke="#1d1416" stroke-width="3" fill="none"/></svg></div></header>
+<nav><div class="w" id="nav"><a href="#cars">汽車</a><a href="#bikes">公路車</a><a href="#tri">三鐵車</a><a href="#wheels">輪組</a><a href="#compare">並排比較</a><a href="#launches">新車動態</a></div></nav>
+<main class="w" id="main"><p class="mute">載入車款資料中…</p></main>
+<footer><div class="w"><p>價格為公開資料整理的參考價，各筆附來源連結，實際售價請以原廠或車店為準。空白或「未提供」代表來源沒有列出，並非沒有該項數值。</p><p>汽車馬力在油電車採系統綜效馬力；油電扭力只列出來源標明系統值的車型。油耗為能源測試的平均值。標示「美元」的項目沒有查到台灣定價，列的是美元售價。「含稅估算」以 1 美元約 33.1 元換算，再加關稅（整車 6%、輪組 5%）與營業稅 5%，排序、預算與比較都用這個金額。估算未含國際運費與保險，這兩項也要課稅，所以實付會更高；實際稅額以海關核定為準。Zipp 為前後輪單價相加，Merida 三鐵車為澳洲定價換算。</p><p id="stamp"></p></div></footer>
+<div id="tray" hidden><div class="w"><span id="tl"></span><button class="go" id="tg">比較</button></div></div>
+<script type="module">
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),nf=x=>Number(x).toLocaleString('en-US');
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem('twcar.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('twcar.'+k,JSON.stringify(v))}catch{}}};
+const names=['cars','bikes','wheels','news','meta'];let D={};
+try{const a=await Promise.all(names.map(async n=>{const r=await fetch(`data/${n}.json`);if(!r.ok)throw 0;return r.json()}));names.forEach((n,i)=>D[n]=a[i])}
+catch{$('main').innerHTML='<p>資料沒有載入成功，請重新整理頁面。</p>';throw new Error('data')}
+$('stamp').textContent='資料更新：'+D.meta.updated;
+const uniq=a=>[...new Set(a)].filter(Boolean);
+const set={cars:D.cars,bikes:D.bikes.filter(b=>b.kind!='三鐵'),tri:D.bikes.filter(b=>b.kind=='三鐵'),wheels:D.wheels};
+const kindOf=v=>v=='tri'?'bikes':v;
+let F=LS.get('f',{}),cmp=LS.get('cmp',{kind:'cars',ids:['toyota-corolla-cross-2026','honda-hr-v-2026','ford-territory-2026'],trim:{},demo:1}),lim=40;
+const pmin=x=>x.min??x.price??null,pmax=x=>x.max??x.price??null;
+const wan=x=>nf(+(x).toFixed(1));
+const budgets={cars:[80,100,150,200,300,500],bikes:[50000,100000,200000,300000],tri:[200000,300000],wheels:[25000,50000,75000]};
+const label={cars:x=>`${x} 萬以下`,bikes:x=>`${x/1e4} 萬以下`,tri:x=>`${x/1e4} 萬以下`,wheels:x=>`${x/1e4} 萬以下`};
+const sorts={cars:{hot:'11 月熱銷',lo:'價格低到高',hi:'價格高到低',hp:'馬力高到低',eco:'油耗佳到差',range:'續航長到短'},bikes:{lo:'價格低到高',hi:'價格高到低',kg:'重量輕到重'},tri:{lo:'價格低到高',hi:'價格高到低'},wheels:{lo:'價格低到高',hi:'價格高到低',g:'重量輕到重'}};
+const best=(c,k)=>c.trims.reduce((m,t)=>t[k]==null?m:Math.max(m??0,t[k]),null);
+const key={hot:x=>x.sold==null?null:-x.sold,lo:pmin,hi:x=>pmax(x)==null?null:-pmax(x),hp:x=>best(x,'hp')&&-best(x,'hp'),eco:x=>best(x,'kml')&&-best(x,'kml'),range:x=>best(x,'range')&&-best(x,'range'),kg:x=>x.kg,g:x=>x.g};
+const opt=(v,t,s)=>`<option value="${E(v)}"${String(s??'')==String(v)?' selected':''}>${E(t)}</option>`;
+const sel=(id,l,o,s,all)=>`<label>${l}<select id="${id}" data-f="${id.split('-')[1]}">${all?opt('',all,s):''}${o.map(x=>Array.isArray(x)?opt(x[0],x[1],s):opt(x,x,s)).join('')}</select></label>`;
+function price(x,k){
+ if(k=='cars')return `<span class="p">${wan(x.min)}${x.max!=x.min?' – '+wan(x.max):''} <small>萬</small></span>`;
+ if(x.price==null)return '<span class="mute">價格未公布</span>';
+ return x.usd?`<span class="p"><span class="us">美元</span> US$${nf(x.usd)}</span> <small>${E(x.priceType)}</small><br><span class="tx">含稅估算約 <b>${wan(x.price/1e4)}</b> 萬元<small>（未含運費）</small></span>`:`<span class="p">${nf(x.price)} <small>元</small></span> <small>${E(x.priceType)}</small>`}
+function bar(x,list){const lo=Math.log(Math.min(...list.map(pmin).filter(v=>v!=null))),hi=Math.log(Math.max(...list.map(pmax).filter(v=>v!=null))),a=pmin(x);if(a==null)return'';const L=(Math.log(a)-lo)/(hi-lo)*98,R=(Math.log(pmax(x))-lo)/(hi-lo)*98;return `<div class="t"><i style="left:${L}%;width:${Math.max(R-L,1)}%"></i></div>`}
+const rng=(c,k,u)=>{const a=c.trims.map(t=>t[k]).filter(v=>v!=null);if(!a.length)return'';const m=Math.min(...a),M=Math.max(...a);return `<b>${m==M?m:m+'–'+M}</b> ${u}`};
+function spec(x,k){let a;
+ if(k=='cars'){const z=c=>{const v=c.trims.map(t=>t.z100).filter(v=>v!=null);return v.length?`零百最快 <b>${Math.min(...v)}</b> 秒`:''};a=[rng(x,'hp','hp'),rng(x,'kml','km/L'),x.trims.some(t=>t.range)?'純電續航 '+rng(x,'range','km'):'',z(x)]}
+ else if(k=='wheels')a=[x.g?`<b>${nf(x.g)}</b> g`:'',x.front?`框高 <b>${x.front==x.rear?x.front:x.front+'/'+x.rear}</b> mm`:'',x.inner?`內寬 <b>${x.inner}</b> mm`:''];
+ else a=[E(x.group),E(x.wheels),x.kg?`<b>${x.kg}</b> kg`:'',x.pm?'附功率計':''];
+ a=a.filter(Boolean);return a.length?a.map(s=>`<span>${s}</span>`).join(''):`<span class="mute">性能資料待補</span>`}
+const sub=(x,k)=>k=='cars'?`${x.year} 年式・${x.body}${x.fuel.length?'・'+x.fuel.join('／'):''}${x.sold?`・11 月掛牌 ${nf(x.sold)}`:''}`:k=='wheels'?'公路車輪組':x.kind;
+function hits(v){const f=F[v]||{},q=(f.q||'').toLowerCase().trim();let a=set[v].filter(x=>(!q||(x.brand+' '+x.model).toLowerCase().includes(q))&&(!f.brand||x.brand==f.brand)&&(!f.body||x.body==f.body)&&(!f.kind||x.kind==f.kind)&&(!f.fuel||x.fuel.includes(f.fuel))&&(!f.cur||(f.cur=='usd')==!!x.usd)&&(!f.max||(pmin(x)!=null&&pmin(x)<=+f.max)));
+ const s=f.sort||Object.keys(sorts[v])[0];return a.map((x,i)=>[x,key[s](x),i]).sort((a,b)=>(a[1]==null)-(b[1]==null)||(a[1]-b[1])||pmin(a[0])-pmin(b[0])||a[2]-b[2]).map(x=>x[0])}
+function rows(v){const k=kindOf(v),a=hits(v);$('list').innerHTML=`<p class="cnt"><span>${a.length} 款</span><button id="clr">清除篩選</button></p>`+(a.slice(0,lim).map(x=>{const on=cmp.kind==k&&!cmp.demo&&cmp.ids.includes(x.id);return `<article class="r"><div><h3>${E(x.brand)} ${E(x.model)}</h3><small>${E(sub(x,k))}${x.note?'・'+E(x.note):''}・<a href="${E(x.src)}">來源</a>${x.priceSrc?`・<a href="${E(x.priceSrc)}">報價</a>`:''}</small></div><div class="pr">${price(x,k)}${bar(x,set[v])}</div><div class="s sp">${spec(x,k)}</div><div class="bt"><button data-add="${E(x.id)}" class="${on?'on':''}" aria-pressed="${on}" aria-label="${on?'移除':'加入'}比較 ${E(x.model)}">${on?'已加入':'加入比較'}</button></div></article>`}).join('')||'<p>沒有符合的車款，放寬預算或清除篩選再試。</p>')+(a.length>lim?`<button id="more">再顯示 ${Math.min(40,a.length-lim)} 款</button>`:'')}
+function listView(v){const f=F[v]||{},s=set[v];$('main').innerHTML=`<div class="f"><label class="q">搜尋<input id="${v}-q" data-f="q" type="search" placeholder="品牌或車款" value="${E(f.q||'')}"></label>`+sel(v+'-brand','品牌',uniq(s.map(x=>x.brand)),f.brand,'全部品牌')+(v=='cars'?sel('cars-body','車身',uniq(s.map(x=>x.body)),f.body,'全部車身')+sel('cars-fuel','動力',['汽油','輕油電','油電','插電','純電','柴油'],f.fuel,'全部動力'):v=='bikes'?sel('bikes-kind','類型',uniq(s.map(x=>x.kind)),f.kind,'全部類型'):'')+(v!='cars'?sel(v+'-cur','定價幣別',[['twd','台幣定價'],['usd','美元定價']],f.cur,'全部'):'')+sel(v+'-max','預算（入門價）',budgets[v].map(b=>[b,label[v](b)]),f.max,'不限')+sel(v+'-sort','排序',Object.entries(sorts[v]),f.sort)+'</div><div id="list"></div>';rows(v)}
+function compareView(){const src=D[cmp.kind],it=cmp.ids.map(i=>src.find(x=>x.id==i)).filter(Boolean);
+ if(!it.length){$('main').innerHTML='<h2>還沒有選車</h2><p>到汽車、公路車、三鐵車或輪組清單，按「加入比較」，最多可以放四款。</p>';return}
+ const T=it.map(x=>x.trims?.[cmp.trim[x.id]??0]);let R;
+ if(cmp.kind=='cars')R=[['售價','萬',(x,t)=>t?.price??x.min,-1],['動力','',(x,t)=>t?.fuel??x.fuel.join('／')],['最大馬力','hp',(x,t)=>t?.hp,1],['最大扭力','kgm',(x,t)=>t?.kgm,1],['平均油耗','km/L',(x,t)=>t?.kml,1],['純電續航','km',(x,t)=>t?.range,1],['0–100 加速','秒',(x,t)=>t?.z100,-1],['車身','',x=>x.body],['車長','mm',x=>x.dim?.l],['車寬','mm',x=>x.dim?.w],['車高','mm',x=>x.dim?.h],['軸距','mm',x=>x.dim?.wb,1],['車重（入門）','kg',x=>x.dim?.kg],['行李廂','L',x=>x.dim?.boot,1],['11 月掛牌','輛',x=>x.sold]];
+ else if(cmp.kind=='wheels')R=[['售價','元',x=>x.price,-1],['重量','g',x=>x.g,-1],['前框高','mm',x=>x.front],['後框高','mm',x=>x.rear],['內寬','mm',x=>x.inner],['價格性質','',x=>x.priceType]];
+ else R=[['售價','元',x=>x.price,-1],['類型','',x=>x.kind],['變速系統','',x=>x.group],['輪組','',x=>x.wheels],['功率計','',x=>x.pm?'附':''],['重量','kg',x=>x.kg,-1],['價格性質','',x=>x.priceType]];
+ $('main').innerHTML=`<h2>並排比較</h2><p class="mute">${cmp.demo?'先放三款熱門休旅當範例，加入自己的車款後就會換掉。':'最多四款，底色標示該項最佳值。'}${cmp.kind=='cars'?'可切換車型看不同規格。':''}</p><div class="scroll"><table><thead><tr><th class="name">車款</th>${it.map(x=>`<th>${E(x.brand)}<br>${E(x.model)}</th>`).join('')}</tr></thead><tbody>`+(cmp.kind=='cars'?`<tr><td class="name">車型</td>${it.map(x=>`<td>${x.trims.length?`<select id="trim-${E(x.id)}" data-trim="${E(x.id)}" aria-label="${E(x.model)} 車型">${x.trims.map((t,i)=>opt(i,t.name,cmp.trim[x.id]??0)).join('')}</select>`:'<span class="mute">車型明細待補</span>'}</td>`).join('')}</tr>`:'')+R.map(([l,u,g,d])=>{const v=it.map((x,i)=>g(x,T[i])),nums=v.filter(a=>typeof a=='number');if(!v.some(a=>a!=null&&a!==''))return'';const top=d&&nums.length>1&&new Set(nums).size>1?(d>0?Math.max:Math.min)(...nums):null,mx=Math.max(...nums);return `<tr><td class="name">${l}</td>${v.map((a,i)=>a==null||a===''?'<td class="mute">未提供</td>':typeof a=='number'?`<td class="${a===top?'best':''}">${l=='售價'&&it[i].usd?price(it[i],cmp.kind):`<span class="p">${nf(a)}<small> ${u}${l=='售價'&&cmp.kind=='cars'&&!T[i]?'起':''}</small></span>`}${d?`<div class="t"><i style="left:0;width:${a/mx*100}%"></i></div>`:''}</td>`:`<td>${E(a)}</td>`).join('')}</tr>`}).join('')+`<tr><td class="name"></td>${it.map(x=>`<td><a href="${E(x.src)}">資料來源</a><br><button data-rm="${E(x.id)}" style="margin-top:8px">移除</button></td>`).join('')}</tr></tbody></table></div>`}
+function newsView(){const s=D.news.slice().sort((a,b)=>b.date.localeCompare(a.date)),d=x=>x.when||x.date.replaceAll('-','/');const sec=(t,a)=>a.length?`<h2>${t}</h2>`+a.map(x=>`<article class="n"><span>${E(x.status=='預告'?x.date.slice(0,4)+' 年':d(x))}</span><span class="tag">${E(x.status)}</span><div><b>${E(x.title)}</b><br><small class="mute">${E(x.kind)}${x.note?'・'+E(x.note):''}・<a href="${E(x.src)}">來源</a></small></div><span>${E(x.price)}</span></article>`).join(''):'';
+ $('main').innerHTML=sec('最近上市與預售',s.filter(x=>x.status!='預告'))+sec('接下來值得等的車',s.filter(x=>x.status=='預告').reverse())}
+function tray(){const n=cmp.demo?0:cmp.ids.length;$('tray').hidden=!n||view()=='compare';$('tl').textContent=n?`已選 ${n} 款：`+cmp.ids.map(i=>D[cmp.kind].find(x=>x.id==i)?.model).filter(Boolean).join('、'):''}
+const view=()=>['cars','bikes','tri','wheels','compare','launches'].includes(location.hash.slice(1))?location.hash.slice(1):'cars';
+function go(){const v=view();lim=40;document.querySelectorAll('#nav a').forEach(a=>a.hash=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));v=='compare'?compareView():v=='launches'?newsView():listView(v);tray()}
+const save=()=>LS.set('cmp',cmp);
+addEventListener('hashchange',()=>{go();scrollTo(0,Math.min(scrollY,document.querySelector('nav').offsetTop))});
+$('tg').onclick=()=>location.hash='compare';
+const filt=e=>{const k=e.target.dataset.f;if(!k)return;const v=view();(F[v]??={})[k]=e.target.value;LS.set('f',F);lim=40;rows(v)};
+$('main').addEventListener('input',filt);
+$('main').addEventListener('change',e=>{const t=e.target.dataset.trim;if(t){cmp.trim[t]=+e.target.value;save();compareView();$('trim-'+t)?.focus()}});
+$('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=view();
+ if(b.id=='more'){lim+=40;rows(v)}
+ else if(b.id=='clr'){F[v]={};LS.set('f',F);listView(v)}
+ else if(b.dataset.rm){cmp.ids=cmp.ids.filter(i=>i!=b.dataset.rm);cmp.demo=0;save();compareView()}
+ else if(b.dataset.add){const k=kindOf(v),id=b.dataset.add;if(cmp.demo||cmp.kind!=k)cmp={kind:k,ids:[],trim:{}};
+  if(cmp.ids.includes(id))cmp.ids=cmp.ids.filter(i=>i!=id);else if(cmp.ids.length>=4){$('tray').hidden=false;$('tl').textContent='最多比較四款，請先移除一款';return}else cmp.ids.push(id);save();rows(v);tray();document.querySelector(`[data-add="${CSS.escape(id)}"]`)?.focus()}});
+go();
+}
+</script></body></html>

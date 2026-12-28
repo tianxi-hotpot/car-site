@@ -1,0 +1,107 @@
+toyota-crown-crossover-2027>貴族版,157,油電,230;皇家版,195,油電,348
+toyota-corolla-sport-2026>2.0 The 60th,96.9,汽油,171
+toyota-prius-phev-2026>2.0 旗艦,129.9,插電,223;2.0 鉑金,137.9,插電,223
+toyota-urban-2026>2WD,127,純電,174,19.6,~,483
+toyota-bz-2026>4X,128,純電,227,27.4,~,743
+toyota-sienna-2026>2.5 Hybrid 旗艦,239,油電,247;2.5 Hybrid 鉑金,296,油電,247
+toyota-granvia-2026>8 人座豪華,175.2,柴油,177;8 人座旗艦,189.9,柴油,177;9 人座頂級,199.3,柴油,177;6 人座旗艦,205,柴油,177;9 人座旗艦,205,柴油,177
+toyota-hilux(new)-2026>2.8,161.9,柴油,204
+toyota-land-cruiser-2026>2.8 越野探索版,288,輕油電,204;2.8 越野極境版,290,輕油電,204
+toyota-gr-yaris-2026>1.6 手排,195,汽油,280;1.6 自排,199,汽油,280
+honda-civic-2027>e:HEV,128.9,油電,184,32.1
+honda-zr-v-2026>e:HEV,119.9,油電,184,32.1
+honda-prelude-2027>e:HEV,174.9,油電,184
+mazda-cx-60-2027>25S Elite Plus,129.9,汽油,192;25S AWD Exclusive,139.9,汽油,192;33T AWD Premium Sport,171.9,輕油電,284
+mazda-cx-90-2027>33T AWD Elite Plus,171.9,輕油電,345;33T AWD Premium,189.9,輕油電,345;33T Premium Captain Seat,201.9,輕油電,345
+mazda-mx-5-2027>2.0,140,汽油,184;2.0 RS,150,汽油,184;2.0 RF,159,汽油,184
+mazda-2-2026>淬鍊版,64.9,汽油,116
+hyundai-mufasa-2026>GLA,85.9,汽油,160;GLB,89.9,汽油,160;GLC,94.9,汽油,160
+hyundai-custin-2026>GLT-A,130.9,汽油,170;GLT-B,147.9,汽油,170;GLT-C,155.9,汽油,236;GLT-D,158.9,汽油,236;Royal,163.9,汽油,236
+hyundai-inster-2026>EV400-A,94.9,純電,97,15,~,416;EV400-B,104.9,純電,97,15,~,413;EV450,109.9,純電,115,15,~,465
+kia-picanto-2026>1.2 Trendy,59.9,汽油,79;1.2 Apex,67.9,汽油,79;1.2 Cappuccino Edition,70.9,汽油,79
+kia-stonic-2026>1.0T Signature,89.9,輕油電,115
+kia-sorento-2026>Hybrid Trendy 7 人座,169.9,油電,215,37.4;Hybrid Apex 7 人座,179.9,油電,215,37.4;Hybrid Signature AWD 7 人座,194.9,油電,215,37.4
+kia-carnival-2027>Trendy 7 人座,167.9,柴油,194;Apex 7 人座,187.9,柴油,194;Apex 8 人座,191.9,柴油,194;Signature 7 人座,208.9,柴油,194;Signature 8 人座,212.9,柴油,194
+ford-kuga-2026>1.5T Vignale,93.9,汽油,187
+ford-mustang-2026>EcoBoost Premium,191.9,汽油,305;GT Premium,238.9,汽油,446;Dark Horse Premium,261.9,汽油,454
+ford-tourneo-conect-2026>2.0 Active,129.8,柴油,122
+tesla-model-3-2026>Long Range 後輪驅動,174.99,純電,~,~,~,711,5.2;Performance,233.79,純電,460,~,~,568,3.1
+mg-hs-2026>1.5T 旗艦版,93.9,汽油,180;1.5T MAX,93.9,汽油,180;2.0T MAX,109.9,汽油,223;PHEV MAX,124.9,插電,291,49
+mg-zs-2027>1.5 玩家版,69.9,汽油,120;1.5 玩美版,72.9,汽油,120
+mg-g50-plus-2026>1.5T 旗艦版,108.5,汽油,180;1.5T 座享幸福特仕版,109.9,汽油,180;1.5T 酷涼特仕版,113.5,汽油,180
+subaru-crosstrek-2026>2.0 i-S EyeSight,114.8,汽油,156
+subaru-wrx-2026>High 2.4,166.8,汽油,275;tS 2.4,183.8,汽油,275
+suzuki-jimny-2026>1.5 GLX,84.9,汽油,102
+suzuki-sx4-s-cross-2026>2WD,98,輕油電,110
+suzuki-vitara-2026>S AllGrip,104,輕油電,110
+suzuki-e-vitara-2026>2WD,115,純電,174,19.6,~,516;AllGrip-e,123,純電,~,~,~,444
+toyota-vios-2026>1.5 經典,60.9,汽油,107,14.3,17.3;1.5 豪華,67.5,汽油,107,14.3
+toyota-alphard-2026>2.5 Hybrid,316,油電,250;2.5 PHEV,330,插電,306
+toyota-gr86-2026>2.4 手排 Brembo,177,汽油,234;2.4 自排 Brembo,178,汽油,234
+toyota-gr-supra-2026>3.0T Premium 手排,266,汽油,340;3.0T Premium 自排,269,汽油,340;3.0T Track Edition,280,汽油,340
+volkswagen-polo-2026>230 TSI Life,88.8,汽油,116;230 TSI Advance,94.8,汽油,116;230 TSI R-Line,99.8,汽油,116;GTI,124.8,汽油,207
+volkswagen-t-cross-2027>230 TSI Life,89.8,汽油,115;230 TSI Tech,99.8,汽油,115;230 TSI Style Design,106.8,汽油,115
+volkswagen-t-roc-2026>280 eTSI Style Design,129.8,輕油電,150;極夜曜影版,131.8,輕油電,150
+volkswagen-tiguan-2026>280 eTSI Elegance,139.8,輕油電,150;280 eTSI Elegance Premium,150.8,輕油電,150;330 TSI Elegance Premium,169.8,汽油,204;430 TSI R-Line Performance,199.8,汽油,265
+volkswagen-passat-variant-2026>330 TSI Elegance,157.8,汽油,204;330 TSI R-Line,182.8,汽油,204;430 TSI R-Line Performance,197.8,汽油,265
+volkswagen-id.buzz-2026>PRO S,245,純電,286,57,~,487;PRO S 六座版,245,純電,286,57,~,487;GTX,269.8,純電,340,57,~,379
+skoda-octavia-combi-2026>1.5 TSI Joy,119.8,輕油電,115;1.5 TSI,131.8,輕油電,150;2.0 TSI 4x4,142.8,汽油,204;RS 2.0 TSI,161.8,汽油,265
+skoda-fabia-2027>1.0 TSI 動能版,87.8,汽油,115;1.0 TSI 豪華動能版,92.8,汽油,115;1.5 TSI 豪華菁英版,101.8,汽油,150
+skoda-scala-2027>1.0 TSI 豪華動能版,100.8,汽油,115;1.5 TSI 豪華菁英版,106.8,汽油,150
+skoda-kamiq-2027>1.0 TSI 豪華動能版,102.8,汽油,115;1.5 TSI 豪華菁英版,108.8,汽油,150
+skoda-karoq-2027>1.5 TSI Sport,119.8,汽油,150
+skoda-kodiaq-2026>1.5 TSI 冠軍榮耀版,153.8,輕油電,150;1.5 TSI,154.8,輕油電,150;2.0 TSI 4x4 冠軍榮耀版,173.8,汽油,204;2.0 TSI 4x4,174.8,汽油,204;RS 4x4,190.8,汽油,265
+skoda-superb-combi-2026>1.5 TSI,141.8,輕油電,150;2.0 TSI Sportline,172.8,汽油,204;2.0 TSI SportPlus 4x4,186.8,汽油,265
+lexus-lbx-2026>Active,127.9,油電,136;Active+,131,油電,136;Cool,141,油電,136;Relax,143,油電,136;Relax+,169,油電,136
+lexus-ux-2026>300h 豪華版,149.9,油電,199;300h F Sport Design,171.9,油電,199
+lexus-rx-2026>350 豪華版,246,汽油,279;350h 豪華版,256,油電,250;350 頂級版,268,汽油,279;350h 頂級版,278,油電,250;350 F Sport,295,汽油,279;350 旗艦版,295,汽油,279;350h 旗艦版,305,油電,250;450h+ 豪華版,315,插電,309;450h+ 旗艦版,355,插電,309;500h F Sport Performance,361,油電,371
+lexus-rz-2026>500e 豪華版,215,純電,380,~,~,463;500e 旗艦版,235,純電,380,~,~,463;550e F Sport,255,純電,408,~,~,451
+lexus-is-2026>300h 豪華版,189,油電,223;300h 旗艦版,199,油電,223;300h F Sport,214,油電,223
+lexus-lm-2026>350h 七人座,429,油電,250;500h 六人座,459,油電,371;350h 四人座,566,油電,250;500h 四人座,596,油電,371
+bmw-1-series-2026>120 Sport,157,輕油電,156;120 M Sport,185,輕油電,156;M135 xDrive,270,汽油,300;M135 Boost+ Edition,273,汽油,300
+bmw-5-series-sedan-2026>520i M Sport,299,輕油電,190;530i M Sport,339,輕油電,258;M5,766,插電,727
+bmw-x1-2026>sDrive18i M Sport,199,汽油,136;sDrive20i M Sport,220,輕油電,156
+bmw-x3-2026>20 xDrive xLine,249,輕油電,190;20 xDrive M Sport,277,輕油電,190;M50 xDrive Pure Edition,339,輕油電,381;M50 xDrive,383,輕油電,381
+bmw-x5-2026>xDrive30d M Sport 鉑金版,354,輕油電,286;xDrive40i M Sport 鉑金版,399,輕油電,381
+bmw-ix1-2026>eDrive20 xLine,205,純電,204,25.5,~,545;xDrive30 xLine,235,純電,313,50.4,~,526
+bmw-i4-2026>eDrive40,279,純電,340,43.8,~,669;M60 xDrive,333,純電,601,81.1,~,594
+bmw-i5-2026>eDrive40 M Sport,329,純電,340,43.8,~,674;M60 xDrive,485,純電,601,83.6,~,592
+m-benz-a-class-2026>A180 摘星版,165,輕油電,136;AMG A35 4MATIC,243,輕油電,306;AMG A45 S 4MATIC+,349,汽油,421
+m-benz-cla(new)-2026>200 EQ,187,純電,224,34.2,~,565;180,192,輕油電,136;250+ EQ,220,純電,272,34.2,~,752;220,225,輕油電,190
+m-benz-c-class-sedan-2026>C180 星耀版,225,輕油電,170;C200 星耀版,261,輕油電,204;C300 星耀版,305,輕油電,258;AMG C43 4MATIC,391,輕油電,421
+m-benz-e-class-sedan-2026>E200 Luxury,301,輕油電,204;E300 星耀版,355,輕油電,258;E300 Exclusive,362,輕油電,258;AMG E53 Hybrid 4MATIC+,492,插電,585
+m-benz-s-class(new)-2026>S350d 4MATIC,499,輕油電,313;S450 4MATIC L,599,輕油電,381;S450 4MATIC L Exclusive,675,輕油電,381;S580 4MATIC L Exclusive,855,輕油電,537;Maybach S580 4MATIC,1214,輕油電,537
+m-benz-gla-2026>180 摘星版,190,輕油電,136;200 摘星版,216,輕油電,163;AMG 35 4MATIC,274,輕油電,306
+m-benz-glb-2026>180 摘星版,201,輕油電,136;200 摘星版,228,輕油電,163;AMG 35 4MATIC,308,輕油電,306
+m-benz-gle-2026>300d 4MATIC,343,輕油電,269;450 4MATIC,415,輕油電,381;AMG 53 4MATIC+,457,輕油電,435
+m-benz-eqa-2026>250+,217,純電,190,39.3,~,606
+audi-a6-sedan-2026>TFSI 150kW,288,汽油,204;TFSI quattro 200kW S-Line,346,輕油電,272
+audi-q3(new)-2026>TFSI 110kW Advanced,191,輕油電,150;TFSI quattro 150kW S-Line,228,汽油,204
+audi-q5-2026>TFSI 150kW Advanced,240,輕油電,204;TFSI quattro Advanced,257,輕油電,204;TFSI quattro S-Line,280,輕油電,204;SQ5,341.5,輕油電,367
+volvo-xc60-2027>Plus B5 AWD,239,輕油電,250;Ultra B5 AWD,269,輕油電,250;Ultra T8 AWD Plug-in Hybrid,299,插電,406
+hyundai-santa-fe-2027>GLTH-A,172.9,油電,234;GLTH-B,189.9,油電,234;GLTH-C Premium,199.9,油電,234;Calligraphy,215.9,油電,234;Calligraphy 六人座,217.9,油電,234
+hyundai-palisade-2026>2.5 旗艦,258,油電,334
+hyundai-staria-2027>GLD-A 豪華,164.8,柴油,177;GLTH-A 豪華,175.8,油電,225;GLD-C 旗艦,178.8,柴油,177;GLTH-C 旗艦,189.8,油電,225;GLTH-CEO Bose,228.8,油電,225
+kia-ev6-2027>Light 標準版,166.9,純電,170,35.7,~,485;Air 增程版,197.9,純電,229,35.7,~,667;GT-Line 增程版,208.9,純電,229,35.7,~,667
+kia-ev9-2027>Earth RWD,279.9,純電,204,35.7,~,601;GT-Line e-AWD,299.9,純電,385,71.4,~,562
+ford-focus-5d-2026>ST-Line Vignale,92.9,汽油,182
+mitsubishi-outlander(new)-2026>雅緻版,116.9,輕油電,176;臻選版,128.9,輕油電,176;S-AWC 極上版,138.9,輕油電,176
+mitsubishi-cmc-zinger-2026>5 人標緻型,72.9,汽油,172;5 人精選型,78.9,汽油,172;5 人尊榮型,80.9,汽油,172;7 人標緻型,80.9,汽油,172;5 人旗艦型,83.5,汽油,172;7 人豪華型,87.5,汽油,172;7 人旗艦型,92.5,汽油,172
+subaru-e-outback-2027>AWD,169.8,純電,375,~,~,599
+mazda-3-5d-2027>20S Ace Edition,88.8,汽油,165;20S Signature,99.8,汽油,165
+subaru-brz-2027>2.4 手排 Brembo,180.8,汽油,234;2.4 自排 Brembo,180.8,汽油,234
+suzuki-swift-2026>1.2 GLX,73,輕油電,82
+audi-a3-sportback-2026>30 TFSI,142,輕油電,116;35 TFSI Advanced,158,輕油電,150;35 TFSI S-Line,182,輕油電,150;RS3,350.3,汽油,400
+audi-a5-sedan-2026>TFSI 110kW Advanced,227,汽油,150;TFSI 110kW S-Line,239.7,汽油,150;TFSI 150kW S-Line,268.5,汽油,204;S5,367.1,輕油電,367;RS5,591,插電,639
+audi-a6-sportback-e-tron-2026>標準版,280,純電,286,44.4,~,503;Performance,340,純電,367,57.6,~,584;S6,480,純電,503,87.1,~,526
+audi-q4-e-tron-2026>45 Advanced,219,純電,286,55.6,~,563;55 quattro S-Line,240,純電,340,~,~,541
+audi-q7-2026>45 TFSI quattro,329,汽油,265;45 TDI quattro,354,輕油電,231;55 TFSI quattro S-Line,396,輕油電,340;SQ7,566,汽油,507
+volvo-xc40-2027>Plus B3,169,輕油電,163;Ultra B4,199,輕油電,197
+volvo-xc90-2027>Plus B5 AWD,299,輕油電,250;Ultra B5 AWD,339,輕油電,250;Ultra T8 AWD Plug-in Hybrid,379,插電,406
+volvo-ex40-2027>Plus Single Motor,169,純電,238,42.8,~,540;Ultra Twin Motor,189,純電,408,68.3,~,623
+volvo-ex90-2027>Plus Single Motor,295,純電,333,48.9,~,619;Ultra Twin Motor,355,純電,456,68.3,~,550;Twin Performance 7 人座,379,純電,680,88.7,~,597;Twin Performance 6 人座,385,純電,680,88.7,~,597
+porsche-macan(new)-2026>Electric,358,純電,340,57.4,~,672;4 Electric,373,純電,387,66.3,~,614;4S Electric,429,純電,448,83.6,~,632;GTS Electric,492,純電,516,97.4,~,599;Turbo Electric,541,純電,584,115.2,~,614
+porsche-cayenne-2027>V6,419,汽油,353;V6 Black Edition,479,汽油,353;E-Hybrid,480,插電,470,66.3;E-Hybrid Black Edition,538,插電,470,66.3;S,568,汽油,474
+porsche-taycan-2027>後驅版,416,純電,408,41.8,~,616;4,444,純電,408,59.7,~,527;後驅 Black Edition,489,純電,435,42.8,~,720;4 Black Edition,503,純電,435,62.2,~,681;4S,516,純電,517,72.4,~,674;4S Black Edition,548,純電,517,72.4,~,674;GTS,642,純電,605,80.6,~,617;Turbo,754,純電,707,90.8,~,639;Turbo S,909,純電,775,113.2,~,609;Turbo GT,1032,純電,789,126.4,~,640
+porsche-panamera-2027>V6,626,汽油,353;4,649,汽油,353;4S E-Hybrid,780,插電,544,76.5;GTS,1012,汽油,500;Turbo E-Hybrid,1270,插電,680,94.8
+porsche-911-carrera-2027>Coupe,758,汽油,394;T Coupe,817,汽油,394;S Coupe,862,汽油,480;GTS Coupe,986,油電,541,62.2;GTS Cabriolet,1061,油電,541,62.2

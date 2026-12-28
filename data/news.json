@@ -1,0 +1,92 @@
+[
+{
+"date":"2027-02",
+"kind":"汽車",
+"status":"預告",
+"title":"Hyundai 新一代 Venue",
+"price":"約 70 萬級距（媒體推估）",
+"note":"媒體報導最快 2027 年 2 月上市",
+"src":"https://speed.ettoday.net/news/3289997"
+},
+{
+"date":"2027-06",
+"kind":"汽車",
+"status":"預告",
+"title":"Infiniti QX65",
+"price":"未公布",
+"note":"媒體報導預計 2027 上半年登台，接替 QX50",
+"src":"https://www.kingautos.net/371630"
+},
+{
+"date":"2027-12",
+"kind":"汽車",
+"status":"預告",
+"title":"Toyota GR Corolla",
+"price":"未公布",
+"note":"媒體傳聞 2027 下半年少量導入",
+"src":"https://cars.tvbs.com.tw/car-news/343265"
+},
+{
+"date":"2027-12",
+"kind":"汽車",
+"status":"預告",
+"title":"Honda CR-V 第七代",
+"price":"未公布",
+"note":"Honda 預告 2027 年推出",
+"src":"https://news.u-car.com.tw/news/article/90341"
+},
+{
+"date":"2026-12-16",
+"kind":"汽車",
+"status":"上市",
+"title":"BMW 7 系列 / i7",
+"price":"485 萬起",
+"note":"i7 50 xDrive 續航最長 727 公里（WLTP）",
+"src":"https://sicar.com.tw/article/bmw-7-series-i7-launch-2026"
+},
+{
+"date":"2026-12-19",
+"kind":"汽車",
+"status":"上市",
+"title":"Mazda MX-5 2027 年式鋅綠特仕色",
+"price":"140 萬起",
+"note":"開放接單",
+"src":"https://sicar.com.tw/article/2027-mx5-zinc-green-metallic"
+},
+{
+"date":"2026-12-17",
+"kind":"汽車",
+"status":"上市",
+"title":"Bentley Torcal 純電 SUV",
+"price":"1,068 萬起",
+"note":"",
+"src":"https://sicar.com.tw/article/bentley-torcal-ev-suv-taiwan-launch%5D"
+},
+{
+"date":"2026-12-16",
+"kind":"汽車",
+"status":"上市",
+"title":"Maserati Grecale 新款",
+"price":"328 萬起",
+"note":"",
+"src":"https://sicar.com.tw/article/maserati-new-grecale-taiwan-launch-modena-v6-gt2-stradale-mc12"
+},
+{
+"date":"2026-12-14",
+"kind":"汽車",
+"status":"上市",
+"title":"Kia Stonic GT-line",
+"price":"93.9 萬",
+"note":"限量 100 台",
+"src":"https://sicar.com.tw/article/kia-the-new-stonic-gt-line-taiwan-launch-939k"
+},
+{
+"date":"2026-12-09",
+"kind":"汽車",
+"status":"預售",
+"title":"Nissan Qashqai e-POWER",
+"price":"預售 125.9 萬",
+"note":"正式售價待公布",
+"src":"https://sicar.com.tw/article/nissan-qashqai-e-power-q-presale-125900"
+}
+]
