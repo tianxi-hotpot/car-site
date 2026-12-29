@@ -838,7 +838,7 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "bmw-3-series-sedan-2026": {
-   "spec": "?BMW G20 LCI~bmw.*g20.*(lci|facelift)",
+   "spec": "?BMW G20 LCI front~bmw.*g20.*(lci|facelift).*(front|[–-] f \\d)||?BMW 3 Series G20 Facelift~bmw.*g20.*(lci|facelift).*(front|[–-] f \\d)||BMW G20 LCI 330e M Sport M Portimao Blue Metallic (16).jpg",
    "file": "bmw-3-series-sedan-2026-233f76.jpg",
    "title": "File:BMW G20 LCI 330e M Sport M Portimao Blue Metallic (16).jpg",
    "page": "https://commons.wikimedia.org/wiki/File:BMW_G20_LCI_330e_M_Sport_M_Portimao_Blue_Metallic_(16).jpg",
@@ -955,7 +955,7 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "m-benz-e-class-sedan-2026": {
-   "spec": "?Mercedes-Benz W214~w214",
+   "spec": "?Mercedes-Benz W214~w ?214||?Mercedes-Benz W 214~w ?214",
    "file": "m-benz-e-class-sedan-2026-3fd952.jpg",
    "title": "File:Mercedes-Benz W214 1X7A1843.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1843.jpg",
@@ -1133,6 +1133,33 @@
    "by": "Ethan Llamas",
    "lic": "CC BY-SA 4.0",
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nissan-qashqai-2027": {
+   "spec": "?Nissan Qashqai Facelift~qashqai.*(j12|\\(iii).*facelift||?Nissan Qashqai 2024~qashqai.*(2024|2025|2026)",
+   "file": "nissan-qashqai-2027-b15b71.jpg",
+   "title": "File:Nissan Qashqai 1.5 e-POWER N-Connecta (III, Facelift) – f 03102025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nissan_Qashqai_1.5_e-POWER_N-Connecta_(III,_Facelift)_%E2%80%93_f_03102025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "lexus-is-2026": {
+   "spec": "?Lexus IS 2026~lexus is\\b.*(2025|2026|2027)",
+   "file": "lexus-is-2026-57c1d2.jpg",
+   "title": "File:Lexus IS at Balm Beach, ON 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lexus_IS_at_Balm_Beach,_ON_2026.jpg",
+   "by": "Chicken4War",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "porsche-cayenne-2027": {
+   "spec": "?Porsche Cayenne Facelift~^(?!.*(coup|electric)).*cayenne.*(e3|\\biii\\b|9y).*facelift||?Porsche Cayenne 2024~^(?!.*(coup|electric)).*cayenne.*(2024|2025)",
+   "file": "porsche-cayenne-2027-a0c7f1.jpg",
+   "title": "File:Porsche Cayenne S (III, Facelift) – f 22022025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_S_(III,_Facelift)_%E2%80%93_f_22022025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
   }
  },
  "items": {
@@ -1169,6 +1196,7 @@
   "mazda-mx-5-2027": "mazda-mx-5-2027",
   "mazda-2-2026": "mazda-2-2026",
   "nissan-kicks-2026": "nissan-kicks-2026",
+  "nissan-qashqai-2027": "nissan-qashqai-2027",
   "nissan-sentra-2026": "nissan-sentra-2026",
   "nissan-x-trail-2026": "nissan-x-trail-2026",
   "hyundai-tucson-l-2026": "hyundai-tucson-l-2026",
@@ -1229,6 +1257,7 @@
   "lexus-ux-2026": "lexus-ux-2026",
   "lexus-rx-2026": "lexus-rx-2026",
   "lexus-rz-2026": "lexus-rz-2026",
+  "lexus-is-2026": "lexus-is-2026",
   "lexus-lm-2026": "lexus-lm-2026",
   "bmw-ix3-2027": "bmw-ix3-2027",
   "bmw-3-series-sedan-2026": "bmw-3-series-sedan-2026",
@@ -1260,20 +1289,13 @@
   "volvo-xc90-2027": "volvo-xc90-2027",
   "volvo-ex40-2027": "volvo-ex40-2027",
   "volvo-ex90-2027": "volvo-ex90-2027",
+  "porsche-cayenne-2027": "porsche-cayenne-2027",
   "porsche-panamera-2027": "porsche-panamera-2027",
   "porsche-911-carrera-2027": "porsche-911-carrera-2027"
  },
  "tried": {
   "toyota-corolla-sport-2026": {
    "spec": "?Toyota Corolla Sport~corolla sport.*(MZEA12H|ZWE219|2022|2023|2024|2025)",
-   "date": "2026-12-29"
-  },
-  "nissan-qashqai-2027": {
-   "spec": "?Nissan Qashqai J12 facelift 2024~qashqai.*(facelift|2024|2025)",
-   "date": "2026-12-29"
-  },
-  "lexus-is-2026": {
-   "spec": "?Lexus IS 2026 facelift 300h~lexus is ?[235][05]0h?.*(2026|2025)",
    "date": "2026-12-29"
   },
   "m-benz-a-class-2026": {
@@ -1286,10 +1308,6 @@
   },
   "honda-zr-v-2026": {
    "spec": "?Honda ZR-V RZ4 RZ6 front~zr-v.*(RZ[3-6]|2023|2024)",
-   "date": "2026-12-29"
-  },
-  "porsche-cayenne-2027": {
-   "spec": "?Porsche Cayenne E3 facelift 2023~porsche cayenne(?!.*(coup|electric)).*(facelift|2023|2024|e3.*ii)",
    "date": "2026-12-29"
   },
   "skoda-octavia-2026": {
@@ -1315,25 +1333,22 @@
   "bmw-7-series-2026": {
    "spec": "?BMW G70 LCI~bmw.*(g70|7 series|i7).*(lci|facelift|2026|2027)||?BMW 7 Series 2026~bmw.*(g70|7 series|i7).*(lci|facelift|2026|2027)",
    "date": "2026-12-29"
+  },
+  "specialized-tarmac-sl8*": {
+   "spec": "?Specialized Tarmac SL8~tarmac sl ?8",
+   "date": "2026-12-29"
   }
  },
  "stopped": "",
  "problems": [
-  "toyota-corolla-sport-2026：沒有合適的照片",
   "toyota-prius-phev-2026：RuntimeError cirrussearch-too-busy-error",
   "toyota-sienna-2026：RuntimeError cirrussearch-too-busy-error",
   "toyota-gr-yaris-2026：RuntimeError cirrussearch-too-busy-error",
   "honda-zr-v-2026：RuntimeError cirrussearch-too-busy-error",
-  "nissan-qashqai-2027：RuntimeError cirrussearch-too-busy-error",
   "ford-kuga-2026：RuntimeError cirrussearch-too-busy-error",
   "skoda-superb-combi-2026：RuntimeError cirrussearch-too-busy-error",
-  "lexus-is-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-3-series-sedan-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-7-series-2026：沒有合適的照片",
   "bmw-x5-2026：RuntimeError cirrussearch-too-busy-error",
-  "m-benz-a-class-2026：沒有合適的照片",
-  "m-benz-e-class-sedan-2026：RuntimeError cirrussearch-too-busy-error",
-  "porsche-cayenne-2027：RuntimeError cirrussearch-too-busy-error",
-  "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error"
+  "specialized-tarmac-sl8*：沒有合適的照片",
+  "trek-madone*gen-8：RuntimeError cirrussearch-too-busy-error"
  ]
 }
