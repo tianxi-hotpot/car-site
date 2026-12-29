@@ -944,6 +944,51 @@
    "by": "JustAnotherCarDesigner",
    "lic": "CC0",
    "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "lexus-ux-2026": {
+   "spec": "?Lexus UX 300h MZAH11 MZAH16~lexus ux ?300h",
+   "file": "lexus-ux-2026-21a7b7.jpg",
+   "title": "File:2024 Lexus UX 300h F Sport in Sonic Iridium, front left.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Lexus_UX_300h_F_Sport_in_Sonic_Iridium,_front_left.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-i5-2026": {
+   "spec": "?BMW i5 G60~bmw i5(?!.*touring)",
+   "file": "bmw-i5-2026-911482.jpg",
+   "title": "File:BMW i5 eDrive40 M Sport (G60) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_i5_eDrive40_M_Sport_(G60)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "m-benz-e-class-sedan-2026": {
+   "spec": "?Mercedes-Benz W214~w214",
+   "file": "m-benz-e-class-sedan-2026-3fd952.jpg",
+   "title": "File:Mercedes-Benz W214 1X7A1843.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1843.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "volvo-ex30-2026": {
+   "spec": "?Volvo EX30~volvo ex30(?!.*cross country)",
+   "file": "volvo-ex30-2026-6e9452.jpg",
+   "title": "File:Volvo EX30 Extended Range Cloud Blue - front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Extended_Range_Cloud_Blue_-_front.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "volvo-ex90-2027": {
+   "spec": "?Volvo EX90~volvo ex90",
+   "file": "volvo-ex90-2027-2f7687.jpg",
+   "title": "File:Volvo EX90 Ultra Twin Motor Performance (front three-quarter view) at EV LIFE KOBE 2026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volvo_EX90_Ultra_Twin_Motor_Performance_(front_three-quarter_view)_at_EV_LIFE_KOBE_2026_(1).jpg",
+   "by": "Aos.1905",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0"
   }
  },
  "items": {
@@ -1034,6 +1079,7 @@
   "skoda-superb-combi-2026": "skoda-superb-combi-2026",
   "lexus-nx-2026": "lexus-nx-2026",
   "lexus-lbx-2026": "lexus-lbx-2026",
+  "lexus-ux-2026": "lexus-ux-2026",
   "lexus-rx-2026": "lexus-rx-2026",
   "lexus-lm-2026": "lexus-lm-2026",
   "bmw-ix3-2027": "bmw-ix3-2027",
@@ -1045,13 +1091,17 @@
   "bmw-x3-2026": "bmw-x3-2026",
   "bmw-ix1-2026": "bmw-ix1-2026",
   "bmw-i4-2026": "bmw-i4-2026",
+  "bmw-i5-2026": "bmw-i5-2026",
   "m-benz-glc-2026": "m-benz-glc-2026",
   "m-benz-c-class-sedan-2026": "m-benz-c-class-sedan-2026",
+  "m-benz-e-class-sedan-2026": "m-benz-e-class-sedan-2026",
   "m-benz-eqa-2026": "m-benz-eqa-2026",
   "audi-a3-sportback-2026": "audi-a3-sportback-2026",
   "audi-a6-sedan-2026": "audi-a6-sedan-2026",
   "audi-q3-2026": "audi-q3-2026",
-  "volvo-ex40-2027": "volvo-ex40-2027"
+  "volvo-ex30-2026": "volvo-ex30-2026",
+  "volvo-ex40-2027": "volvo-ex40-2027",
+  "volvo-ex90-2027": "volvo-ex90-2027"
  },
  "tried": {
   "toyota-corolla-sport-2026": {
@@ -1117,31 +1167,36 @@
   "porsche-cayenne-2027": {
    "spec": "?Porsche Cayenne E3 facelift 2023~porsche cayenne(?!.*(coup|electric)).*(facelift|2023|2024|e3.*ii)",
    "date": "2026-12-29"
+  },
+  "skoda-octavia-2026": {
+   "spec": "?Škoda Octavia IV Facelift -Combi~octavia iv (rs |sportline )?facelift(?!.*combi)",
+   "date": "2026-12-29"
+  },
+  "porsche-macan-2026": {
+   "spec": "?Porsche Macan electric J1.2 XAB 2024~porsche macan.*(electric|elektro|xab|ii\\b|2024|2025)",
+   "date": "2026-12-29"
+  },
+  "specialized-s-works-tarmac-sl8*": {
+   "spec": "?Specialized S-Works Tarmac SL8~tarmac sl ?8",
+   "date": "2026-12-29"
   }
  },
  "stopped": "",
  "problems": [
   "kia-picanto-2026：RuntimeError cirrussearch-too-busy-error",
-  "skoda-octavia-2026：RuntimeError cirrussearch-too-busy-error",
-  "lexus-ux-2026：RuntimeError cirrussearch-too-busy-error",
+  "skoda-octavia-2026：沒有合適的照片",
   "lexus-rz-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-i5-2026：RuntimeError cirrussearch-too-busy-error",
-  "m-benz-e-class-sedan-2026：RuntimeError cirrussearch-too-busy-error",
   "m-benz-gla-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-a6-sportback-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-q4-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
-  "audi-q7-2026：沒有合適的照片",
-  "volvo-ex30-2026：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc40-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc60-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc90-2027：RuntimeError cirrussearch-too-busy-error",
-  "volvo-ex90-2027：RuntimeError cirrussearch-too-busy-error",
-  "porsche-macan-2026：RuntimeError cirrussearch-too-busy-error",
-  "porsche-cayenne-2027：沒有合適的照片",
+  "porsche-macan-2026：沒有合適的照片",
   "porsche-taycan-2027：RuntimeError cirrussearch-too-busy-error",
   "porsche-911-carrera-2027：RuntimeError cirrussearch-too-busy-error",
   "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
-  "specialized-s-works-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
+  "specialized-s-works-tarmac-sl8*：沒有合適的照片",
   "trek-madone*gen-8：RuntimeError cirrussearch-too-busy-error"
  ]
 }
