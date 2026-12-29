@@ -103,13 +103,13 @@ const pic=(p,n)=>{const a=(u,t)=>web(u)?`<a href="${E(u)}">${E(t)}</a>`:E(t);ret
 const photo=x=>{const p=P.files?.[P.items?.[x.id]],n=`${x.brand} ${x.model}`,s=p?'':L.find(l=>l.re.test(x.id))?.spec||'',f=p||seen[s]?.p;
  return f?`<figure class="ph">${pic(f,n)}</figure>`:`<figure class="ph"${s&&!s.startsWith('img/')?` data-ph="${E(s)}" data-n="${E(n)}"`:''}><a class="no" href="${E(x.src)}" aria-label="到車款頁看 ${E(n)} 的照片">到車款頁<br>看照片</a></figure>`};
 // GitHub 上還沒存到的照片，由瀏覽器直接向 Wikimedia Commons 查。只收開放授權，結果記在這台裝置 30 天
-const day=864e5,seen=Object.fromEntries(Object.entries(LS.get('ph',{})).filter(([,v])=>Date.now()-v.t<(v.p?30:7)*day));let busy=0,off=0;
+const day=864e5,seen=Object.fromEntries(Object.entries(LS.get('ph2',{})).filter(([,v])=>Date.now()-v.t<(v.p?30:7)*day));let busy=0,off=0;
 const SKIP=/interior|dashboard|cockpit|rear|\bback\b|engine|wheel|logo|badge|seat|trunk|boot|cutaway|police|taxi|camera|grille|emblem|(head|tail) ?light|charg|heck|innen|wreck|crash|[-–] h[ _]\d|內裝|車尾/i,FRONT=/front|vorne|[-–] f[ _]\d/i;
 async function commons(q){const r=await fetch('https://commons.wikimedia.org/w/api.php?origin=*',{method:'POST',body:new URLSearchParams({action:'query',format:'json',formatversion:2,redirects:1,prop:'imageinfo',iiprop:'url|extmetadata|size|mime',iiurlwidth:500,iiextmetadatafilter:'LicenseShortName|LicenseUrl|Artist',...q})});if(!r.ok)throw 0;const d=await r.json();if(d.error)throw 0;return d.query||{}}
 function usable(p){const i=p?.imageinfo?.[0],m=i?.extmetadata||{},t=k=>new DOMParser().parseFromString(String(m[k]?.value??''),'text/html').body.textContent.replace(/\s+/g,' ').trim(),lic=t('LicenseShortName'),by=t('Artist').slice(0,80);
- return i?.thumburl?.startsWith('https://upload.wikimedia.org/')&&/^image\/(jpeg|png)$/.test(i.mime)&&by&&/^(CC0|CC BY(-SA)?( \d|$)|Public domain|PDM)/i.test(lic)?{url:i.thumburl,page:i.descriptionurl,by,lic,licUrl:t('LicenseUrl'),r:i.width/i.height}:null}
+ return /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(i?.thumburl)&&/^image\/(jpeg|png)$/.test(i.mime)&&by&&/^(CC0|CC BY(-SA)?( \d|$)|Public domain|PDM)/i.test(lic)?{url:i.thumburl,page:i.descriptionurl,by,lic,licUrl:t('LicenseUrl'),r:i.width/i.height}:null}
 const fileOf=s=>{if(s.includes('/wiki/'))try{s=decodeURIComponent(s.split('/wiki/')[1].split('?')[0])}catch{}return 'File:'+s.replaceAll('_',' ').replace(/^(File|檔案|文件):/i,'').trim()};
-const show=(s,p)=>{seen[s]={p,t:Date.now()};LS.set('ph',seen);if(p)document.querySelectorAll('[data-ph]').forEach(f=>{if(f.dataset.ph==s){f.innerHTML=pic(p,f.dataset.n);delete f.dataset.ph}})};
+const show=(s,p)=>{seen[s]={p,t:Date.now()};LS.set('ph2',seen);if(p)document.querySelectorAll('[data-ph]').forEach(f=>{if(f.dataset.ph==s){f.innerHTML=pic(p,f.dataset.n);delete f.dataset.ph}})};
 async function fill(){if(busy||off)return;busy=1;
  try{for(;;){const w=[...new Set([...document.querySelectorAll('[data-ph]')].map(f=>f.dataset.ph))].filter(s=>!(s in seen)),x=w.filter(s=>s[0]!='?').slice(0,40);if(!w.length)break;
   if(x.length){const q=await commons({titles:x.map(fileOf).join('|')}),to=t=>[...(q.normalized||[]),...(q.redirects||[])].reduce((a,m)=>m.from==a?m.to:a,t);for(const s of x)show(s,usable((q.pages||[]).find(p=>p.title==to(fileOf(s)))))}

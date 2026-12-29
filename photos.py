@@ -82,8 +82,8 @@ def find(spec):
 
 
 def save_image(key, x):
-    if urllib.parse.urlsplit(x['thumb']).hostname != 'upload.wikimedia.org':
-        raise RuntimeError('圖片網址不在 Wikimedia')
+    if urllib.parse.urlsplit(x['thumb']).hostname not in ('upload.wikimedia.org', 'thumb.wikimedia.org'):
+        raise RuntimeError('圖片網址不在 Wikimedia：' + str(urllib.parse.urlsplit(x['thumb']).hostname))
     b = get(x['thumb'])
     ext = '.jpg' if b[:3] == b'\xff\xd8\xff' else '.png' if b[:8] == b'\x89PNG\r\n\x1a\n' else None
     if not ext:
@@ -168,7 +168,7 @@ def run(today, clock=time.monotonic, pause=1.0):
         k = next((k for k, s, _ in reversed(rows) if fnmatch.fnmatchcase(i, k)), None)
         if k in files:
             items[i] = k
-    new = dict(files=files, items=items, tried=tried, stopped=why)
+    new = dict(files=files, items=items, tried=tried, stopped=why, problems=bad)
     if new != old:
         tmp = OUT.with_suffix('.tmp')
         tmp.write_text(json.dumps(new, ensure_ascii=False, indent=1), 'utf-8')
