@@ -917,6 +917,33 @@
    "by": "Tokumeigakarinoaoshima",
    "lic": "CC BY-SA 4.0",
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-gr-supra-2026": {
+   "spec": "?Toyota GR Supra DB02 RZ front~supra.*(DB02|DB42|DB06)",
+   "file": "toyota-gr-supra-2026-6313f2.jpg",
+   "title": "File:Toyota GR Supra RZ 6MT (3BA-DB02) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GR_Supra_RZ_6MT_(3BA-DB02)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-custin-2026": {
+   "spec": "?Hyundai Custin~hyundai cust(in|o)",
+   "file": "hyundai-custin-2026-3de24e.jpg",
+   "title": "File:Hyundai Custin 1.5 T-GDI Premium Aurora Blue Pearl - front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Custin_1.5_T-GDI_Premium_Aurora_Blue_Pearl_-_front.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "foxtron-cavira-2026": {
+   "spec": "?Foxtron Cavira~foxtron cavira",
+   "file": "foxtron-cavira-2026-1def30.jpg",
+   "title": "File:Foxtron Cavira 005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Foxtron_Cavira_005.jpg",
+   "by": "JustAnotherCarDesigner",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
  },
  "items": {
@@ -938,6 +965,7 @@
   "toyota-land-cruiser-2026": "toyota-land-cruiser-2026",
   "toyota-gr86-2026": "toyota-gr86-2026",
   "toyota-gr-yaris-2026": "toyota-gr-yaris-2026",
+  "toyota-gr-supra-2026": "toyota-gr-supra-2026",
   "honda-hr-v-2026": "honda-hr-v-2026",
   "honda-cr-v-2026": "honda-cr-v-2026",
   "honda-fit-2026": "honda-fit-2026",
@@ -957,6 +985,7 @@
   "hyundai-tucson-l-2026": "hyundai-tucson-l-2026",
   "hyundai-venue-2026": "hyundai-venue-2026",
   "hyundai-mufasa-2026": "hyundai-mufasa-2026",
+  "hyundai-custin-2026": "hyundai-custin-2026",
   "hyundai-inster-2026": "hyundai-inster-2026",
   "hyundai-santa-fe-2027": "hyundai-santa-fe-2027",
   "hyundai-palisade-2026": "hyundai-palisade-2026",
@@ -975,6 +1004,7 @@
   "mitsubishi-xforce-2026": "mitsubishi-xforce-2026",
   "mitsubishi-outlander-2026": "mitsubishi-outlander-2026",
   "foxtron-bria-2026": "foxtron-bria-2026",
+  "foxtron-cavira-2026": "foxtron-cavira-2026",
   "tesla-model-y-2026": "tesla-model-y-2026",
   "tesla-model-3-2026": "tesla-model-3-2026",
   "mg-hs-2026": "mg-hs-2026",
@@ -1079,17 +1109,20 @@
   "porsche-panamera-2027": {
    "spec": "?Porsche Panamera 976 2024~porsche panamera.*(976|2024|2025|iii)",
    "date": "2026-12-29"
+  },
+  "audi-q7-2026": {
+   "spec": "?Audi Q7 4M facelift 2024~audi q7.*(2024|2025|second facelift)",
+   "date": "2026-12-29"
+  },
+  "porsche-cayenne-2027": {
+   "spec": "?Porsche Cayenne E3 facelift 2023~porsche cayenne(?!.*(coup|electric)).*(facelift|2023|2024|e3.*ii)",
+   "date": "2026-12-29"
   }
  },
  "stopped": "",
  "problems": [
-  "toyota-gr-supra-2026：RuntimeError cirrussearch-too-busy-error",
-  "honda-zr-v-2026：沒有合適的照片",
-  "hyundai-custin-2026：RuntimeError cirrussearch-too-busy-error",
   "kia-picanto-2026：RuntimeError cirrussearch-too-busy-error",
-  "foxtron-cavira-2026：RuntimeError cirrussearch-too-busy-error",
   "skoda-octavia-2026：RuntimeError cirrussearch-too-busy-error",
-  "lexus-es-2026：沒有合適的照片",
   "lexus-ux-2026：RuntimeError cirrussearch-too-busy-error",
   "lexus-rz-2026：RuntimeError cirrussearch-too-busy-error",
   "bmw-i5-2026：RuntimeError cirrussearch-too-busy-error",
@@ -1097,16 +1130,15 @@
   "m-benz-gla-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-a6-sportback-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-q4-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
-  "audi-q7-2026：RuntimeError cirrussearch-too-busy-error",
+  "audi-q7-2026：沒有合適的照片",
   "volvo-ex30-2026：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc40-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc60-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc90-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-ex90-2027：RuntimeError cirrussearch-too-busy-error",
   "porsche-macan-2026：RuntimeError cirrussearch-too-busy-error",
-  "porsche-cayenne-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-cayenne-2027：沒有合適的照片",
   "porsche-taycan-2027：RuntimeError cirrussearch-too-busy-error",
-  "porsche-panamera-2027：沒有合適的照片",
   "porsche-911-carrera-2027：RuntimeError cirrussearch-too-busy-error",
   "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
   "specialized-s-works-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
