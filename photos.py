@@ -1,6 +1,6 @@
 """依 photos.txt 到 Wikimedia Commons 找開放授權的照片，縮圖存到 img/，作者與授權存到 data/photos.json。
 只新增或更換照片，不碰其他資料。任何一張失敗都保留原有照片，下次再試。"""
-import datetime, fnmatch, hashlib, html, json, pathlib, re, time, urllib.error, urllib.parse, urllib.request
+import datetime, fnmatch, hashlib, html, json, pathlib, re, shutil, time, urllib.error, urllib.parse, urllib.request
 
 API = 'https://commons.wikimedia.org/w/api.php'
 OUT, IMG = pathlib.Path('data/photos.json'), pathlib.Path('img')
@@ -18,16 +18,17 @@ class Stop(Exception):
 
 
 def get(url, data=None):
-    for wait in (5, 20, None):
+    for wait in (10, 30, 60, None):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, data, UA), timeout=30) as r:
                 return r.read(8_000_000)
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503):
                 raise
-            if wait is None:
-                raise Stop
-            time.sleep(wait)
+            ask_wait = e.headers.get('Retry-After', '') if e.headers else ''
+            if wait is None or (ask_wait.isdigit() and int(ask_wait) > 120):
+                raise Stop(f'圖庫限制連線（HTTP {e.code}）')
+            time.sleep(max(wait, int(ask_wait) if ask_wait.isdigit() else 0))
 
 
 def ask(**q):
@@ -119,7 +120,9 @@ def entries():
 def run(today, clock=time.monotonic, pause=1.0):
     old = load(OUT, {})
     files, tried = dict(old.get('files', {})), dict(old.get('tried', {}))
-    rows, start, stopped, count, bad = entries(), clock(), False, 0, []
+    rows, start, stopped, count, bad, why = entries(), clock(), False, 0, [], ''
+    # 網頁也會讀這份清單：這裡抓不到的，由看網頁的人的瀏覽器直接向圖庫查
+    shutil.copyfile('photos.txt', 'data/photo_list.txt')
     for key, spec, auto in rows:
         if not spec:
             files.pop(key, None)
@@ -151,8 +154,8 @@ def run(today, clock=time.monotonic, pause=1.0):
             files[key] = dict(spec=spec, file=name, **{k: x[k] for k in ('title', 'page', 'by', 'lic', 'licUrl')}, **({'note': '自動配對'} if auto else {}))
             tried.pop(key, None)
             count += 1
-        except Stop:
-            stopped = True
+        except Stop as e:
+            stopped, why = True, str(e)
         except Exception as e:
             bad.append(f'{key}：{type(e).__name__} {str(e)[:80]}')
     keys = {k for k, _, _ in rows}
@@ -165,7 +168,7 @@ def run(today, clock=time.monotonic, pause=1.0):
         k = next((k for k, s, _ in reversed(rows) if fnmatch.fnmatchcase(i, k)), None)
         if k in files:
             items[i] = k
-    new = dict(files=files, items=items, tried=tried)
+    new = dict(files=files, items=items, tried=tried, stopped=why)
     if new != old:
         tmp = OUT.with_suffix('.tmp')
         tmp.write_text(json.dumps(new, ensure_ascii=False, indent=1), 'utf-8')
@@ -175,7 +178,7 @@ def run(today, clock=time.monotonic, pause=1.0):
     for v in old.get('files', {}).values():
         if v['file'] not in used and v.get('page'):
             (IMG / v['file']).unlink(missing_ok=True)
-    print(f'### 照片\n\n這次新增 {count} 張，共 {len(files)} 張，{len(items)} 款有照片。' + ('今天先抓到這裡，下次繼續。' if stopped else ''))
+    print(f'### 照片\n\n這次新增 {count} 張，共 {len(files)} 張，{len(items)} 款有照片。' + (f'今天先抓到這裡，下次繼續。{why}' if stopped else ''))
     print(''.join(f'\n- {b}' for b in bad))
 
 

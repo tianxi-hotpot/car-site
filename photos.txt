@@ -42,6 +42,7 @@ Mazda CX-90 | mazda-cx-90-2027 | 2024 Mazda CX-90 Mild Hybrid Inline 6 Turbo GS-
 Mazda MX-5 | mazda-mx-5-2027 | Mazda ROADSTER RF RS (5BA-NDERC) front.jpg
 Mazda Mazda2 | mazda-2-2026 | MAZDA2 15 BD"ROOKIE DRIVE" (5BA-DJLFS) front.jpg
 Nissan Kicks | nissan-kicks-2026 | Nissan KICKS AUTECH (6AA-P15) front.jpg
+Nissan Qashqai | nissan-qashqai-2027 | ?Nissan Qashqai J12 facelift 2024~qashqai.*(facelift|2024|2025)
 Nissan Sentra | nissan-sentra-2026 | 2024 Nissan Sentra (B18) IMG 3331.jpg
 Nissan X-Trail | nissan-x-trail-2026 | Nissan X-Trail (T33) 1X7A7179.jpg
 Hyundai Tucson L | hyundai-tucson-l-2026 | 23 Hyundai Tucson (NX4, LWB) fl 1.jpg

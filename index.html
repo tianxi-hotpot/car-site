@@ -82,7 +82,8 @@ const names=['cars','bikes','wheels','news','meta'];let D={};
 try{const a=await Promise.all(names.map(async n=>{const r=await fetch(`data/${n}.json`);if(!r.ok)throw 0;return r.json()}));names.forEach((n,i)=>D[n]=a[i])}
 catch{$('main').innerHTML='<p>資料沒有載入成功，請重新整理頁面。</p>';throw new Error('data')}
 // data/photos.json：每款車的照片、作者與授權。沒有照片的車款改放來源頁連結
-let P={};try{const r=await fetch('data/photos.json');if(r.ok)P=await r.json()}catch{}
+let P={},L=[];try{const r=await fetch('data/photos.json');if(r.ok)P=await r.json()}catch{}
+try{const r=await fetch('data/photo_list.txt');if(r.ok)L=(await r.text()).split(/\r?\n/).filter(l=>!l.startsWith('#')).map(l=>l.split('|').map(s=>s.trim())).filter(c=>c.length>2).map(c=>({re:new RegExp('^'+c[1].replace(/[.+?^${}()[\]\\]/g,'\\$&').replaceAll('*','.*')+'$'),spec:c.slice(2).join('|')})).reverse()}catch{}
 // data/auto.json 由 GitHub 上的每日檢查產生，沒有這個檔案時略過
 try{const r=await fetch('data/auto.json');if(r.ok){const a=await r.json();
  for(const c of D.cars){const p=a.patch?.[c.id];if(p&&p.base.join()==[c.year,c.min,c.max].join())Object.assign(c,{year:p.year,min:p.min,max:p.max,src:p.src,note:p.note})}
@@ -98,8 +99,23 @@ const budgets={cars:[80,100,150,200,300,500],bikes:[50000,100000,200000,300000],
 const label={cars:x=>`${x} 萬以下`,bikes:x=>`${x/1e4} 萬以下`,tri:x=>`${x/1e4} 萬以下`,wheels:x=>`${x/1e4} 萬以下`};
 const sorts={cars:{hot:'11 月熱銷',lo:'價格低到高',hi:'價格高到低',hp:'馬力高到低',eco:'油耗佳到差',range:'續航長到短'},bikes:{lo:'價格低到高',hi:'價格高到低',kg:'重量輕到重'},tri:{lo:'價格低到高',hi:'價格高到低'},wheels:{lo:'價格低到高',hi:'價格高到低',g:'重量輕到重'}};
 const web=u=>/^https?:/.test(u||'')?u:'';
-const photo=x=>{const p=P.files?.[P.items?.[x.id]],n=`${x.brand} ${x.model}`,a=(u,t)=>web(u)?`<a href="${E(u)}">${E(t)}</a>`:E(t);
- return p?`<figure class="ph"><img src="img/${encodeURIComponent(p.file)}" alt="${E(n)} 外觀" loading="lazy" width="500" height="333"><figcaption>${p.note?E(p.note)+'・':''}${a(p.page,p.by)}${p.lic?'，'+a(p.licUrl,p.lic):''}</figcaption></figure>`:`<figure class="ph"><a class="no" href="${E(x.src)}" aria-label="到車款頁看 ${E(n)} 的照片">到車款頁<br>看照片</a></figure>`};
+const pic=(p,n)=>{const a=(u,t)=>web(u)?`<a href="${E(u)}">${E(t)}</a>`:E(t);return `<img src="${E(p.url||'img/'+encodeURIComponent(p.file))}" alt="${E(n)} 外觀" loading="lazy" width="500" height="333"><figcaption>${p.note?E(p.note)+'・':''}${a(p.page,p.by)}${p.lic?'，'+a(p.licUrl,p.lic):''}</figcaption>`};
+const photo=x=>{const p=P.files?.[P.items?.[x.id]],n=`${x.brand} ${x.model}`,s=p?'':L.find(l=>l.re.test(x.id))?.spec||'',f=p||seen[s]?.p;
+ return f?`<figure class="ph">${pic(f,n)}</figure>`:`<figure class="ph"${s&&!s.startsWith('img/')?` data-ph="${E(s)}" data-n="${E(n)}"`:''}><a class="no" href="${E(x.src)}" aria-label="到車款頁看 ${E(n)} 的照片">到車款頁<br>看照片</a></figure>`};
+// GitHub 上還沒存到的照片，由瀏覽器直接向 Wikimedia Commons 查。只收開放授權，結果記在這台裝置 30 天
+const day=864e5,seen=Object.fromEntries(Object.entries(LS.get('ph',{})).filter(([,v])=>Date.now()-v.t<(v.p?30:7)*day));let busy=0,off=0;
+const SKIP=/interior|dashboard|cockpit|rear|\bback\b|engine|wheel|logo|badge|seat|trunk|boot|cutaway|police|taxi|camera|grille|emblem|(head|tail) ?light|charg|heck|innen|wreck|crash|[-–] h[ _]\d|內裝|車尾/i,FRONT=/front|vorne|[-–] f[ _]\d/i;
+async function commons(q){const r=await fetch('https://commons.wikimedia.org/w/api.php?origin=*',{method:'POST',body:new URLSearchParams({action:'query',format:'json',formatversion:2,redirects:1,prop:'imageinfo',iiprop:'url|extmetadata|size|mime',iiurlwidth:500,iiextmetadatafilter:'LicenseShortName|LicenseUrl|Artist',...q})});if(!r.ok)throw 0;const d=await r.json();if(d.error)throw 0;return d.query||{}}
+function usable(p){const i=p?.imageinfo?.[0],m=i?.extmetadata||{},t=k=>new DOMParser().parseFromString(String(m[k]?.value??''),'text/html').body.textContent.replace(/\s+/g,' ').trim(),lic=t('LicenseShortName'),by=t('Artist').slice(0,80);
+ return i?.thumburl?.startsWith('https://upload.wikimedia.org/')&&/^image\/(jpeg|png)$/.test(i.mime)&&by&&/^(CC0|CC BY(-SA)?( \d|$)|Public domain|PDM)/i.test(lic)?{url:i.thumburl,page:i.descriptionurl,by,lic,licUrl:t('LicenseUrl'),r:i.width/i.height}:null}
+const fileOf=s=>{if(s.includes('/wiki/'))try{s=decodeURIComponent(s.split('/wiki/')[1].split('?')[0])}catch{}return 'File:'+s.replaceAll('_',' ').replace(/^(File|檔案|文件):/i,'').trim()};
+const show=(s,p)=>{seen[s]={p,t:Date.now()};LS.set('ph',seen);if(p)document.querySelectorAll('[data-ph]').forEach(f=>{if(f.dataset.ph==s){f.innerHTML=pic(p,f.dataset.n);delete f.dataset.ph}})};
+async function fill(){if(busy||off)return;busy=1;
+ try{for(;;){const w=[...new Set([...document.querySelectorAll('[data-ph]')].map(f=>f.dataset.ph))].filter(s=>!(s in seen)),x=w.filter(s=>s[0]!='?').slice(0,40);if(!w.length)break;
+  if(x.length){const q=await commons({titles:x.map(fileOf).join('|')}),to=t=>[...(q.normalized||[]),...(q.redirects||[])].reduce((a,m)=>m.from==a?m.to:a,t);for(const s of x)show(s,usable((q.pages||[]).find(p=>p.title==to(fileOf(s)))))}
+  else{const s=w[0],[k,...r]=s.slice(1).split('~'),re=new RegExp(r.join('~').trim(),'i'),q=await commons({generator:'search',gsrsearch:k.trim(),gsrnamespace:6,gsrlimit:40});
+   show(s,(q.pages||[]).sort((a,b)=>a.index-b.index).filter(p=>re.test(p.title)&&!SKIP.test(p.title)).sort((a,b)=>FRONT.test(b.title)-FRONT.test(a.title)).map(usable).find(p=>p&&p.r>1.2&&p.r<2.3)||null)}
+  await new Promise(r=>setTimeout(r,200))}}catch{off=1}busy=0}
 const best=(c,k)=>c.trims.reduce((m,t)=>t[k]==null?m:Math.max(m??0,t[k]),null);
 const key={hot:x=>x.sold==null?null:-x.sold,lo:pmin,hi:x=>pmax(x)==null?null:-pmax(x),hp:x=>best(x,'hp')&&-best(x,'hp'),eco:x=>best(x,'kml')&&-best(x,'kml'),range:x=>best(x,'range')&&-best(x,'range'),kg:x=>x.kg,g:x=>x.g};
 const opt=(v,t,s)=>`<option value="${E(v)}"${String(s??'')==String(v)?' selected':''}>${E(t)}</option>`;
@@ -144,6 +160,7 @@ $('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
  else if(b.dataset.rm){cmp.ids=cmp.ids.filter(i=>i!=b.dataset.rm);cmp.demo=0;save();compareView()}
  else if(b.dataset.add){const k=kindOf(v),id=b.dataset.add;if(cmp.demo||cmp.kind!=k)cmp={kind:k,ids:[],trim:{}};
   if(cmp.ids.includes(id))cmp.ids=cmp.ids.filter(i=>i!=id);else if(cmp.ids.length>=4){$('tray').hidden=false;$('tl').textContent='最多比較四款，請先移除一款';return}else cmp.ids.push(id);save();rows(v);tray();document.querySelector(`[data-add="${CSS.escape(id)}"]`)?.focus()}});
+const eye=new MutationObserver(fill);eye.observe($('main'),{childList:true,subtree:true});
 go();
 }
 </script></body></html>
