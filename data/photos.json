@@ -1,6 +1,918 @@
 {
- "files": {},
- "items": {},
+ "files": {
+  "toyota-corolla-cross-2026": {
+   "spec": "2024 Toyota Corolla Cross HEV Premium Luxury.jpg",
+   "file": "toyota-corolla-cross-2026-99e6ac.jpg",
+   "title": "File:2024 Toyota Corolla Cross HEV Premium Luxury.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Corolla_Cross_HEV_Premium_Luxury.jpg",
+   "by": "Chanokchon",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-rav4-2027": {
+   "spec": "2026 Toyota Rav4 XLE Premium in Wind Chill Pearl, front right, 2026-10-27.jpg",
+   "file": "toyota-rav4-2027-5a1653.jpg",
+   "title": "File:2026 Toyota Rav4 XLE Premium in Wind Chill Pearl, front right, 2026-10-27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Rav4_XLE_Premium_in_Wind_Chill_Pearl,_front_right,_2026-10-27.jpg",
+   "by": "Elise240SX",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-yaris-cross-2026": {
+   "spec": "2024 Toyota Yaris Cross 1.5 G in Greenish Gun Metal, front left.jpg",
+   "file": "toyota-yaris-cross-2026-fcc3c3.jpg",
+   "title": "File:2024 Toyota Yaris Cross 1.5 G in Greenish Gun Metal, front left.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Yaris_Cross_1.5_G_in_Greenish_Gun_Metal,_front_left.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-corolla-altis-2026": {
+   "spec": "Toyota Corolla Altis (E210) white in Taichung 20210214.jpg",
+   "file": "toyota-corolla-altis-2026-64899a.jpg",
+   "title": "File:Toyota Corolla Altis (E210) white in Taichung 20210214.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Altis_(E210)_white_in_Taichung_20210214.jpg",
+   "by": "WC-QHS",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-vios-2026": {
+   "spec": "2023 Toyota Vios G 01.jpg",
+   "file": "toyota-vios-2026-afcdb5.jpg",
+   "title": "File:2023 Toyota Vios G 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Vios_G_01.jpg",
+   "by": "Hùng Xe Hơi",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-camry-2027": {
+   "spec": "TOYOTA CAMRY (XV80) China.jpg",
+   "file": "toyota-camry-2027-83d2e7.jpg",
+   "title": "File:TOYOTA CAMRY (XV80) China.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TOYOTA_CAMRY_(XV80)_China.jpg",
+   "by": "Dinkun Chen",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-crown-sport-2027": {
+   "spec": "Toyota CROWN SPORT Z (6AA-AZSH36W-BNXGB) front.jpg",
+   "file": "toyota-crown-sport-2027-9e09d0.jpg",
+   "title": "File:Toyota CROWN SPORT Z (6AA-AZSH36W-BNXGB) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_SPORT_Z_(6AA-AZSH36W-BNXGB)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-crown-crossover-2027": {
+   "spec": "Toyota CROWN CROSSOVER Z (6AA-AZSH35-AEXGB) front.jpg",
+   "file": "toyota-crown-crossover-2027-fc915c.jpg",
+   "title": "File:Toyota CROWN CROSSOVER Z (6AA-AZSH35-AEXGB) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_CROSSOVER_Z_(6AA-AZSH35-AEXGB)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "toyota-prius-phev-2026": {
+   "spec": "Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg",
+   "file": "toyota-prius-phev-2026-1bb1df.jpg",
+   "title": "File:Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_PHEV_Z_(6LA-MXWH61-AHXHB).jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-urban-2026": {
+   "spec": "Toyota Urban Cruiser (electric) Auto Zuerich 2025 DSC 3550.jpg",
+   "file": "toyota-urban-2026-abcacb.jpg",
+   "title": "File:Toyota Urban Cruiser (electric) Auto Zuerich 2025 DSC 3550.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Urban_Cruiser_(electric)_Auto_Zuerich_2025_DSC_3550.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-bz-2026": {
+   "spec": "2026 Toyota bZ4X IMG 5806.jpg",
+   "file": "toyota-bz-2026-99fcb8.jpg",
+   "title": "File:2026 Toyota bZ4X IMG 5806.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ4X_IMG_5806.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-sienna-2026": {
+   "spec": "Toyota Sienna Hybrid XL40 black (3).jpg",
+   "file": "toyota-sienna-2026-bbf70d.jpg",
+   "title": "File:Toyota Sienna Hybrid XL40 black (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Sienna_Hybrid_XL40_black_(3).jpg",
+   "by": "Damian B Oh",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-alphard-2026": {
+   "spec": "Toyota ALPHARD Z 2WD (3BA-AGH40W-PFXLK) front.jpg",
+   "file": "toyota-alphard-2026-aeb37f.jpg",
+   "title": "File:Toyota ALPHARD Z 2WD (3BA-AGH40W-PFXLK) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_ALPHARD_Z_2WD_(3BA-AGH40W-PFXLK)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-hilux-2026": {
+   "spec": "2025 Toyota Hilux Travo Overland Double-Cab 2.8 Plus 4TREX.jpg",
+   "file": "toyota-hilux-2026-0bbfd4.jpg",
+   "title": "File:2025 Toyota Hilux Travo Overland Double-Cab 2.8 Plus 4TREX.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Hilux_Travo_Overland_Double-Cab_2.8_Plus_4TREX.jpg",
+   "by": "Chanokchon",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-land-cruiser-2026": {
+   "spec": "Toyota LAND CRUISER ZX (3DA-GDJ250W-GZZAY) (2).jpg",
+   "file": "toyota-land-cruiser-2026-8fbfe6.jpg",
+   "title": "File:Toyota LAND CRUISER ZX (3DA-GDJ250W-GZZAY) (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_LAND_CRUISER_ZX_(3DA-GDJ250W-GZZAY)_(2).jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-gr86-2026": {
+   "spec": "Toyota GR86 RZ (3BA-ZN8-A2E8) front.jpg",
+   "file": "toyota-gr86-2026-f63bbd.jpg",
+   "title": "File:Toyota GR86 RZ (3BA-ZN8-A2E8) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GR86_RZ_(3BA-ZN8-A2E8)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toyota-gr-yaris-2026": {
+   "spec": "Toyota GR YARIS RZ High performance (4BA-GXPA16-AGFGZ(H)) front.jpg",
+   "file": "toyota-gr-yaris-2026-6f4e11.jpg",
+   "title": "File:Toyota GR YARIS RZ High performance (4BA-GXPA16-AGFGZ(H)) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_RZ_High_performance_(4BA-GXPA16-AGFGZ(H))_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "honda-hr-v-2026": {
+   "spec": "Honda HR-V RV4 1.5 RS e-HEV Sand Khaki Pearl - front.jpg",
+   "file": "honda-hr-v-2026-772deb.jpg",
+   "title": "File:Honda HR-V RV4 1.5 RS e-HEV Sand Khaki Pearl - front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_HR-V_RV4_1.5_RS_e-HEV_Sand_Khaki_Pearl_-_front.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "honda-cr-v-2026": {
+   "spec": "Honda CR-V (6th generation) hybrid DSC 7919.jpg",
+   "file": "honda-cr-v-2026-59b924.jpg",
+   "title": "File:Honda CR-V (6th generation) hybrid DSC 7919.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_(6th_generation)_hybrid_DSC_7919.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "honda-fit-2026": {
+   "spec": "Honda FIT e-HEV HOME (6AA-GR3) front.jpg",
+   "file": "honda-fit-2026-0e5984.jpg",
+   "title": "File:Honda FIT e-HEV HOME (6AA-GR3) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_FIT_e-HEV_HOME_(6AA-GR3)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "honda-civic-2027": {
+   "spec": "Honda CIVIC e-HEV (6AA-FL4) front.jpg",
+   "file": "honda-civic-2027-6915ab.jpg",
+   "title": "File:Honda CIVIC e-HEV (6AA-FL4) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CIVIC_e-HEV_(6AA-FL4)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "honda-prelude-2027": {
+   "spec": "Honda Prelude (6AA-BF1) front.jpg",
+   "file": "honda-prelude-2027-0e9a8e.jpg",
+   "title": "File:Honda Prelude (6AA-BF1) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_Prelude_(6AA-BF1)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mazda-cx-5-2026": {
+   "spec": "Mazda CX-5 G 2WD (5AA-KMYSDP) front.jpg",
+   "file": "mazda-cx-5-2026-2a67ae.jpg",
+   "title": "File:Mazda CX-5 G 2WD (5AA-KMYSDP) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_G_2WD_(5AA-KMYSDP)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mazda-cx-30-2027": {
+   "spec": "Mazda CX-30 20S PROACTIVE Touring Selection 2WD (5BA-DMEP) front.jpg",
+   "file": "mazda-cx-30-2027-6f5344.jpg",
+   "title": "File:Mazda CX-30 20S PROACTIVE Touring Selection 2WD (5BA-DMEP) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mazda_CX-30_20S_PROACTIVE_Touring_Selection_2WD_(5BA-DMEP)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mazda-3-4d-2027": {
+   "spec": "Mazda3 SEDAN 20S L Package 2WD (5BA-BPFP) left.jpg",
+   "file": "mazda-3-4d-2027-4d953a.jpg",
+   "title": "File:Mazda3 SEDAN 20S L Package 2WD (5BA-BPFP) left.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mazda3_SEDAN_20S_L_Package_2WD_(5BA-BPFP)_left.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mazda-3-5d-2027": {
+   "spec": "MAZDA3 Fastback 15C front.jpg",
+   "file": "mazda-3-5d-2027-235f1e.jpg",
+   "title": "File:MAZDA3 Fastback 15C front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MAZDA3_Fastback_15C_front.jpg",
+   "by": "XVR 7785",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mazda-cx-60-2027": {
+   "spec": "2024 Mazda CX-60 3.3 e-Skyactiv-D AWD MHEV Turbo Sport in Soul Red Crystal, front left, 07-10-2024.jpg",
+   "file": "mazda-cx-60-2027-efa718.jpg",
+   "title": "File:2024 Mazda CX-60 3.3 e-Skyactiv-D AWD MHEV Turbo Sport in Soul Red Crystal, front left, 07-10-2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-60_3.3_e-Skyactiv-D_AWD_MHEV_Turbo_Sport_in_Soul_Red_Crystal,_front_left,_07-10-2024.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mazda-cx-90-2027": {
+   "spec": "2024 Mazda CX-90 Mild Hybrid Inline 6 Turbo GS-L AWD in Deep Crystal Blue Mica, Front Left, 09-10-2023.jpg",
+   "file": "mazda-cx-90-2027-1ab495.jpg",
+   "title": "File:2024 Mazda CX-90 Mild Hybrid Inline 6 Turbo GS-L AWD in Deep Crystal Blue Mica, Front Left, 09-10-2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-90_Mild_Hybrid_Inline_6_Turbo_GS-L_AWD_in_Deep_Crystal_Blue_Mica,_Front_Left,_09-10-2023.jpg",
+   "by": "Elise240SX",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mazda-mx-5-2027": {
+   "spec": "Mazda ROADSTER RF RS (5BA-NDERC) front.jpg",
+   "file": "mazda-mx-5-2027-a50710.jpg",
+   "title": "File:Mazda ROADSTER RF RS (5BA-NDERC) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mazda_ROADSTER_RF_RS_(5BA-NDERC)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mazda-2-2026": {
+   "spec": "MAZDA2 15 BD\"ROOKIE DRIVE\" (5BA-DJLFS) front.jpg",
+   "file": "mazda-2-2026-0b3853.jpg",
+   "title": "File:MAZDA2 15 BD\"ROOKIE DRIVE\" (5BA-DJLFS) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MAZDA2_15_BD%22ROOKIE_DRIVE%22_(5BA-DJLFS)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nissan-kicks-2026": {
+   "spec": "Nissan KICKS AUTECH (6AA-P15) front.jpg",
+   "file": "nissan-kicks-2026-e3c8f0.jpg",
+   "title": "File:Nissan KICKS AUTECH (6AA-P15) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nissan_KICKS_AUTECH_(6AA-P15)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nissan-sentra-2026": {
+   "spec": "2024 Nissan Sentra (B18) IMG 3331.jpg",
+   "file": "nissan-sentra-2026-0d8a96.jpg",
+   "title": "File:2024 Nissan Sentra (B18) IMG 3331.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Sentra_(B18)_IMG_3331.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nissan-x-trail-2026": {
+   "spec": "Nissan X-Trail (T33) 1X7A7179.jpg",
+   "file": "nissan-x-trail-2026-cb8de5.jpg",
+   "title": "File:Nissan X-Trail (T33) 1X7A7179.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_(T33)_1X7A7179.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-tucson-l-2026": {
+   "spec": "23 Hyundai Tucson (NX4, LWB) fl 1.jpg",
+   "file": "hyundai-tucson-l-2026-996c2a.jpg",
+   "title": "File:23 Hyundai Tucson (NX4, LWB) fl 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:23_Hyundai_Tucson_(NX4,_LWB)_fl_1.jpg",
+   "by": "Benespit",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-venue-2026": {
+   "spec": "2025 Hyundai Venue Turbo (front), Pakuwon Mall, West Surabaya.jpg",
+   "file": "hyundai-venue-2026-f3ea91.jpg",
+   "title": "File:2025 Hyundai Venue Turbo (front), Pakuwon Mall, West Surabaya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Venue_Turbo_(front),_Pakuwon_Mall,_West_Surabaya.jpg",
+   "by": "Alex Neman",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-mufasa-2026": {
+   "spec": "2023 Beijing-Hyundai Mufasa (front).jpg",
+   "file": "hyundai-mufasa-2026-c0e89f.jpg",
+   "title": "File:2023 Beijing-Hyundai Mufasa (front).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_Beijing-Hyundai_Mufasa_(front).jpg",
+   "by": "User 3204",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-inster-2026": {
+   "spec": "Hyundai INSTER Buttercream Yellow Pearl in Hyundai Minato-Mirai HQ Showroom front.jpg",
+   "file": "hyundai-inster-2026-2d7b03.jpg",
+   "title": "File:Hyundai INSTER Buttercream Yellow Pearl in Hyundai Minato-Mirai HQ Showroom front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_INSTER_Buttercream_Yellow_Pearl_in_Hyundai_Minato-Mirai_HQ_Showroom_front.jpg",
+   "by": "IXTA9839",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-santa-fe-2027": {
+   "spec": "2024 Hyundai Santa Fe (MX5) 01.jpg",
+   "file": "hyundai-santa-fe-2027-0310a6.jpg",
+   "title": "File:2024 Hyundai Santa Fe (MX5) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_(MX5)_01.jpg",
+   "by": "AutobildEs",
+   "lic": "CC BY 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "hyundai-palisade-2026": {
+   "spec": "Hyundai Palisade 2.5T Prestige LX3 Cast Iron Brown Pearl (2).jpg",
+   "file": "hyundai-palisade-2026-cbf4b5.jpg",
+   "title": "File:Hyundai Palisade 2.5T Prestige LX3 Cast Iron Brown Pearl (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Palisade_2.5T_Prestige_LX3_Cast_Iron_Brown_Pearl_(2).jpg",
+   "by": "Damian B Oh",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hyundai-staria-2027": {
+   "spec": "Hyundai Staria US4 Shimmering Silver Metallic (1).jpg",
+   "file": "hyundai-staria-2027-a22c07.jpg",
+   "title": "File:Hyundai Staria US4 Shimmering Silver Metallic (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_US4_Shimmering_Silver_Metallic_(1).jpg",
+   "by": "Damian B Oh",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kia-sportage-2026": {
+   "spec": "Kia Sportage Hybrid NQ5 PE 1.6 HEV (1).jpg",
+   "file": "kia-sportage-2026-0bcbf3.jpg",
+   "title": "File:Kia Sportage Hybrid NQ5 PE 1.6 HEV (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Hybrid_NQ5_PE_1.6_HEV_(1).jpg",
+   "by": "Avante2025",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "kia-stonic-2026": {
+   "spec": "2025 Kia Stonic GT-Line IMG 6270.jpg",
+   "file": "kia-stonic-2026-121b66.jpg",
+   "title": "File:2025 Kia Stonic GT-Line IMG 6270.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Kia_Stonic_GT-Line_IMG_6270.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kia-sorento-2026": {
+   "spec": "2024 Kia Sorento (MQ4) Ditzingen Mobil IMG 9809.jpg",
+   "file": "kia-sorento-2026-c7f020.jpg",
+   "title": "File:2024 Kia Sorento (MQ4) Ditzingen Mobil IMG 9809.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Kia_Sorento_(MQ4)_Ditzingen_Mobil_IMG_9809.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kia-carnival-2027": {
+   "spec": "2024 Kia Carnival (KA4) 1.jpg",
+   "file": "kia-carnival-2027-5612ba.jpg",
+   "title": "File:2024 Kia Carnival (KA4) 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Kia_Carnival_(KA4)_1.jpg",
+   "by": "Benespit",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kia-ev6-2027": {
+   "spec": "2025 Kia EV6 GT-Line Auto Zuerich 2024 DSC 6468.jpg",
+   "file": "kia-ev6-2027-f52e77.jpg",
+   "title": "File:2025 Kia EV6 GT-Line Auto Zuerich 2024 DSC 6468.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Kia_EV6_GT-Line_Auto_Zuerich_2024_DSC_6468.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kia-ev9-2027": {
+   "spec": "2024 Kia EV9, front 11.15.24.jpg",
+   "file": "kia-ev9-2027-0bbdb5.jpg",
+   "title": "File:2024 Kia EV9, front 11.15.24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Kia_EV9,_front_11.15.24.jpg",
+   "by": "Kevauto",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ford-territory-2026": {
+   "spec": "Ford Territory CX743MCA 1.5 Titanium X Blue Panther 01.jpg",
+   "file": "ford-territory-2026-2e3f4b.jpg",
+   "title": "File:Ford Territory CX743MCA 1.5 Titanium X Blue Panther 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Territory_CX743MCA_1.5_Titanium_X_Blue_Panther_01.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ford-kuga-2026": {
+   "spec": "2024 Ford Kuga in Magnetic Grey, front right, 06-05-2025.jpg",
+   "file": "ford-kuga-2026-439bbe.jpg",
+   "title": "File:2024 Ford Kuga in Magnetic Grey, front right, 06-05-2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Ford_Kuga_in_Magnetic_Grey,_front_right,_06-05-2025.jpg",
+   "by": "Cutlass",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ford-focus-5d-2026": {
+   "spec": "Ford Focus Mk IV Facelift Leonberg 2022 1X7A0451.jpg",
+   "file": "ford-focus-5d-2026-22f355.jpg",
+   "title": "File:Ford Focus Mk IV Facelift Leonberg 2022 1X7A0451.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Mk_IV_Facelift_Leonberg_2022_1X7A0451.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ford-mustang-2026": {
+   "spec": "2024 Ford Mustang GT, Kingsville, Ontario, 2025-06-29.jpg",
+   "file": "ford-mustang-2026-50cc0d.jpg",
+   "title": "File:2024 Ford Mustang GT, Kingsville, Ontario, 2025-06-29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Ford_Mustang_GT,_Kingsville,_Ontario,_2025-06-29.jpg",
+   "by": "Crisco 1492",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ford-tourneo-conect-2026": {
+   "spec": "Ford Tourneo Connect Active (3rd generation) Auto Zuerich 2021 IMG 0400.jpg",
+   "file": "ford-tourneo-conect-2026-ff10f4.jpg",
+   "title": "File:Ford Tourneo Connect Active (3rd generation) Auto Zuerich 2021 IMG 0400.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Tourneo_Connect_Active_(3rd_generation)_Auto_Zuerich_2021_IMG_0400.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mitsubishi-xforce-2026": {
+   "spec": "2024 Mitsubishi Xforce Ultimate (front).jpg",
+   "file": "mitsubishi-xforce-2026-a337e5.jpg",
+   "title": "File:2024 Mitsubishi Xforce Ultimate (front).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Xforce_Ultimate_(front).jpg",
+   "by": "Alex Neman",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mitsubishi-outlander-2026": {
+   "spec": "2025 Mitsubishi Outlander PHEV (fourth generation) IMG 3128 (cropped).jpg",
+   "file": "mitsubishi-outlander-2026-283a6f.jpg",
+   "title": "File:2025 Mitsubishi Outlander PHEV (fourth generation) IMG 3128 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Mitsubishi_Outlander_PHEV_(fourth_generation)_IMG_3128_(cropped).jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "foxtron-bria-2026": {
+   "spec": "?Foxtron Model B Bria~foxtron (model b|bria)",
+   "file": "foxtron-bria-2026-85dee7.jpg",
+   "title": "File:Foxtron Model B GIMS 2024 1X7A1998.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Foxtron_Model_B_GIMS_2024_1X7A1998.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tesla-model-y-2026": {
+   "spec": "2025 Tesla Model Y RWD front.jpg",
+   "file": "tesla-model-y-2026-c2bd1f.jpg",
+   "title": "File:2025 Tesla Model Y RWD front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Tesla_Model_Y_RWD_front.jpg",
+   "by": "LuvsMG481",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tesla-model-3-2026": {
+   "spec": "Tesla Model 3 'Highland' (2024).jpg",
+   "file": "tesla-model-3-2026-56885e.jpg",
+   "title": "File:Tesla Model 3 'Highland' (2024).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_%27Highland%27_(2024).jpg",
+   "by": "Mliu92",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mg-hs-2026": {
+   "spec": "MG HS PHEV (second generation) Auto Zuerich 2024 DSC 6110.jpg",
+   "file": "mg-hs-2026-75635e.jpg",
+   "title": "File:MG HS PHEV (second generation) Auto Zuerich 2024 DSC 6110.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MG_HS_PHEV_(second_generation)_Auto_Zuerich_2024_DSC_6110.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mg-g50-plus-2026": {
+   "spec": "?MG G50 Plus~mg g50 plus",
+   "file": "mg-g50-plus-2026-e671c7.jpg",
+   "title": "File:2025 MG G50 Plus 1.5 LUX in Moon White, front left.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_MG_G50_Plus_1.5_LUX_in_Moon_White,_front_left.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "subaru-forester-2027": {
+   "spec": "2025 Subaru Forester Sport (United States) front view.jpg",
+   "file": "subaru-forester-2027-50876d.jpg",
+   "title": "File:2025 Subaru Forester Sport (United States) front view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Subaru_Forester_Sport_(United_States)_front_view.jpg",
+   "by": "Charles",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "subaru-crosstrek-2026": {
+   "spec": "Subaru CROSSTREK Limited (5AA-GUE) front.jpg",
+   "file": "subaru-crosstrek-2026-b41b8a.jpg",
+   "title": "File:Subaru CROSSTREK Limited (5AA-GUE) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Subaru_CROSSTREK_Limited_(5AA-GUE)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "subaru-e-outback-2027": {
+   "spec": "2026 Subaru Trailseeker (Prototype) at the 2025 NYC Auto Show.jpg",
+   "file": "subaru-e-outback-2027-7d3f43.jpg",
+   "title": "File:2026 Subaru Trailseeker (Prototype) at the 2025 NYC Auto Show.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Trailseeker_(Prototype)_at_the_2025_NYC_Auto_Show.jpg",
+   "by": "Raszbeary",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "subaru-wrx-2026": {
+   "spec": "2022 Subaru WRX front.jpg",
+   "file": "subaru-wrx-2026-2da664.jpg",
+   "title": "File:2022 Subaru WRX front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Subaru_WRX_front.jpg",
+   "by": "DestinationFearFan",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "subaru-brz-2027": {
+   "spec": "Subaru BRZ S (3BA-ZD8) front.jpg",
+   "file": "subaru-brz-2027-7934aa.jpg",
+   "title": "File:Subaru BRZ S (3BA-ZD8) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "suzuki-swift-2026": {
+   "spec": "Suzuki SWIFT HYBRID MZ (5AA-ZCEDS) front.jpg",
+   "file": "suzuki-swift-2026-a5dfbf.jpg",
+   "title": "File:Suzuki SWIFT HYBRID MZ (5AA-ZCEDS) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_SWIFT_HYBRID_MZ_(5AA-ZCEDS)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "suzuki-jimny-2026": {
+   "spec": "Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) front.jpg",
+   "file": "suzuki-jimny-2026-90181a.jpg",
+   "title": "File:Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_SIERRA_JC_(3BA-JB74W-GJCR-J)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "suzuki-sx4-s-cross-2026": {
+   "spec": "2022 Suzuki SX4 S-Cross AllGrip Hybrid 03.jpg",
+   "file": "suzuki-sx4-s-cross-2026-4ea247.jpg",
+   "title": "File:2022 Suzuki SX4 S-Cross AllGrip Hybrid 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Suzuki_SX4_S-Cross_AllGrip_Hybrid_03.jpg",
+   "by": "AutoMotoVlog",
+   "lic": "CC BY 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "suzuki-vitara-2026": {
+   "spec": "2024 Suzuki Vitara (4th generation) IMG 1893.jpg",
+   "file": "suzuki-vitara-2026-a9d177.jpg",
+   "title": "File:2024 Suzuki Vitara (4th generation) IMG 1893.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Suzuki_Vitara_(4th_generation)_IMG_1893.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "suzuki-e-vitara-2026": {
+   "spec": "2025 Suzuki e Vitara front view.jpg",
+   "file": "suzuki-e-vitara-2026-66b509.jpg",
+   "title": "File:2025 Suzuki e Vitara front view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_e_Vitara_front_view.jpg",
+   "by": "La Revue Automobile",
+   "lic": "CC BY 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "volkswagen-golf-2026": {
+   "spec": "Volkswagen Golf VIII Facelift IMG 8947.jpg",
+   "file": "volkswagen-golf-2026-5ef772.jpg",
+   "title": "File:Volkswagen Golf VIII Facelift IMG 8947.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_Facelift_IMG_8947.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "volkswagen-polo-2026": {
+   "spec": "?Volkswagen Polo VI Facelift~polo.*(vi facelift|vi, facelift|aw.*facelift)",
+   "file": "volkswagen-polo-2026-255930.jpg",
+   "title": "File:VW Polo GTI (VI, Facelift) – f 30062024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VW_Polo_GTI_(VI,_Facelift)_%E2%80%93_f_30062024.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "volkswagen-t-cross-2027": {
+   "spec": "VW T-Cross Style (Facelift) – f 22022025.jpg",
+   "file": "volkswagen-t-cross-2027-3b9881.jpg",
+   "title": "File:VW T-Cross Style (Facelift) – f 22022025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VW_T-Cross_Style_(Facelift)_%E2%80%93_f_22022025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "volkswagen-tiguan-2026": {
+   "spec": "Volkswagen Tiguan III IMG 8394.jpg",
+   "file": "volkswagen-tiguan-2026-df01d4.jpg",
+   "title": "File:Volkswagen Tiguan III IMG 8394.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8394.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "volkswagen-passat-variant-2026": {
+   "spec": "Volkswagen Passat Variant B9 1X7A1960.jpg",
+   "file": "volkswagen-passat-variant-2026-630db3.jpg",
+   "title": "File:Volkswagen Passat Variant B9 1X7A1960.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_Variant_B9_1X7A1960.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "volkswagen-id-buzz-2026": {
+   "spec": "2022 Volkswagen ID. Buzz front view.jpg",
+   "file": "volkswagen-id-buzz-2026-41b4ef.jpg",
+   "title": "File:2022 Volkswagen ID. Buzz front view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_front_view.jpg",
+   "by": "AutobildEs",
+   "lic": "CC BY 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "skoda-octavia-combi-2026": {
+   "spec": "Škoda Octavia IV Combi Facelift IMG 9434.jpg",
+   "file": "skoda-octavia-combi-2026-ebf07a.jpg",
+   "title": "File:Škoda Octavia IV Combi Facelift IMG 9434.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_IV_Combi_Facelift_IMG_9434.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "skoda-fabia-2027": {
+   "spec": "?Škoda Fabia IV~fabia iv",
+   "file": "skoda-fabia-2027-0fd7a1.jpg",
+   "title": "File:Skoda Fabia IV - front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skoda_Fabia_IV_-_front.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "skoda-scala-2027": {
+   "spec": "Škoda Scala Facelift IMG 8845.jpg",
+   "file": "skoda-scala-2027-b2ff70.jpg",
+   "title": "File:Škoda Scala Facelift IMG 8845.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Scala_Facelift_IMG_8845.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "skoda-kamiq-2027": {
+   "spec": "Škoda Kamiq Facelift IMG 8638.jpg",
+   "file": "skoda-kamiq-2027-7bd925.jpg",
+   "title": "File:Škoda Kamiq Facelift IMG 8638.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kamiq_Facelift_IMG_8638.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "skoda-karoq-2027": {
+   "spec": "Skoda Karoq Facelift 1X7A0329.jpg",
+   "file": "skoda-karoq-2027-c91c71.jpg",
+   "title": "File:Skoda Karoq Facelift 1X7A0329.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skoda_Karoq_Facelift_1X7A0329.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "skoda-kodiaq-2026": {
+   "spec": "Škoda Kodiaq II IMG 9433.jpg",
+   "file": "skoda-kodiaq-2026-f7b6d2.jpg",
+   "title": "File:Škoda Kodiaq II IMG 9433.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_II_IMG_9433.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lexus-nx-2026": {
+   "spec": "Lexus NX 350h (AAZH20,AAZH25) IMG 6346.jpg",
+   "file": "lexus-nx-2026-016c40.jpg",
+   "title": "File:Lexus NX 350h (AAZH20,AAZH25) IMG 6346.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_(AAZH20,AAZH25)_IMG_6346.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lexus-lbx-2026": {
+   "spec": "Lexus LBX\"Cool\" (6AA-MAYH10-AWXMB(C)) front.jpg",
+   "file": "lexus-lbx-2026-635165.jpg",
+   "title": "File:Lexus LBX\"Cool\" (6AA-MAYH10-AWXMB(C)) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lexus_LBX%22Cool%22_(6AA-MAYH10-AWXMB(C))_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lexus-rx-2026": {
+   "spec": "2023 Lexus RX 350 (front).jpg",
+   "file": "lexus-rx-2026-6092b0.jpg",
+   "title": "File:2023 Lexus RX 350 (front).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_Lexus_RX_350_(front).jpg",
+   "by": "Carlito714",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-ix3-2027": {
+   "spec": "BMW iX3 NA5 IMG 6545.jpg",
+   "file": "bmw-ix3-2027-589e35.jpg",
+   "title": "File:BMW iX3 NA5 IMG 6545.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_IMG_6545.jpg",
+   "by": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-5-series-sedan-2026": {
+   "spec": "BMW G60 520i 1X7A2443.jpg",
+   "file": "bmw-5-series-sedan-2026-ab9a27.jpg",
+   "title": "File:BMW G60 520i 1X7A2443.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-7-series-2026": {
+   "spec": "BMW 7 Series (G70).jpg",
+   "file": "bmw-7-series-2026-cc6e79.jpg",
+   "title": "File:BMW 7 Series (G70).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_7_Series_(G70).jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "bmw-x1-2026": {
+   "spec": "BMW X1 (U11) – f 15122024.jpg",
+   "file": "bmw-x1-2026-4cd186.jpg",
+   "title": "File:BMW X1 (U11) – f 15122024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_X1_(U11)_%E2%80%93_f_15122024.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "bmw-x3-2026": {
+   "spec": "?BMW X3 G45~bmw.*(g45|x3.*2024|x3.*2025)",
+   "file": "bmw-x3-2026-a2b019.jpg",
+   "title": "File:BMW X3 M Sport (G45) (front three-quarter view).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_X3_M_Sport_(G45)_(front_three-quarter_view).jpg",
+   "by": "Aos.1905",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "bmw-ix1-2026": {
+   "spec": "2023-04 BMW iX1 U11 front view.jpg",
+   "file": "bmw-ix1-2026-d90b2e.jpg",
+   "title": "File:2023-04 BMW iX1 U11 front view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-04_BMW_iX1_U11_front_view.jpg",
+   "by": "Wikisympathisant",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "audi-a6-sedan-2026": {
+   "spec": "?Audi A6 C9 sedan 2025~audi a6(?!.*(avant|e-tron)).*(c9|2025|2026)",
+   "file": "audi-a6-sedan-2026-781aed.jpg",
+   "title": "File:Audi A6 C9 IAA 2025 DSC 1920.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "audi-q3-2026": {
+   "spec": "?Audi Q3 third generation 2025~audi q3(?!.*sportback).*(iii|2025|2026|third)",
+   "file": "audi-q3-2026-e071af.jpg",
+   "title": "File:Audi Q3 2.0 TFSI S-Line Quattro (2026) (55206166457).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_Q3_2.0_TFSI_S-Line_Quattro_(2026)_(55206166457).jpg",
+   "by": "Charles from Port Chester, New York",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ },
+ "items": {
+  "toyota-corolla-cross-2026": "toyota-corolla-cross-2026",
+  "toyota-rav4-2027": "toyota-rav4-2027",
+  "toyota-yaris-cross-2026": "toyota-yaris-cross-2026",
+  "toyota-corolla-altis-2026": "toyota-corolla-altis-2026",
+  "toyota-vios-2026": "toyota-vios-2026",
+  "toyota-camry-2027": "toyota-camry-2027",
+  "toyota-crown-sport-2027": "toyota-crown-sport-2027",
+  "toyota-crown-crossover-2027": "toyota-crown-crossover-2027",
+  "toyota-prius-phev-2026": "toyota-prius-phev-2026",
+  "toyota-urban-2026": "toyota-urban-2026",
+  "toyota-bz-2026": "toyota-bz-2026",
+  "toyota-sienna-2026": "toyota-sienna-2026",
+  "toyota-alphard-2026": "toyota-alphard-2026",
+  "toyota-hilux-2026": "toyota-hilux-2026",
+  "toyota-land-cruiser-2026": "toyota-land-cruiser-2026",
+  "toyota-gr86-2026": "toyota-gr86-2026",
+  "toyota-gr-yaris-2026": "toyota-gr-yaris-2026",
+  "honda-hr-v-2026": "honda-hr-v-2026",
+  "honda-cr-v-2026": "honda-cr-v-2026",
+  "honda-fit-2026": "honda-fit-2026",
+  "honda-civic-2027": "honda-civic-2027",
+  "honda-prelude-2027": "honda-prelude-2027",
+  "mazda-cx-5-2026": "mazda-cx-5-2026",
+  "mazda-cx-30-2027": "mazda-cx-30-2027",
+  "mazda-3-4d-2027": "mazda-3-4d-2027",
+  "mazda-3-5d-2027": "mazda-3-5d-2027",
+  "mazda-cx-60-2027": "mazda-cx-60-2027",
+  "mazda-cx-90-2027": "mazda-cx-90-2027",
+  "mazda-mx-5-2027": "mazda-mx-5-2027",
+  "mazda-2-2026": "mazda-2-2026",
+  "nissan-kicks-2026": "nissan-kicks-2026",
+  "nissan-sentra-2026": "nissan-sentra-2026",
+  "nissan-x-trail-2026": "nissan-x-trail-2026",
+  "hyundai-tucson-l-2026": "hyundai-tucson-l-2026",
+  "hyundai-venue-2026": "hyundai-venue-2026",
+  "hyundai-mufasa-2026": "hyundai-mufasa-2026",
+  "hyundai-inster-2026": "hyundai-inster-2026",
+  "hyundai-santa-fe-2027": "hyundai-santa-fe-2027",
+  "hyundai-palisade-2026": "hyundai-palisade-2026",
+  "hyundai-staria-2027": "hyundai-staria-2027",
+  "kia-sportage-2026": "kia-sportage-2026",
+  "kia-stonic-2026": "kia-stonic-2026",
+  "kia-sorento-2026": "kia-sorento-2026",
+  "kia-carnival-2027": "kia-carnival-2027",
+  "kia-ev6-2027": "kia-ev6-2027",
+  "kia-ev9-2027": "kia-ev9-2027",
+  "ford-territory-2026": "ford-territory-2026",
+  "ford-kuga-2026": "ford-kuga-2026",
+  "ford-focus-5d-2026": "ford-focus-5d-2026",
+  "ford-mustang-2026": "ford-mustang-2026",
+  "ford-tourneo-conect-2026": "ford-tourneo-conect-2026",
+  "mitsubishi-xforce-2026": "mitsubishi-xforce-2026",
+  "mitsubishi-outlander-2026": "mitsubishi-outlander-2026",
+  "foxtron-bria-2026": "foxtron-bria-2026",
+  "tesla-model-y-2026": "tesla-model-y-2026",
+  "tesla-model-3-2026": "tesla-model-3-2026",
+  "mg-hs-2026": "mg-hs-2026",
+  "mg-g50-plus-2026": "mg-g50-plus-2026",
+  "subaru-forester-2027": "subaru-forester-2027",
+  "subaru-crosstrek-2026": "subaru-crosstrek-2026",
+  "subaru-e-outback-2027": "subaru-e-outback-2027",
+  "subaru-wrx-2026": "subaru-wrx-2026",
+  "subaru-brz-2027": "subaru-brz-2027",
+  "suzuki-swift-2026": "suzuki-swift-2026",
+  "suzuki-jimny-2026": "suzuki-jimny-2026",
+  "suzuki-sx4-s-cross-2026": "suzuki-sx4-s-cross-2026",
+  "suzuki-vitara-2026": "suzuki-vitara-2026",
+  "suzuki-e-vitara-2026": "suzuki-e-vitara-2026",
+  "volkswagen-golf-2026": "volkswagen-golf-2026",
+  "volkswagen-polo-2026": "volkswagen-polo-2026",
+  "volkswagen-t-cross-2027": "volkswagen-t-cross-2027",
+  "volkswagen-tiguan-2026": "volkswagen-tiguan-2026",
+  "volkswagen-passat-variant-2026": "volkswagen-passat-variant-2026",
+  "volkswagen-id-buzz-2026": "volkswagen-id-buzz-2026",
+  "skoda-octavia-combi-2026": "skoda-octavia-combi-2026",
+  "skoda-fabia-2027": "skoda-fabia-2027",
+  "skoda-scala-2027": "skoda-scala-2027",
+  "skoda-kamiq-2027": "skoda-kamiq-2027",
+  "skoda-karoq-2027": "skoda-karoq-2027",
+  "skoda-kodiaq-2026": "skoda-kodiaq-2026",
+  "lexus-nx-2026": "lexus-nx-2026",
+  "lexus-lbx-2026": "lexus-lbx-2026",
+  "lexus-rx-2026": "lexus-rx-2026",
+  "bmw-ix3-2027": "bmw-ix3-2027",
+  "bmw-5-series-sedan-2026": "bmw-5-series-sedan-2026",
+  "bmw-7-series-2026": "bmw-7-series-2026",
+  "bmw-x1-2026": "bmw-x1-2026",
+  "bmw-x3-2026": "bmw-x3-2026",
+  "bmw-ix1-2026": "bmw-ix1-2026",
+  "audi-a6-sedan-2026": "audi-a6-sedan-2026",
+  "audi-q3-2026": "audi-q3-2026"
+ },
  "tried": {
   "toyota-corolla-sport-2026": {
    "spec": "?Toyota Corolla Sport MZEA12H ZWE219H~corolla sport.*(MZEA12H|ZWE219H)",
@@ -33,7 +945,61 @@
   "m-benz-a-class-2026": {
    "spec": "?Mercedes-Benz W177 facelift~w177.*(facelift|mopf|2022|2023|2024)",
    "date": "2026-12-29"
+  },
+  "bmw-x5-2026": {
+   "spec": "?BMW X5 G05 LCI Facelift~bmw(?!.*x5 m).*g05.*(lci|facelift)",
+   "date": "2026-12-29"
+  },
+  "m-benz-cla-2026": {
+   "spec": "?Mercedes-Benz C178 CLA 2025 electric~(c178|x178|cla.*(2025|2026))(?!.*shooting)",
+   "date": "2026-12-29"
+  },
+  "audi-a5-sedan-2026": {
+   "spec": "?Audi A5 B10 Limousine sedan~audi a5.*b10(?!.*avant)",
+   "date": "2026-12-29"
   }
  },
- "stopped": ""
+ "stopped": "",
+ "problems": [
+  "toyota-granvia-2026：RuntimeError cirrussearch-too-busy-error",
+  "toyota-gr-supra-2026：RuntimeError cirrussearch-too-busy-error",
+  "honda-zr-v-2026：RuntimeError cirrussearch-too-busy-error",
+  "hyundai-custin-2026：RuntimeError cirrussearch-too-busy-error",
+  "kia-picanto-2026：RuntimeError cirrussearch-too-busy-error",
+  "foxtron-cavira-2026：RuntimeError cirrussearch-too-busy-error",
+  "skoda-octavia-2026：RuntimeError cirrussearch-too-busy-error",
+  "skoda-superb-combi-2026：RuntimeError cirrussearch-too-busy-error",
+  "lexus-es-2026：RuntimeError cirrussearch-too-busy-error",
+  "lexus-ux-2026：RuntimeError cirrussearch-too-busy-error",
+  "lexus-rz-2026：RuntimeError cirrussearch-too-busy-error",
+  "lexus-lm-2026：RuntimeError cirrussearch-too-busy-error",
+  "bmw-3-series-sedan-2026：RuntimeError cirrussearch-too-busy-error",
+  "bmw-1-series-2026：RuntimeError cirrussearch-too-busy-error",
+  "bmw-x5-2026：沒有合適的照片",
+  "bmw-i4-2026：RuntimeError cirrussearch-too-busy-error",
+  "bmw-i5-2026：RuntimeError cirrussearch-too-busy-error",
+  "m-benz-glc-2026：RuntimeError cirrussearch-too-busy-error",
+  "m-benz-cla-2026：沒有合適的照片",
+  "m-benz-c-class-sedan-2026：RuntimeError cirrussearch-too-busy-error",
+  "m-benz-e-class-sedan-2026：RuntimeError cirrussearch-too-busy-error",
+  "m-benz-gla-2026：RuntimeError cirrussearch-too-busy-error",
+  "m-benz-eqa-2026：RuntimeError cirrussearch-too-busy-error",
+  "audi-a3-sportback-2026：RuntimeError cirrussearch-too-busy-error",
+  "audi-a5-sedan-2026：沒有合適的照片",
+  "audi-a6-sportback-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
+  "audi-q4-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
+  "audi-q7-2026：RuntimeError cirrussearch-too-busy-error",
+  "volvo-ex30-2026：RuntimeError cirrussearch-too-busy-error",
+  "volvo-xc40-2027：RuntimeError cirrussearch-too-busy-error",
+  "volvo-xc60-2027：RuntimeError cirrussearch-too-busy-error",
+  "volvo-xc90-2027：RuntimeError cirrussearch-too-busy-error",
+  "volvo-ex40-2027：RuntimeError cirrussearch-too-busy-error",
+  "volvo-ex90-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-macan-2026：RuntimeError cirrussearch-too-busy-error",
+  "porsche-cayenne-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-taycan-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-panamera-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-911-carrera-2027：RuntimeError cirrussearch-too-busy-error",
+  "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error"
+ ]
 }
