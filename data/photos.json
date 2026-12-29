@@ -29,6 +29,10 @@
   "audi-q5-2026": {
    "spec": "?Audi Q5 GU 2024 2025 third generation~audi s?q5(?!.*sportback).*(iii|2025|gu\\b|third)",
    "date": "2026-12-29"
+  },
+  "m-benz-a-class-2026": {
+   "spec": "?Mercedes-Benz W177 facelift~w177.*(facelift|mopf|2022|2023|2024)",
+   "date": "2026-12-29"
   }
  },
  "stopped": ""
