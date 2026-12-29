@@ -241,11 +241,14 @@ def main():
 
 
 def telegram():
-    """把 telegram.txt 傳出去。token 只從環境變數讀，任何情況都不印出來，失敗也不中斷流程。"""
-    token, chat = (os.environ.get(k, '').strip() for k in ('TELEGRAM_BOT_TOKEN', 'TELEGRAM_CHAT_ID'))
+    """把 telegram.txt 傳給每個 ID。token 和 ID 只從環境變數讀，任何情況都不印出來，失敗也不中斷流程。"""
+    token = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
+    # 可以放多個 ID（個人、群組），用逗點、頓號、分號、空白或換行分開；手機輸入的長減號也接受
+    raw = re.sub(r'[−–—－]', '-', os.environ.get('TELEGRAM_CHAT_ID', ''))
+    chats = list(dict.fromkeys(x for x in re.split(r'[\s,，、;；]+', raw) if x))
     f = pathlib.Path('telegram.txt')
     text = f.read_text('utf-8') if f.exists() else ''
-    if not (token and chat):
+    if not (token and chats):
         return print('沒有設定 Telegram，略過')
     if not text:
         return print('沒有新款，不傳 Telegram')
@@ -254,16 +257,24 @@ def telegram():
         if len(parts[-1]) + len(block) > 3500:
             parts.append('')
         parts[-1] += block[:3500] + '\n\n'
-    for part in parts:
-        data = urllib.parse.urlencode(dict(chat_id=chat, text=part.strip(), disable_web_page_preview='true')).encode()
+    hint = {401: 'token 不正確', 404: 'token 不正確', 400: 'ID 不正確，或 bot 還沒加入這個群組',
+            403: 'bot 被封鎖、被移出群組，或還沒按 Start'}
+    for n, chat in enumerate(chats, 1):
         try:
-            urllib.request.urlopen(f'https://api.telegram.org/bot{token}/sendMessage', data, timeout=30).close()
+            for part in parts:
+                data = urllib.parse.urlencode(dict(chat_id=chat, text=part.strip(), disable_web_page_preview='true')).encode()
+                urllib.request.urlopen(f'https://api.telegram.org/bot{token}/sendMessage', data, timeout=30).close()
+            print(f'Telegram 第 {n} 個 ID：已送出')
         except urllib.error.HTTPError as e:
-            hint = {401: 'token 不正確', 404: 'token 不正確', 400: 'chat id 不正確，或還沒先傳訊息給 bot', 403: 'bot 被封鎖，或還沒按 Start'}
-            return print(f'::warning::Telegram 傳送失敗（{e.code}）：{hint.get(e.code, "請稍後再試")}')
+            why = hint.get(e.code, '請稍後再試')
+            try:
+                if 'migrate_to_chat_id' in json.loads(e.read()).get('parameters', {}):
+                    why = '群組已升級，ID 換了，請重新查一次群組 ID'
+            except Exception:
+                pass
+            print(f'::warning::Telegram 第 {n} 個 ID 傳送失敗（{e.code}）：{why}')
         except Exception as e:
-            return print(f'::warning::Telegram 傳送失敗（{type(e).__name__}）')
-    print('Telegram 已送出')
+            print(f'::warning::Telegram 第 {n} 個 ID 傳送失敗（{type(e).__name__}）')
 
 
 if __name__ == '__main__':
