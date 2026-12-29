@@ -818,6 +818,105 @@
    "by": "Charles from Port Chester, New York",
    "lic": "CC0",
    "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "toyota-granvia-2026": {
+   "spec": "?Toyota GranAce GDH303W~granace.*GDH303",
+   "file": "toyota-granvia-2026-a6b106.jpg",
+   "title": "File:Toyota GRANACE Premium (3DA-GDH303W-RDTJY) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GRANACE_Premium_(3DA-GDH303W-RDTJY)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "skoda-superb-combi-2026": {
+   "spec": "?Škoda Superb IV Combi~^file:š?s?koda superb iv combi",
+   "file": "skoda-superb-combi-2026-f22573.jpg",
+   "title": "File:Škoda Superb IV Combi IMG 9431.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_IV_Combi_IMG_9431.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lexus-lm-2026": {
+   "spec": "?Lexus LM 500h TAWH15~lexus lm ?(500h|350h)",
+   "file": "lexus-lm-2026-ff862b.jpg",
+   "title": "File:LEXUS LM 500h (AW10) China.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LEXUS_LM_500h_(AW10)_China.jpg",
+   "by": "Dinkun Chen",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-3-series-sedan-2026": {
+   "spec": "?BMW G20 LCI~bmw.*g20.*(lci|facelift)",
+   "file": "bmw-3-series-sedan-2026-233f76.jpg",
+   "title": "File:BMW G20 LCI 330e M Sport M Portimao Blue Metallic (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G20_LCI_330e_M_Sport_M_Portimao_Blue_Metallic_(16).jpg",
+   "by": "Damian B Oh",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-1-series-2026": {
+   "spec": "?BMW 1 Series F70~bmw.*f70",
+   "file": "bmw-1-series-2026-850c7e.jpg",
+   "title": "File:BMW 1 Series F70 (2025) Front 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_1_Series_F70_(2025)_Front_1.jpg",
+   "by": "All names i want are taken",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-i4-2026": {
+   "spec": "?BMW i4 G26~bmw i4.*(g26|edrive|m50|2022|2024)",
+   "file": "bmw-i4-2026-474f9d.jpg",
+   "title": "File:BMW i4 eDrive35 M Sport (G26) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_i4_eDrive35_M_Sport_(G26)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "m-benz-glc-2026": {
+   "spec": "?Mercedes-Benz X254 GLC~x254(?!.*coup)",
+   "file": "m-benz-glc-2026-9851c9.jpg",
+   "title": "File:Mercedes-Benz GLC 350 e 4MATIC (X254) (front three-quarter view) at 14th Ibaraki Vintage Car Show (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_350_e_4MATIC_(X254)_(front_three-quarter_view)_at_14th_Ibaraki_Vintage_Car_Show_(2).jpg",
+   "by": "Aos.1905",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "m-benz-c-class-sedan-2026": {
+   "spec": "?Mercedes-Benz W206~w206(?!.*s206)",
+   "file": "m-benz-c-class-sedan-2026-1b0175.jpg",
+   "title": "File:2024 Mercedes-Benz W206 C180 Avantgarde in Mojave Silver, front right, 07-10-2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Mercedes-Benz_W206_C180_Avantgarde_in_Mojave_Silver,_front_right,_07-10-2024.jpg",
+   "by": "Ethan Llamas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "m-benz-eqa-2026": {
+   "spec": "?Mercedes-Benz EQA H243 facelift~(h243|eqa).*(facelift|2024|2025)",
+   "file": "m-benz-eqa-2026-a912f3.jpg",
+   "title": "File:Mercedes-Benz EQA 250 AMG Line (H 243, Facelift) – f 08022026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQA_250_AMG_Line_(H_243,_Facelift)_%E2%80%93_f_08022026.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "audi-a3-sportback-2026": {
+   "spec": "?Audi A3 Sportback 8Y facelift~a3 sportback.*(facelift|2024|2025)",
+   "file": "audi-a3-sportback-2026-3a5471.jpg",
+   "title": "File:Audi A3 Sportback (8Y, Facelift) – f 03102025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_A3_Sportback_(8Y,_Facelift)_%E2%80%93_f_03102025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "volvo-ex40-2027": {
+   "spec": "?Volvo EX40~volvo ex40",
+   "file": "volvo-ex40-2027-2920e5.jpg",
+   "title": "File:Volvo EX40 Ultra Twin Motor (ZAA-XE400AXCE2) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Ultra_Twin_Motor_(ZAA-XE400AXCE2)_front.jpg",
+   "by": "Tokumeigakarinoaoshima",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
  "items": {
@@ -833,6 +932,7 @@
   "toyota-urban-2026": "toyota-urban-2026",
   "toyota-bz-2026": "toyota-bz-2026",
   "toyota-sienna-2026": "toyota-sienna-2026",
+  "toyota-granvia-2026": "toyota-granvia-2026",
   "toyota-alphard-2026": "toyota-alphard-2026",
   "toyota-hilux-2026": "toyota-hilux-2026",
   "toyota-land-cruiser-2026": "toyota-land-cruiser-2026",
@@ -901,17 +1001,27 @@
   "skoda-kamiq-2027": "skoda-kamiq-2027",
   "skoda-karoq-2027": "skoda-karoq-2027",
   "skoda-kodiaq-2026": "skoda-kodiaq-2026",
+  "skoda-superb-combi-2026": "skoda-superb-combi-2026",
   "lexus-nx-2026": "lexus-nx-2026",
   "lexus-lbx-2026": "lexus-lbx-2026",
   "lexus-rx-2026": "lexus-rx-2026",
+  "lexus-lm-2026": "lexus-lm-2026",
   "bmw-ix3-2027": "bmw-ix3-2027",
+  "bmw-3-series-sedan-2026": "bmw-3-series-sedan-2026",
+  "bmw-1-series-2026": "bmw-1-series-2026",
   "bmw-5-series-sedan-2026": "bmw-5-series-sedan-2026",
   "bmw-7-series-2026": "bmw-7-series-2026",
   "bmw-x1-2026": "bmw-x1-2026",
   "bmw-x3-2026": "bmw-x3-2026",
   "bmw-ix1-2026": "bmw-ix1-2026",
+  "bmw-i4-2026": "bmw-i4-2026",
+  "m-benz-glc-2026": "m-benz-glc-2026",
+  "m-benz-c-class-sedan-2026": "m-benz-c-class-sedan-2026",
+  "m-benz-eqa-2026": "m-benz-eqa-2026",
+  "audi-a3-sportback-2026": "audi-a3-sportback-2026",
   "audi-a6-sedan-2026": "audi-a6-sedan-2026",
-  "audi-q3-2026": "audi-q3-2026"
+  "audi-q3-2026": "audi-q3-2026",
+  "volvo-ex40-2027": "volvo-ex40-2027"
  },
  "tried": {
   "toyota-corolla-sport-2026": {
@@ -957,35 +1067,34 @@
   "audi-a5-sedan-2026": {
    "spec": "?Audi A5 B10 Limousine sedan~audi a5.*b10(?!.*avant)",
    "date": "2026-12-29"
+  },
+  "honda-zr-v-2026": {
+   "spec": "?Honda ZR-V RZ4 RZ6 front~zr-v.*(RZ[3-6]|2023|2024)",
+   "date": "2026-12-29"
+  },
+  "lexus-es-2026": {
+   "spec": "?Lexus ES 2026 350e 300h XZ20~lexus es.*(2026|2025|xz20|350e|500e)",
+   "date": "2026-12-29"
+  },
+  "porsche-panamera-2027": {
+   "spec": "?Porsche Panamera 976 2024~porsche panamera.*(976|2024|2025|iii)",
+   "date": "2026-12-29"
   }
  },
  "stopped": "",
  "problems": [
-  "toyota-granvia-2026：RuntimeError cirrussearch-too-busy-error",
   "toyota-gr-supra-2026：RuntimeError cirrussearch-too-busy-error",
-  "honda-zr-v-2026：RuntimeError cirrussearch-too-busy-error",
+  "honda-zr-v-2026：沒有合適的照片",
   "hyundai-custin-2026：RuntimeError cirrussearch-too-busy-error",
   "kia-picanto-2026：RuntimeError cirrussearch-too-busy-error",
   "foxtron-cavira-2026：RuntimeError cirrussearch-too-busy-error",
   "skoda-octavia-2026：RuntimeError cirrussearch-too-busy-error",
-  "skoda-superb-combi-2026：RuntimeError cirrussearch-too-busy-error",
-  "lexus-es-2026：RuntimeError cirrussearch-too-busy-error",
+  "lexus-es-2026：沒有合適的照片",
   "lexus-ux-2026：RuntimeError cirrussearch-too-busy-error",
   "lexus-rz-2026：RuntimeError cirrussearch-too-busy-error",
-  "lexus-lm-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-3-series-sedan-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-1-series-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-x5-2026：沒有合適的照片",
-  "bmw-i4-2026：RuntimeError cirrussearch-too-busy-error",
   "bmw-i5-2026：RuntimeError cirrussearch-too-busy-error",
-  "m-benz-glc-2026：RuntimeError cirrussearch-too-busy-error",
-  "m-benz-cla-2026：沒有合適的照片",
-  "m-benz-c-class-sedan-2026：RuntimeError cirrussearch-too-busy-error",
   "m-benz-e-class-sedan-2026：RuntimeError cirrussearch-too-busy-error",
   "m-benz-gla-2026：RuntimeError cirrussearch-too-busy-error",
-  "m-benz-eqa-2026：RuntimeError cirrussearch-too-busy-error",
-  "audi-a3-sportback-2026：RuntimeError cirrussearch-too-busy-error",
-  "audi-a5-sedan-2026：沒有合適的照片",
   "audi-a6-sportback-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-q4-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-q7-2026：RuntimeError cirrussearch-too-busy-error",
@@ -993,13 +1102,14 @@
   "volvo-xc40-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc60-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-xc90-2027：RuntimeError cirrussearch-too-busy-error",
-  "volvo-ex40-2027：RuntimeError cirrussearch-too-busy-error",
   "volvo-ex90-2027：RuntimeError cirrussearch-too-busy-error",
   "porsche-macan-2026：RuntimeError cirrussearch-too-busy-error",
   "porsche-cayenne-2027：RuntimeError cirrussearch-too-busy-error",
   "porsche-taycan-2027：RuntimeError cirrussearch-too-busy-error",
-  "porsche-panamera-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-panamera-2027：沒有合適的照片",
   "porsche-911-carrera-2027：RuntimeError cirrussearch-too-busy-error",
-  "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error"
+  "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
+  "specialized-s-works-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
+  "trek-madone*gen-8：RuntimeError cirrussearch-too-busy-error"
  ]
 }
