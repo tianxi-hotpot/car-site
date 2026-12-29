@@ -13,6 +13,22 @@
   "volkswagen-t-roc-2026": {
    "spec": "?Volkswagen T-Roc 2025 second generation II~t-roc (ii|\\(ii|.*second generation|.*2025|.*2026)",
    "date": "2026-12-29"
+  },
+  "lexus-is-2026": {
+   "spec": "?Lexus IS 2026 facelift 300h~lexus is ?[235][05]0h?.*(2026|2025)",
+   "date": "2026-12-29"
+  },
+  "m-benz-s-class-2026": {
+   "spec": "?Mercedes-Benz W223 facelift 2026~w223.*(facelift|2026)",
+   "date": "2026-12-29"
+  },
+  "m-benz-gle-2026": {
+   "spec": "?Mercedes-Benz V167 facelift GLE~v167.*(facelift|mopf|2023|2024)",
+   "date": "2026-12-29"
+  },
+  "audi-q5-2026": {
+   "spec": "?Audi Q5 GU 2024 2025 third generation~audi s?q5(?!.*sportback).*(iii|2025|gu\\b|third)",
+   "date": "2026-12-29"
   }
  },
  "stopped": ""
