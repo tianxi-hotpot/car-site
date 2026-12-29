@@ -240,6 +240,12 @@ false,
 true,
 99.9,
 149.9
+],
+"nissan-qashqai": [
+2027,
+false,
+124.9,
+124.9
 ]
 },
 "hyundai": {
@@ -1406,18 +1412,18 @@ false,
 "bikes-tcr-advanced-sl-2025",
 "bikes-tcr-advanced-pro",
 "bikes-tcr-advanced-pro-2027",
-"bikes-tcr-advanced-pro-2025",
 "bikes-tcr-advanced-pro-frameset-2027",
 "bikes-tcr-advanced-2027",
 "bikes-tcr-advanced",
 "bikes-defy-advanced-pro-2027",
-"bikes-defy-advanced-pro",
 "bikes-defy-advanced-pro-frameset-2027",
 "bikes-defy-advanced-2027",
 "bikes-contend-sl-2027",
 "bikes-contend-sl",
 "bikes-contend",
-"bikes-scr-2024"
+"bikes-scr-2024",
+"bikes-tcr-advanced-pro-2025",
+"bikes-defy-advanced-pro"
 ],
 "https://www.giant-bicycles.com/tw/bikes/road-bikes/triathlon-and-time-trial": [
 "bikes-trinity-advanced-sl-2027",
@@ -1458,6 +1464,7 @@ false,
 "speedmax-cfr-di2/4525",
 "aeroad-cf-slx-8-axs/4532",
 "endurace-cf-7/4427",
+"aeroad-cf-slx-7-di2/4531",
 "aeroad-cf-slx-7-axs/4530",
 "endurace-allroad/4477",
 "endurace-cf-slx-7-axs/4431",
@@ -1473,13 +1480,22 @@ false,
 "endurace-cfr-di2/4434",
 "speedmax-cf-slx-8-di2/4135",
 "speedmax-cf-slx-7-di2/4253",
-"ultimate-cfr-axs/4071",
-"aeroad-cf-slx-7-di2/4531"
+"ultimate-cfr-axs/4071"
 ]
 },
 "patch": {},
 "added": [],
 "news": [
+{
+"date": "2026-12-29",
+"kind": "汽車",
+"status": "上架",
+"title": "Nissan Qashqai（2027 年式）",
+"price": "124.9 萬",
+"note": "Yahoo 汽車新增的車款",
+"src": "https://autos.yahoo.com.tw/new-cars/model/nissan-qashqai-2027",
+"auto": 1
+},
 {
 "date": "2026-12-28",
 "kind": "自行車",
@@ -1492,6 +1508,6 @@ false,
 }
 ],
 "fails": 0,
-"checked": "2026-12-28",
-"updated": "2026-12-28"
+"checked": "2026-12-29",
+"updated": "2026-12-29"
 }
