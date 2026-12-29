@@ -1,5 +1,19 @@
 {
  "files": {},
  "items": {},
- "tried": {}
+ "tried": {
+  "toyota-corolla-sport-2026": {
+   "spec": "?Toyota Corolla Sport MZEA12H ZWE219H~corolla sport.*(MZEA12H|ZWE219H)",
+   "date": "2026-12-29"
+  },
+  "nissan-qashqai-2027": {
+   "spec": "?Nissan Qashqai J12 facelift 2024~qashqai.*(facelift|2024|2025)",
+   "date": "2026-12-29"
+  },
+  "volkswagen-t-roc-2026": {
+   "spec": "?Volkswagen T-Roc 2025 second generation II~t-roc (ii|\\(ii|.*second generation|.*2025|.*2026)",
+   "date": "2026-12-29"
+  }
+ },
+ "stopped": ""
 }
