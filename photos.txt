@@ -4,6 +4,7 @@
 #   自己放進 img 資料夾的照片         例：img/my-car.jpg
 #   空白                            不放照片，改放車款頁連結
 # 以 ? 開頭的是搜尋條件（搜尋字 ~ 檔名必須符合的規則），由 photos.py 自動找。找不到就留空。
+# 用 || 隔開可以放備案，前面的找不到才用後面的。
 # 代號裡的 * 代表任意文字，可以一次對應同一車架的多款車。
 
 # 汽車
@@ -15,23 +16,23 @@ Toyota Vios | toyota-vios-2026 | 2023 Toyota Vios G 01.jpg
 Toyota Camry | toyota-camry-2027 | TOYOTA CAMRY (XV80) China.jpg
 Toyota Crown Sport | toyota-crown-sport-2027 | Toyota CROWN SPORT Z (6AA-AZSH36W-BNXGB) front.jpg
 Toyota Crown Crossover | toyota-crown-crossover-2027 | Toyota CROWN CROSSOVER Z (6AA-AZSH35-AEXGB) front.jpg
-Toyota Corolla Sport | toyota-corolla-sport-2026 | ?Toyota Corolla Sport MZEA12H ZWE219H~corolla sport.*(MZEA12H|ZWE219H)
-Toyota Prius PHEV | toyota-prius-phev-2026 | Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg
+Toyota Corolla Sport | toyota-corolla-sport-2026 | ?Toyota Corolla Sport~corolla sport.*(MZEA12H|ZWE219|2022|2023|2024|2025)
+Toyota Prius PHEV | toyota-prius-phev-2026 | ?Toyota Prius PHEV front~prius.*MXWH6\d.*front||?Toyota Prius XW60 front~prius.*(xw60|MXWH6\d|2023|2024).*front||Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg
 Toyota Urban Cruiser | toyota-urban-2026 | Toyota Urban Cruiser (electric) Auto Zuerich 2025 DSC 3550.jpg
 Toyota bZ | toyota-bz-2026 | 2026 Toyota bZ4X IMG 5806.jpg
-Toyota Sienna | toyota-sienna-2026 | Toyota Sienna Hybrid XL40 black (3).jpg
+Toyota Sienna | toyota-sienna-2026 | ?Toyota Sienna XL40 front~sienna.*(xl40|202[1-6]).*front||?Toyota Sienna 2021 front~sienna.*202[1-6].*front||Toyota Sienna Hybrid XL40 black (3).jpg
 Toyota Granvia | toyota-granvia-2026 | ?Toyota GranAce GDH303W~granace.*GDH303
 Toyota Alphard | toyota-alphard-2026 | Toyota ALPHARD Z 2WD (3BA-AGH40W-PFXLK) front.jpg
 Toyota Hilux | toyota-hilux-2026 | 2025 Toyota Hilux Travo Overland Double-Cab 2.8 Plus 4TREX.jpg
-Toyota Land Cruiser | toyota-land-cruiser-2026 | Toyota LAND CRUISER ZX (3DA-GDJ250W-GZZAY) (2).jpg
+Toyota Land Cruiser | toyota-land-cruiser-2026 | Toyota Land Cruiser Prado TJA250 2.4 Turbo Black Mica - front.jpg
 Toyota GR86 | toyota-gr86-2026 | Toyota GR86 RZ (3BA-ZN8-A2E8) front.jpg
-Toyota GR Yaris | toyota-gr-yaris-2026 | Toyota GR YARIS RZ High performance (4BA-GXPA16-AGFGZ(H)) front.jpg
+Toyota GR Yaris | toyota-gr-yaris-2026 | ?Toyota GR YARIS 3BA-GXPA16~gr yaris.*3BA-GXPA16.*front||?Toyota GR Yaris 2024~gr yaris.*(3BA-GXPA16|2024|2025|facelift)||Toyota GR YARIS RZ"High performance" (3BA-GXPA16) (8).jpg
 Toyota GR Supra | toyota-gr-supra-2026 | ?Toyota GR Supra DB02 RZ front~supra.*(DB02|DB42|DB06)
 Honda HR-V | honda-hr-v-2026 | Honda HR-V RV4 1.5 RS e-HEV Sand Khaki Pearl - front.jpg
-Honda CR-V | honda-cr-v-2026 | Honda CR-V (6th generation) hybrid DSC 7919.jpg
+Honda CR-V | honda-cr-v-2026 | ?Honda CR-V 6th generation front~cr-v.*(6th|\(vi\)|2023|2024|2025).*(front|[–-] f \d)||?Honda CR-V 2023 front~cr-v.*(2023|2024|2025|2026).*front||Honda CR-V (6th generation) hybrid DSC 7919.jpg
 Honda Fit | honda-fit-2026 | Honda FIT e-HEV HOME (6AA-GR3) front.jpg
 Honda Civic e:HEV | honda-civic-2027 | Honda CIVIC e-HEV (6AA-FL4) front.jpg
-Honda ZR-V | honda-zr-v-2026 | ?Honda ZR-V RZ4 RZ6 front~zr-v.*(RZ[3-6]|2023|2024)
+Honda ZR-V | honda-zr-v-2026 | ?Honda ZR-V~zr-v(?!.*prototype)
 Honda Prelude | honda-prelude-2027 | Honda Prelude (6AA-BF1) front.jpg
 Mazda CX-5（第三代） | mazda-cx-5-2026 | Mazda CX-5 G 2WD (5AA-KMYSDP) front.jpg
 Mazda CX-30 | mazda-cx-30-2027 | Mazda CX-30 20S PROACTIVE Touring Selection 2WD (5BA-DMEP) front.jpg
@@ -42,8 +43,8 @@ Mazda CX-90 | mazda-cx-90-2027 | 2024 Mazda CX-90 Mild Hybrid Inline 6 Turbo GS-
 Mazda MX-5 | mazda-mx-5-2027 | Mazda ROADSTER RF RS (5BA-NDERC) front.jpg
 Mazda Mazda2 | mazda-2-2026 | MAZDA2 15 BD"ROOKIE DRIVE" (5BA-DJLFS) front.jpg
 Nissan Kicks | nissan-kicks-2026 | Nissan KICKS AUTECH (6AA-P15) front.jpg
-Nissan Qashqai | nissan-qashqai-2027 | ?Nissan Qashqai J12 facelift 2024~qashqai.*(facelift|2024|2025)
-Nissan Sentra | nissan-sentra-2026 | 2024 Nissan Sentra (B18) IMG 3331.jpg
+Nissan Qashqai | nissan-qashqai-2027 | ?Nissan Qashqai Facelift~qashqai.*(j12|\(iii).*facelift||?Nissan Qashqai 2024~qashqai.*(2024|2025|2026)
+Nissan Sentra | nissan-sentra-2026 | ?Nissan Sentra 2024 front~sentra.*(2024|2025).*front||2024 Nissan Sentra (B18) IMG 4029.jpg
 Nissan X-Trail | nissan-x-trail-2026 | Nissan X-Trail (T33) 1X7A7179.jpg
 Hyundai Tucson L | hyundai-tucson-l-2026 | 23 Hyundai Tucson (NX4, LWB) fl 1.jpg
 Hyundai Venue | hyundai-venue-2026 | 2025 Hyundai Venue Turbo (front), Pakuwon Mall, West Surabaya.jpg
@@ -56,12 +57,12 @@ Hyundai Staria | hyundai-staria-2027 | Hyundai Staria US4 Shimmering Silver Meta
 Kia Sportage | kia-sportage-2026 | Kia Sportage Hybrid NQ5 PE 1.6 HEV (1).jpg
 Kia Picanto | kia-picanto-2026 | ?Kia Picanto JA facelift 2024~picanto.*(\(JA.*facelift|2023|2024|2025|III, Facelift 20)
 Kia Stonic | kia-stonic-2026 | 2025 Kia Stonic GT-Line IMG 6270.jpg
-Kia Sorento | kia-sorento-2026 | 2024 Kia Sorento (MQ4) Ditzingen Mobil IMG 9809.jpg
+Kia Sorento | kia-sorento-2026 | 2024 Kia Sorento X-Line SX Prestige (facelift), front 12.20.24.jpg
 Kia Carnival | kia-carnival-2027 | 2024 Kia Carnival (KA4) 1.jpg
-Kia EV6 | kia-ev6-2027 | 2025 Kia EV6 GT-Line Auto Zuerich 2024 DSC 6468.jpg
+Kia EV6 | kia-ev6-2027 | Kia EV6 GT-line CV1 PE Wolf Gray (2).jpg
 Kia EV9 | kia-ev9-2027 | 2024 Kia EV9, front 11.15.24.jpg
 Ford Territory | ford-territory-2026 | Ford Territory CX743MCA 1.5 Titanium X Blue Panther 01.jpg
-Ford Kuga | ford-kuga-2026 | 2024 Ford Kuga in Magnetic Grey, front right, 06-05-2025.jpg
+Ford Kuga | ford-kuga-2026 | ?Ford Kuga Facelift~kuga.*facelift.*(front|[–-] f \d)||?Ford Kuga III Facelift~kuga.*(iii|third|mk).*facelift
 Ford Focus | ford-focus-5d-2026 | Ford Focus Mk IV Facelift Leonberg 2022 1X7A0451.jpg
 Ford Mustang | ford-mustang-2026 | 2024 Ford Mustang GT, Kingsville, Ontario, 2025-06-29.jpg
 Ford Tourneo Connect | ford-tourneo-conect-2026 | Ford Tourneo Connect Active (3rd generation) Auto Zuerich 2021 IMG 0400.jpg
@@ -71,7 +72,7 @@ Mitsubishi Zinger | mitsubishi-cmc-zinger-2026 |
 Foxtron Bria | foxtron-bria-2026 | ?Foxtron Model B Bria~foxtron (model b|bria)
 Foxtron Cavira | foxtron-cavira-2026 | ?Foxtron Cavira~foxtron cavira
 Tesla Model Y | tesla-model-y-2026 | 2025 Tesla Model Y RWD front.jpg
-Tesla Model 3 | tesla-model-3-2026 | Tesla Model 3 'Highland' (2024).jpg
+Tesla Model 3 | tesla-model-3-2026 | 2024 Tesla Model 3 Highland Performance AWD.jpg
 MG HS | mg-hs-2026 | MG HS PHEV (second generation) Auto Zuerich 2024 DSC 6110.jpg
 MG ZS | mg-zs-2027 | 
 MG G50 Plus | mg-g50-plus-2026 | ?MG G50 Plus~mg g50 plus
@@ -82,13 +83,13 @@ Subaru WRX | subaru-wrx-2026 | 2022 Subaru WRX front.jpg
 Subaru BRZ | subaru-brz-2027 | Subaru BRZ S (3BA-ZD8) front.jpg
 Suzuki Swift | suzuki-swift-2026 | Suzuki SWIFT HYBRID MZ (5AA-ZCEDS) front.jpg
 Suzuki Jimny | suzuki-jimny-2026 | Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) front.jpg
-Suzuki S-Cross | suzuki-sx4-s-cross-2026 | 2022 Suzuki SX4 S-Cross AllGrip Hybrid 03.jpg
-Suzuki Vitara | suzuki-vitara-2026 | 2024 Suzuki Vitara (4th generation) IMG 1893.jpg
+Suzuki S-Cross | suzuki-sx4-s-cross-2026 | ?Suzuki S-Cross front~s-cross.*(2022|2023|2024|2025|iii).*(front|[–-] f \d)||2022 Suzuki SX4 S-Cross AllGrip Hybrid 04.jpg
+Suzuki Vitara | suzuki-vitara-2026 | 2024 Suzuki Vitara (4th generation) IMG 1890.jpg
 Suzuki e Vitara | suzuki-e-vitara-2026 | 2025 Suzuki e Vitara front view.jpg
 Volkswagen Golf | volkswagen-golf-2026 | Volkswagen Golf VIII Facelift IMG 8947.jpg
 Volkswagen Polo | volkswagen-polo-2026 | ?Volkswagen Polo VI Facelift~polo.*(vi facelift|vi, facelift|aw.*facelift)
 Volkswagen T-Cross | volkswagen-t-cross-2027 | VW T-Cross Style (Facelift) – f 22022025.jpg
-Volkswagen T-Roc | volkswagen-t-roc-2026 | ?Volkswagen T-Roc 2025 second generation II~t-roc (ii|\(ii|.*second generation|.*2025|.*2026)
+Volkswagen T-Roc | volkswagen-t-roc-2026 | ?Volkswagen T-Roc 2025~^(?!.*cabrio).*t-roc.*(\bii\b|second|2025|2026)||?VW T-Roc II~^(?!.*cabrio).*t-roc.*\(ii\)
 Volkswagen Tiguan | volkswagen-tiguan-2026 | Volkswagen Tiguan III IMG 8394.jpg
 Volkswagen Passat Variant | volkswagen-passat-variant-2026 | Volkswagen Passat Variant B9 1X7A1960.jpg
 Volkswagen ID. Buzz | volkswagen-id-buzz-2026 | 2022 Volkswagen ID. Buzz front view.jpg
@@ -97,46 +98,46 @@ Volkswagen ID. Buzz | volkswagen-id-buzz-2026 | 2022 Volkswagen ID. Buzz front v
 Škoda Fabia | skoda-fabia-2027 | ?Škoda Fabia IV~fabia iv
 Škoda Scala | skoda-scala-2027 | Škoda Scala Facelift IMG 8845.jpg
 Škoda Kamiq | skoda-kamiq-2027 | Škoda Kamiq Facelift IMG 8638.jpg
-Škoda Karoq | skoda-karoq-2027 | Skoda Karoq Facelift 1X7A0329.jpg
+Škoda Karoq | skoda-karoq-2027 | Skoda Karoq Facelift 1X7A0318.jpg
 Škoda Kodiaq | skoda-kodiaq-2026 | Škoda Kodiaq II IMG 9433.jpg
-Škoda Superb Combi | skoda-superb-combi-2026 | ?Škoda Superb IV Combi~^file:š?s?koda superb iv combi
-Lexus NX | lexus-nx-2026 | Lexus NX 350h (AAZH20,AAZH25) IMG 6346.jpg
-Lexus ES | lexus-es-2026 | ?Lexus ES 2026 350e 300h XZ20~lexus es.*(2026|2025|xz20|350e|500e)
+Škoda Superb Combi | skoda-superb-combi-2026 | ?Skoda Superb Combi IV~superb combi.*\(iv\).*[–-] f \d||?Škoda Superb IV Combi~superb iv combi(?!.*9431)
+Lexus NX | lexus-nx-2026 | Lexus NX 350h AWD Premium AAZH20 Sonic Quartz (1).jpg
+Lexus ES | lexus-es-2026 | ?Lexus ES 2026~lexus es.*(2025|2026|2027|350e|500e)||?Lexus ES 350e~lexus es ?(350e|500e)
 Lexus LBX | lexus-lbx-2026 | Lexus LBX"Cool" (6AA-MAYH10-AWXMB(C)) front.jpg
 Lexus UX | lexus-ux-2026 | ?Lexus UX 300h MZAH11 MZAH16~lexus ux ?300h
 Lexus RX | lexus-rx-2026 | 2023 Lexus RX 350 (front).jpg
 Lexus RZ | lexus-rz-2026 | ?Lexus RZ 450e XEBM15 front~lexus rz ?[345][05]0e(?!.*prototype)
-Lexus IS | lexus-is-2026 | ?Lexus IS 2026 facelift 300h~lexus is ?[235][05]0h?.*(2026|2025)
+Lexus IS | lexus-is-2026 | ?Lexus IS 2026~lexus is\b.*(2025|2026|2027)
 Lexus LM | lexus-lm-2026 | ?Lexus LM 500h TAWH15~lexus lm ?(500h|350h)
 BMW iX3 | bmw-ix3-2027 | BMW iX3 NA5 IMG 6545.jpg
-BMW 3 系列 | bmw-3-series-sedan-2026 | ?BMW G20 LCI~bmw.*g20.*(lci|facelift)
+BMW 3 系列 | bmw-3-series-sedan-2026 | ?BMW G20 LCI front~bmw.*g20.*(lci|facelift).*(front|[–-] f \d)||?BMW 3 Series G20 Facelift~bmw.*g20.*(lci|facelift).*(front|[–-] f \d)||BMW G20 LCI 330e M Sport M Portimao Blue Metallic (16).jpg
 BMW 1 系列 | bmw-1-series-2026 | ?BMW 1 Series F70~bmw.*f70
 BMW 5 系列 | bmw-5-series-sedan-2026 | BMW G60 520i 1X7A2443.jpg
-BMW 7 系列 / i7 | bmw-7-series-2026 | BMW 7 Series (G70).jpg
+BMW 7 系列 / i7 | bmw-7-series-2026 | ?BMW G70 LCI~bmw.*(g70|7 series|i7).*(lci|facelift|2026|2027)||?BMW 7 Series 2026~bmw.*(g70|7 series|i7).*(lci|facelift|2026|2027)
 BMW X1 | bmw-x1-2026 | BMW X1 (U11) – f 15122024.jpg
 BMW X3 | bmw-x3-2026 | ?BMW X3 G45~bmw.*(g45|x3.*2024|x3.*2025)
-BMW X5 | bmw-x5-2026 | ?BMW X5 G05 LCI Facelift~bmw(?!.*x5 m).*g05.*(lci|facelift)
+BMW X5 | bmw-x5-2026 | ?BMW X5 G05 Facelift~bmw x5(?! m\b).*(lci|facelift)||?BMW X5 G05 LCI~bmw(?!.*x5 m\b).*g05.*(lci|facelift)
 BMW iX1 | bmw-ix1-2026 | 2023-04 BMW iX1 U11 front view.jpg
 BMW i4 | bmw-i4-2026 | ?BMW i4 G26~bmw i4.*(g26|edrive|m50|2022|2024)
 BMW i5 | bmw-i5-2026 | ?BMW i5 G60~bmw i5(?!.*touring)
 Mercedes-Benz GLC | m-benz-glc-2026 | ?Mercedes-Benz X254 GLC~x254(?!.*coup)
-Mercedes-Benz A-Class | m-benz-a-class-2026 | ?Mercedes-Benz W177 facelift~w177.*(facelift|mopf|2022|2023|2024)
-Mercedes-Benz CLA | m-benz-cla-2026 | ?Mercedes-Benz C178 CLA 2025 electric~(c178|x178|cla.*(2025|2026))(?!.*shooting)
+Mercedes-Benz A-Class | m-benz-a-class-2026 | ?Mercedes-Benz W 177 Facelift~w ?177.*(facelift|mopf)||?Mercedes-Benz W177~w ?177.*(facelift|mopf|2023|2024|2025)
+Mercedes-Benz CLA | m-benz-cla-2026 | ?Mercedes-Benz CLA 2025~^(?!.*(shooting|x ?178)).*cla\b.*(c ?178|2025|2026|electric|eq technology)||?Mercedes-Benz C178~c ?178
 Mercedes-Benz C-Class | m-benz-c-class-sedan-2026 | ?Mercedes-Benz W206~w206(?!.*s206)
-Mercedes-Benz E-Class | m-benz-e-class-sedan-2026 | ?Mercedes-Benz W214~w214
-Mercedes-Benz S-Class | m-benz-s-class-2026 | ?Mercedes-Benz W223 facelift 2026~w223.*(facelift|2026)
-Mercedes-Benz GLA | m-benz-gla-2026 | ?Mercedes-Benz H247 facelift~h247.*(facelift|mopf|2023|2024)
+Mercedes-Benz E-Class | m-benz-e-class-sedan-2026 | ?Mercedes-Benz W214~w ?214||?Mercedes-Benz W 214~w ?214
+Mercedes-Benz S-Class | m-benz-s-class-2026 | ?Mercedes-Benz W 223 Facelift~[wv] ?223.*(facelift|mopf)||?Mercedes-Benz S-Class 2026~([wv] ?223|s-class).*2026
+Mercedes-Benz GLA | m-benz-gla-2026 | ?Mercedes-Benz H 247 Facelift~h ?247.*(facelift|mopf)||?Mercedes-Benz H247~h ?247.*(facelift|mopf|2024|2025)
 Mercedes-Benz GLB | m-benz-glb-2026 | 
-Mercedes-Benz GLE | m-benz-gle-2026 | ?Mercedes-Benz V167 facelift GLE~v167.*(facelift|mopf|2023|2024)
+Mercedes-Benz GLE | m-benz-gle-2026 | ?Mercedes-Benz V 167 Facelift~v ?167.*(facelift|mopf)||?Mercedes-Benz GLE Facelift~^(?!.*coup).*gle\b.*(facelift|mopf|2024|2025)
 Mercedes-Benz EQA | m-benz-eqa-2026 | ?Mercedes-Benz EQA H243 facelift~(h243|eqa).*(facelift|2024|2025)
 Audi A3 Sportback | audi-a3-sportback-2026 | ?Audi A3 Sportback 8Y facelift~a3 sportback.*(facelift|2024|2025)
-Audi A5 | audi-a5-sedan-2026 | ?Audi A5 B10 Limousine sedan~audi a5.*b10(?!.*avant)
+Audi A5 | audi-a5-sedan-2026 | ?Audi A5 B10~^(?!.*(avant|cabrio|coup)).*audi [as]5.*(b10|2024|2025|2026)||?Audi A5 2025~^(?!.*(avant|cabrio|coup)).*audi [as]5.*(b10|2024|2025|2026)
 Audi A6 | audi-a6-sedan-2026 | ?Audi A6 C9 sedan 2025~audi a6(?!.*(avant|e-tron)).*(c9|2025|2026)
 Audi A6 Sportback e-tron | audi-a6-sportback-e-tron-2026 | ?Audi A6 Sportback e-tron~a6 (sportback e-tron|e-tron sportback)
 Audi Q3 | audi-q3-2026 | ?Audi Q3 third generation 2025~audi q3(?!.*sportback).*(iii|2025|2026|third)
-Audi Q5 | audi-q5-2026 | ?Audi Q5 GU 2024 2025 third generation~audi s?q5(?!.*sportback).*(iii|2025|gu\b|third)
+Audi Q5 | audi-q5-2026 | ?Audi Q5 2025~^(?!.*sportback).*audi s?q5.*(2024|2025|2026|\biii\b|\bgu\b)||?Audi Q5 III~^(?!.*sportback).*audi s?q5.*(\biii\b|\bgu\b)
 Audi Q4 e-tron | audi-q4-e-tron-2026 | ?Audi Q4 e-tron~audi q4(?!.*sportback)
-Audi Q7 | audi-q7-2026 | ?Audi Q7 4M facelift 2024~audi q7.*(2024|2025|second facelift)
+Audi Q7 | audi-q7-2026 | ?Audi Q7 2024~audi s?q7.*(2024|2025|2026)||?Audi Q7 Facelift 2024~audi s?q7.*(2024|2025|2026)
 Volvo EX30 | volvo-ex30-2026 | ?Volvo EX30~volvo ex30(?!.*cross country)
 Volvo XC40 | volvo-xc40-2027 | ?Volvo XC40 facelift 2022 2023~volvo xc40.*(facelift|2023|2024|2025)
 Volvo XC60 | volvo-xc60-2027 | ?Volvo XC60 facelift 2025~volvo xc60.*(2025|2026)
@@ -144,9 +145,9 @@ Volvo XC90 | volvo-xc90-2027 | ?Volvo XC90 facelift 2025~volvo xc90.*(2025|2026)
 Volvo EX40 | volvo-ex40-2027 | ?Volvo EX40~volvo ex40
 Volvo EX90 | volvo-ex90-2027 | ?Volvo EX90~volvo ex90
 Porsche Macan | porsche-macan-2026 | ?Porsche Macan electric J1.2 XAB 2024~porsche macan.*(electric|elektro|xab|ii\b|2024|2025)
-Porsche Cayenne | porsche-cayenne-2027 | ?Porsche Cayenne E3 facelift 2023~porsche cayenne(?!.*(coup|electric)).*(facelift|2023|2024|e3.*ii)
+Porsche Cayenne | porsche-cayenne-2027 | ?Porsche Cayenne Facelift~^(?!.*(coup|electric)).*cayenne.*(e3|\biii\b|9y).*facelift||?Porsche Cayenne 2024~^(?!.*(coup|electric)).*cayenne.*(2024|2025)
 Porsche Taycan | porsche-taycan-2027 | ?Porsche Taycan facelift 2024~porsche taycan(?!.*(turismo)).*(facelift|2024|2025)
-Porsche Panamera | porsche-panamera-2027 | ?Porsche Panamera 976 2024~porsche panamera.*(976|2024|2025|iii)
+Porsche Panamera | porsche-panamera-2027 | ?Porsche Panamera 2024~panamera.*(2024|2025|2026|\b976\b)||?Porsche Panamera 976~panamera.*976
 Porsche 911 Carrera | porsche-911-carrera-2027 | ?Porsche 911 992.2 Carrera~porsche.*(992\.2|992 ?ii|992.*facelift)
 
 # 公路車與三鐵車（同一車架外觀相同，塗裝與零件可能不同）

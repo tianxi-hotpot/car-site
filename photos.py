@@ -34,9 +34,14 @@ def get(url, data=None):
 def ask(**q):
     q = dict(q, action='query', format='json', formatversion=2, redirects=1, prop='imageinfo',
              iiprop='url|extmetadata|size|mime', iiurlwidth=500, iiextmetadatafilter='LicenseShortName|LicenseUrl|Artist')
-    r = json.loads(get(API, urllib.parse.urlencode(q).encode()))
-    if 'error' in r:
-        raise RuntimeError(r['error'].get('code'))
+    for wait in (10, 20, None):
+        r = json.loads(get(API, urllib.parse.urlencode(q).encode()))
+        if 'error' not in r:
+            break
+        # 圖庫的搜尋很忙時稍等再試，還是不行就留到下次
+        if wait is None or 'too-busy' not in str(r['error'].get('code')):
+            raise RuntimeError(r['error'].get('code'))
+        time.sleep(wait)
     return sorted(r.get('query', {}).get('pages', []), key=lambda p: p.get('index', 0))
 
 
@@ -71,6 +76,13 @@ def search(words, rule):
 
 
 def find(spec):
+    for one in spec.split('||'):
+        x = find_one(one.strip())
+        if x:
+            return x
+
+
+def find_one(spec):
     if spec.startswith('?'):
         words, rule = spec[1:].split('~', 1)
         return search(words.strip(), rule.strip())
@@ -144,9 +156,10 @@ def run(today, clock=time.monotonic, pause=1.0):
             stopped = True
             continue
         try:
-            time.sleep(pause)
+            time.sleep(pause * (3 if '?' in spec else 1))
             x = find(spec)
             if not x:
+                files.pop(key, None)
                 tried[key] = dict(spec=spec, date=today)
                 bad.append(f'{key}：沒有合適的照片')
                 continue

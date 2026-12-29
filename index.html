@@ -111,9 +111,9 @@ function usable(p){const i=p?.imageinfo?.[0],m=i?.extmetadata||{},t=k=>new DOMPa
 const fileOf=s=>{if(s.includes('/wiki/'))try{s=decodeURIComponent(s.split('/wiki/')[1].split('?')[0])}catch{}return 'File:'+s.replaceAll('_',' ').replace(/^(File|檔案|文件):/i,'').trim()};
 const show=(s,p)=>{seen[s]={p,t:Date.now()};LS.set('ph2',seen);if(p)document.querySelectorAll('[data-ph]').forEach(f=>{if(f.dataset.ph==s){f.innerHTML=pic(p,f.dataset.n);delete f.dataset.ph}})};
 async function fill(){if(busy||off)return;busy=1;
- try{for(;;){const w=[...new Set([...document.querySelectorAll('[data-ph]')].map(f=>f.dataset.ph))].filter(s=>!(s in seen)),x=w.filter(s=>s[0]!='?').slice(0,40);if(!w.length)break;
-  if(x.length){const q=await commons({titles:x.map(fileOf).join('|')}),to=t=>[...(q.normalized||[]),...(q.redirects||[])].reduce((a,m)=>m.from==a?m.to:a,t);for(const s of x)show(s,usable((q.pages||[]).find(p=>p.title==to(fileOf(s)))))}
-  else{const s=w[0],[k,...r]=s.slice(1).split('~'),re=new RegExp(r.join('~').trim(),'i'),q=await commons({generator:'search',gsrsearch:k.trim(),gsrnamespace:6,gsrlimit:40});
+ try{for(;;){const w=[...new Set([...document.querySelectorAll('[data-ph]')].map(f=>f.dataset.ph))].filter(s=>!(s in seen)),one=s=>s.split('||')[0].trim(),x=w.filter(s=>s[0]!='?').slice(0,40);if(!w.length)break;
+  if(x.length){const q=await commons({titles:x.map(s=>fileOf(one(s))).join('|')}),to=t=>[...(q.normalized||[]),...(q.redirects||[])].reduce((a,m)=>m.from==a?m.to:a,t);for(const s of x)show(s,usable((q.pages||[]).find(p=>p.title==to(fileOf(one(s))))))}
+  else{const s=w[0],[k,...r]=one(s).slice(1).split('~'),re=new RegExp(r.join('~').trim(),'i'),q=await commons({generator:'search',gsrsearch:k.trim(),gsrnamespace:6,gsrlimit:40});
    show(s,(q.pages||[]).sort((a,b)=>a.index-b.index).filter(p=>re.test(p.title)&&!SKIP.test(p.title)).sort((a,b)=>FRONT.test(b.title)-FRONT.test(a.title)).map(usable).find(p=>p&&p.r>1.2&&p.r<2.3)||null)}
   await new Promise(r=>setTimeout(r,200))}}catch{off=1}busy=0}
 const best=(c,k)=>c.trims.reduce((m,t)=>t[k]==null?m:Math.max(m??0,t[k]),null);
