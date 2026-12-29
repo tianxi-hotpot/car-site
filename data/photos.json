@@ -989,6 +989,42 @@
    "by": "Aos.1905",
    "lic": "CC BY 4.0",
    "licUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "kia-picanto-2026": {
+   "spec": "?Kia Picanto JA facelift 2024~picanto.*(\\(JA.*facelift|2023|2024|2025|III, Facelift 20)",
+   "file": "kia-picanto-2026-4e6903.jpg",
+   "title": "File:Kia Picanto JA - 2020 facelift - in Busan 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kia_Picanto_JA_-_2020_facelift_-_in_Busan_2024.jpg",
+   "by": "Nord794ub",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "audi-a6-sportback-e-tron-2026": {
+   "spec": "?Audi A6 Sportback e-tron~a6 (sportback e-tron|e-tron sportback)",
+   "file": "audi-a6-sportback-e-tron-2026-a86d36.jpg",
+   "title": "File:Audi A6 Sportback e-tron performance S Line GH Daytona Gray Pearl Effect (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_A6_Sportback_e-tron_performance_S_Line_GH_Daytona_Gray_Pearl_Effect_(10).jpg",
+   "by": "Damian B Oh",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "volvo-xc90-2027": {
+   "spec": "?Volvo XC90 facelift 2025~volvo xc90.*(2025|2026)",
+   "file": "volvo-xc90-2027-6d3ab6.jpg",
+   "title": "File:Volvo XC90 T8 AWD Plug-in Hybrid Plus Bright (II, Facelift) – f 12102025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_Bright_(II,_Facelift)_%E2%80%93_f_12102025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "porsche-911-carrera-2027": {
+   "spec": "?Porsche 911 992.2 Carrera~porsche.*(992\\.2|992 ?ii|992.*facelift)",
+   "file": "porsche-911-carrera-2027-214e3e.jpg",
+   "title": "File:Porsche 911 Carrera GTS Coupé (992.2, 2025) (54870181957).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_GTS_Coup%C3%A9_(992.2,_2025)_(54870181957).jpg",
+   "by": "Charles from Port Chester, New York",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
  },
  "items": {
@@ -1036,6 +1072,7 @@
   "hyundai-palisade-2026": "hyundai-palisade-2026",
   "hyundai-staria-2027": "hyundai-staria-2027",
   "kia-sportage-2026": "kia-sportage-2026",
+  "kia-picanto-2026": "kia-picanto-2026",
   "kia-stonic-2026": "kia-stonic-2026",
   "kia-sorento-2026": "kia-sorento-2026",
   "kia-carnival-2027": "kia-carnival-2027",
@@ -1098,10 +1135,13 @@
   "m-benz-eqa-2026": "m-benz-eqa-2026",
   "audi-a3-sportback-2026": "audi-a3-sportback-2026",
   "audi-a6-sedan-2026": "audi-a6-sedan-2026",
+  "audi-a6-sportback-e-tron-2026": "audi-a6-sportback-e-tron-2026",
   "audi-q3-2026": "audi-q3-2026",
   "volvo-ex30-2026": "volvo-ex30-2026",
+  "volvo-xc90-2027": "volvo-xc90-2027",
   "volvo-ex40-2027": "volvo-ex40-2027",
-  "volvo-ex90-2027": "volvo-ex90-2027"
+  "volvo-ex90-2027": "volvo-ex90-2027",
+  "porsche-911-carrera-2027": "porsche-911-carrera-2027"
  },
  "tried": {
   "toyota-corolla-sport-2026": {
@@ -1179,24 +1219,25 @@
   "specialized-s-works-tarmac-sl8*": {
    "spec": "?Specialized S-Works Tarmac SL8~tarmac sl ?8",
    "date": "2026-12-29"
+  },
+  "volvo-xc40-2027": {
+   "spec": "?Volvo XC40 facelift 2022 2023~volvo xc40.*(facelift|2023|2024|2025)",
+   "date": "2026-12-29"
+  },
+  "porsche-taycan-2027": {
+   "spec": "?Porsche Taycan facelift 2024~porsche taycan(?!.*(turismo)).*(facelift|2024|2025)",
+   "date": "2026-12-29"
   }
  },
  "stopped": "",
  "problems": [
-  "kia-picanto-2026：RuntimeError cirrussearch-too-busy-error",
-  "skoda-octavia-2026：沒有合適的照片",
   "lexus-rz-2026：RuntimeError cirrussearch-too-busy-error",
   "m-benz-gla-2026：RuntimeError cirrussearch-too-busy-error",
-  "audi-a6-sportback-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
   "audi-q4-e-tron-2026：RuntimeError cirrussearch-too-busy-error",
-  "volvo-xc40-2027：RuntimeError cirrussearch-too-busy-error",
+  "volvo-xc40-2027：沒有合適的照片",
   "volvo-xc60-2027：RuntimeError cirrussearch-too-busy-error",
-  "volvo-xc90-2027：RuntimeError cirrussearch-too-busy-error",
-  "porsche-macan-2026：沒有合適的照片",
-  "porsche-taycan-2027：RuntimeError cirrussearch-too-busy-error",
-  "porsche-911-carrera-2027：RuntimeError cirrussearch-too-busy-error",
+  "porsche-taycan-2027：沒有合適的照片",
   "specialized-tarmac-sl8*：RuntimeError cirrussearch-too-busy-error",
-  "specialized-s-works-tarmac-sl8*：沒有合適的照片",
   "trek-madone*gen-8：RuntimeError cirrussearch-too-busy-error"
  ]
 }
