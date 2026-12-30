@@ -73,13 +73,13 @@
    "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "toyota-prius-phev-2026": {
-   "spec": "Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg",
-   "file": "toyota-prius-phev-2026-1bb1df.jpg",
-   "title": "File:Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_PHEV_Z_(6LA-MXWH61-AHXHB).jpg",
-   "by": "Tokumeigakarinoaoshima",
-   "lic": "CC BY-SA 4.0",
-   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   "spec": "?Toyota Prius PHEV front~prius.*MXWH6\\d.*front||?Toyota Prius XW60 front~prius.*(xw60|MXWH6\\d|2023|2024).*front||Toyota PRIUS PHEV Z (6LA-MXWH61-AHXHB).jpg",
+   "file": "toyota-prius-phev-2026-e51638.jpg",
+   "title": "File:2024 Toyota Prius Excel PHEV - 1987cc 2.0 (225PS) Plug-in Hybrid - Silver Metallic - 10-2024, Front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Prius_Excel_PHEV_-_1987cc_2.0_(225PS)_Plug-in_Hybrid_-_Silver_Metallic_-_10-2024,_Front.jpg",
+   "by": "Harvey Bold",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "toyota-urban-2026": {
    "spec": "Toyota Urban Cruiser (electric) Auto Zuerich 2025 DSC 3550.jpg",
@@ -100,7 +100,7 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "toyota-sienna-2026": {
-   "spec": "Toyota Sienna Hybrid XL40 black (3).jpg",
+   "spec": "?Toyota Sienna XL40 front~sienna.*(xl40|202[1-6]).*front||?Toyota Sienna 2021 front~sienna.*202[1-6].*front||Toyota Sienna Hybrid XL40 black (3).jpg",
    "file": "toyota-sienna-2026-bbf70d.jpg",
    "title": "File:Toyota Sienna Hybrid XL40 black (3).jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Toyota_Sienna_Hybrid_XL40_black_(3).jpg",
@@ -145,10 +145,10 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "toyota-gr-yaris-2026": {
-   "spec": "Toyota GR YARIS RZ High performance (4BA-GXPA16-AGFGZ(H)) front.jpg",
-   "file": "toyota-gr-yaris-2026-6f4e11.jpg",
-   "title": "File:Toyota GR YARIS RZ High performance (4BA-GXPA16-AGFGZ(H)) front.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_RZ_High_performance_(4BA-GXPA16-AGFGZ(H))_front.jpg",
+   "spec": "?Toyota GR YARIS 3BA-GXPA16~gr yaris.*3BA-GXPA16.*front||?Toyota GR Yaris 2024~gr yaris.*(3BA-GXPA16|2024|2025|facelift)||Toyota GR YARIS RZ\"High performance\" (3BA-GXPA16) (8).jpg",
+   "file": "toyota-gr-yaris-2026-b220dc.jpg",
+   "title": "File:Toyota GR YARIS RZ\"High Performance\" (3BA-GXPA16) front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_RZ%22High_Performance%22_(3BA-GXPA16)_front.jpg",
    "by": "Tokumeigakarinoaoshima",
    "lic": "CC BY-SA 4.0",
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -424,13 +424,13 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "ford-kuga-2026": {
-   "spec": "2024 Ford Kuga in Magnetic Grey, front right, 06-05-2025.jpg",
-   "file": "ford-kuga-2026-439bbe.jpg",
-   "title": "File:2024 Ford Kuga in Magnetic Grey, front right, 06-05-2025.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:2024_Ford_Kuga_in_Magnetic_Grey,_front_right,_06-05-2025.jpg",
-   "by": "Cutlass",
-   "lic": "CC0",
-   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "spec": "?Ford Kuga Facelift~kuga.*facelift.*(front|[–-] f \\d)||?Ford Kuga III Facelift~kuga.*(iii|third|mk).*facelift",
+   "file": "ford-kuga-2026-42fc72.jpg",
+   "title": "File:2017 Ford Kuga Mk2 facelift front EU specification (white) 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Ford_Kuga_Mk2_facelift_front_EU_specification_(white)_1.jpg",
+   "by": "Steinfeld-feld",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "ford-focus-5d-2026": {
    "spec": "Ford Focus Mk IV Facelift Leonberg 2022 1X7A0451.jpg",
@@ -1160,6 +1160,24 @@
    "by": "© M 93",
    "lic": "CC BY-SA 3.0 de",
    "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "honda-zr-v-2026": {
+   "spec": "?Honda ZR-V~zr-v(?!.*prototype)",
+   "file": "honda-zr-v-2026-d05d95.jpg",
+   "title": "File:Honda ZR-V e-HEV 1X7A1679.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_ZR-V_e-HEV_1X7A1679.jpg",
+   "by": "Alexander-93",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bmw-x5-2026": {
+   "spec": "?BMW X5 G05 Facelift~bmw x5(?! m\\b).*(lci|facelift)||?BMW X5 G05 LCI~bmw(?!.*x5 m\\b).*g05.*(lci|facelift)",
+   "file": "bmw-x5-2026-e61220.jpg",
+   "title": "File:BMW X5 xDrive50e M Sportpaket Pro (G05, Facelift) – f 18052025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_X5_xDrive50e_M_Sportpaket_Pro_(G05,_Facelift)_%E2%80%93_f_18052025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
   }
  },
  "items": {
@@ -1186,6 +1204,7 @@
   "honda-cr-v-2026": "honda-cr-v-2026",
   "honda-fit-2026": "honda-fit-2026",
   "honda-civic-2027": "honda-civic-2027",
+  "honda-zr-v-2026": "honda-zr-v-2026",
   "honda-prelude-2027": "honda-prelude-2027",
   "mazda-cx-5-2026": "mazda-cx-5-2026",
   "mazda-cx-30-2027": "mazda-cx-30-2027",
@@ -1265,6 +1284,7 @@
   "bmw-5-series-sedan-2026": "bmw-5-series-sedan-2026",
   "bmw-x1-2026": "bmw-x1-2026",
   "bmw-x3-2026": "bmw-x3-2026",
+  "bmw-x5-2026": "bmw-x5-2026",
   "bmw-ix1-2026": "bmw-ix1-2026",
   "bmw-i4-2026": "bmw-i4-2026",
   "bmw-i5-2026": "bmw-i5-2026",
@@ -1302,14 +1322,6 @@
    "spec": "?Mercedes-Benz W 177 Facelift~w ?177.*(facelift|mopf)||?Mercedes-Benz W177~w ?177.*(facelift|mopf|2023|2024|2025)",
    "date": "2026-12-29"
   },
-  "bmw-x5-2026": {
-   "spec": "?BMW X5 G05 LCI Facelift~bmw(?!.*x5 m).*g05.*(lci|facelift)",
-   "date": "2026-12-29"
-  },
-  "honda-zr-v-2026": {
-   "spec": "?Honda ZR-V RZ4 RZ6 front~zr-v.*(RZ[3-6]|2023|2024)",
-   "date": "2026-12-29"
-  },
   "skoda-octavia-2026": {
    "spec": "?Škoda Octavia IV Facelift -Combi~octavia iv (rs |sportline )?facelift(?!.*combi)",
    "date": "2026-12-29"
@@ -1341,14 +1353,7 @@
  },
  "stopped": "",
  "problems": [
-  "toyota-prius-phev-2026：RuntimeError cirrussearch-too-busy-error",
-  "toyota-sienna-2026：RuntimeError cirrussearch-too-busy-error",
-  "toyota-gr-yaris-2026：RuntimeError cirrussearch-too-busy-error",
-  "honda-zr-v-2026：RuntimeError cirrussearch-too-busy-error",
-  "ford-kuga-2026：RuntimeError cirrussearch-too-busy-error",
   "skoda-superb-combi-2026：RuntimeError cirrussearch-too-busy-error",
-  "bmw-x5-2026：RuntimeError cirrussearch-too-busy-error",
-  "specialized-tarmac-sl8*：沒有合適的照片",
   "trek-madone*gen-8：RuntimeError cirrussearch-too-busy-error"
  ]
 }
