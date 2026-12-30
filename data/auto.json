@@ -1371,11 +1371,13 @@ false,
 },
 "links": {
 "https://sicar.com.tw/news/domestic": [
+"nissan-qashqai-e-power-q-taiwan-launch-1249k",
 "mazda-neihu-showroom-service-center-grand-opening",
 "skoda-2026-baseball-homerun-event-recap",
 "mitsubishi-outlander-4wd-5plus2-andy-test-drive",
 "kia-car-plus-long-term-lease-sportage-sorento-carnival",
 "volkswagen-pop-up-store-mitsui-outlet-park-taichung-port",
+"nissan-qashqai-e-power-1249k-review-35kml",
 "bmw-7-series-i7-launch-2026",
 "skoda-neihu-showroom-service-center-opening-2026",
 "lee-chang-yi-appointed-president-2027",
@@ -1393,12 +1395,12 @@ false,
 "pgo-willy-150-test-ride-fuel-economy",
 "nissan-qashqai-e-power-q-presale-125900",
 "2026-bmw-golf-cup-taiwan-final",
-"kia-taiwan-sales-record-december-2026-promotion",
-"volvo-year-end-2026-promotion-ex30-xc40-nordic-travel",
 "ford-territory-1-5t-gasoline-pros-cons",
 "2027-mazda-cx30-test-drive-air-edition-review",
 "mazda-taiwan-november-2026-sales-cx5-record",
-"toyota-bz4x-starlight-cinema-test-drive-yilan-2026"
+"toyota-bz4x-starlight-cinema-test-drive-yilan-2026",
+"kia-taiwan-sales-record-december-2026-promotion",
+"volvo-year-end-2026-promotion-ex30-xc40-nordic-travel"
 ],
 "https://www.giant-bicycles.com/tw/bikes/road-bikes/performance-and-racing": [
 "bikes-propel-advanced-sl-2027",
@@ -1508,6 +1510,6 @@ false,
 }
 ],
 "fails": 0,
-"checked": "2026-12-29",
+"checked": "2026-12-30",
 "updated": "2026-12-29"
 }
