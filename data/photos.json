@@ -145,13 +145,13 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "toyota-gr-yaris-2026": {
-   "spec": "?Toyota GR YARIS 3BA-GXPA16~gr yaris.*3BA-GXPA16.*front||?Toyota GR Yaris 2024~gr yaris.*(3BA-GXPA16|2024|2025|facelift)||Toyota GR YARIS RZ\"High performance\" (3BA-GXPA16) (8).jpg",
-   "file": "toyota-gr-yaris-2026-b220dc.jpg",
-   "title": "File:Toyota GR YARIS RZ\"High Performance\" (3BA-GXPA16) front.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_RZ%22High_Performance%22_(3BA-GXPA16)_front.jpg",
-   "by": "Tokumeigakarinoaoshima",
-   "lic": "CC BY-SA 4.0",
-   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   "spec": "?Toyota GR Yaris 2024~^File:202[4-7] Toyota GR Yaris||?Toyota GR Yaris facelift~gr yaris.*facelift",
+   "file": "toyota-gr-yaris-2026-d6de35.jpg",
+   "title": "File:2024 Toyota GR Yaris Hayakawa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_GR_Yaris_Hayakawa.jpg",
+   "by": "TTTNIS",
+   "lic": "CC0",
+   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "honda-hr-v-2026": {
    "spec": "Honda HR-V RV4 1.5 RS e-HEV Sand Khaki Pearl - front.jpg",
@@ -424,13 +424,13 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "ford-kuga-2026": {
-   "spec": "?Ford Kuga Facelift~kuga.*facelift.*(front|[–-] f \\d)||?Ford Kuga III Facelift~kuga.*(iii|third|mk).*facelift",
-   "file": "ford-kuga-2026-42fc72.jpg",
-   "title": "File:2017 Ford Kuga Mk2 facelift front EU specification (white) 1.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:2017_Ford_Kuga_Mk2_facelift_front_EU_specification_(white)_1.jpg",
-   "by": "Steinfeld-feld",
-   "lic": "CC BY-SA 4.0",
-   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   "spec": "Ford Kuga 2.5 Duratec FHEV AWD Active (III, Facelift) – f 01012025.jpg",
+   "file": "ford-kuga-2026-c48fb9.jpg",
+   "title": "File:Ford Kuga 2.5 Duratec FHEV AWD Active (III, Facelift) – f 01012025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Kuga_2.5_Duratec_FHEV_AWD_Active_(III,_Facelift)_%E2%80%93_f_01012025.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
   },
   "ford-focus-5d-2026": {
    "spec": "Ford Focus Mk IV Facelift Leonberg 2022 1X7A0451.jpg",
@@ -586,13 +586,13 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "suzuki-sx4-s-cross-2026": {
-   "spec": "?Suzuki S-Cross front~s-cross.*(2022|2023|2024|2025|iii).*(front|[–-] f \\d)||2022 Suzuki SX4 S-Cross AllGrip Hybrid 04.jpg",
-   "file": "suzuki-sx4-s-cross-2026-40f534.jpg",
-   "title": "File:2017 Suzuki SX4 S-Cross SZ4 Boosterjet - 998cc 1.0 (110PS) Petrol - Sphere Blue - 03-2024, Front.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_SX4_S-Cross_SZ4_Boosterjet_-_998cc_1.0_(110PS)_Petrol_-_Sphere_Blue_-_03-2024,_Front.jpg",
-   "by": "Harvey Bold",
-   "lic": "CC BY 4.0",
-   "licUrl": "https://creativecommons.org/licenses/by/4.0"
+   "spec": "2022 Suzuki SX4 S-Cross AllGrip Hybrid 04.jpg",
+   "file": "suzuki-sx4-s-cross-2026-9d4a26.jpg",
+   "title": "File:2022 Suzuki SX4 S-Cross AllGrip Hybrid 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Suzuki_SX4_S-Cross_AllGrip_Hybrid_04.jpg",
+   "by": "AutoMotoVlog",
+   "lic": "CC BY 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by/3.0"
   },
   "suzuki-vitara-2026": {
    "spec": "2024 Suzuki Vitara (4th generation) IMG 1890.jpg",
@@ -820,10 +820,10 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "skoda-superb-combi-2026": {
-   "spec": "?Škoda Superb IV Combi~^file:š?s?koda superb iv combi",
-   "file": "skoda-superb-combi-2026-f22573.jpg",
-   "title": "File:Škoda Superb IV Combi IMG 9431.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_IV_Combi_IMG_9431.jpg",
+   "spec": "?Skoda Superb Combi IV~superb combi.*\\(iv\\).*[–-] f \\d||?Škoda Superb IV Combi~superb iv combi(?!.*9431)",
+   "file": "skoda-superb-combi-2026-f48d04.jpg",
+   "title": "File:Škoda Superb IV Combi Leonberg 2024 IMG 1087.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_IV_Combi_Leonberg_2024_IMG_1087.jpg",
    "by": "Alexander-93",
    "lic": "CC BY-SA 4.0",
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -1045,22 +1045,13 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "m-benz-cla-2026": {
-   "spec": "?Mercedes-Benz CLA 2025~^(?!.*(shooting|x ?178)).*cla\\b.*(c ?178|2025|2026|electric|eq technology)||?Mercedes-Benz C178~c ?178",
-   "file": "m-benz-cla-2026-580f49.jpg",
-   "title": "File:2025 Mercedes-Benz CLA 250 4MATIC in Polar White, front left, 07-04-2026.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:2025_Mercedes-Benz_CLA_250_4MATIC_in_Polar_White,_front_left,_07-04-2026.jpg",
-   "by": "Cutlass",
-   "lic": "CC0",
-   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "m-benz-s-class-2026": {
-   "spec": "?Mercedes-Benz W 223 Facelift~[wv] ?223.*(facelift|mopf)||?Mercedes-Benz S-Class 2026~([wv] ?223|s-class).*2026",
-   "file": "m-benz-s-class-2026-5d96c6.jpg",
-   "title": "File:Moscow, Mercedes-Benz S-class black, Apr 2026 01.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Moscow,_Mercedes-Benz_S-class_black,_Apr_2026_01.jpg",
-   "by": "Retired electrician",
-   "lic": "CC0",
-   "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   "spec": "Mercedes-Benz CLA 220 4MATIC AMG Line (C 178) – f 11052026.jpg",
+   "file": "m-benz-cla-2026-d1820b.jpg",
+   "title": "File:Mercedes-Benz CLA 220 4MATIC AMG Line (C 178) – f 11052026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_220_4MATIC_AMG_Line_(C_178)_%E2%80%93_f_11052026.jpg",
+   "by": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
   },
   "m-benz-gla-2026": {
    "spec": "?Mercedes-Benz H 247 Facelift~h ?247.*(facelift|mopf)||?Mercedes-Benz H247~h ?247.*(facelift|mopf|2024|2025)",
@@ -1108,10 +1099,10 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
   },
   "audi-q7-2026": {
-   "spec": "?Audi Q7 2024~audi s?q7.*(2024|2025|2026)||?Audi Q7 Facelift 2024~audi s?q7.*(2024|2025|2026)",
-   "file": "audi-q7-2026-b0047a.jpg",
-   "title": "File:2024 Audi Q7 50 TDI quattro, front left, 05-18-2024.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:2024_Audi_Q7_50_TDI_quattro,_front_left,_05-18-2024.jpg",
+   "spec": "Audi Q7 4M FL2 3.0 V6 MHEV quattro Satellite Silver Metallic 01 (cropped).jpg",
+   "file": "audi-q7-2026-cf3c71.jpg",
+   "title": "File:Audi Q7 4M FL2 3.0 V6 MHEV quattro Satellite Silver Metallic 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg",
    "by": "Ethan Llamas",
    "lic": "CC BY-SA 4.0",
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -1126,13 +1117,13 @@
    "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
   },
   "porsche-panamera-2027": {
-   "spec": "?Porsche Panamera 2024~panamera.*(2024|2025|2026|\\b976\\b)||?Porsche Panamera 976~panamera.*976",
-   "file": "porsche-panamera-2027-9a968c.jpg",
-   "title": "File:Porsche 970 Panamera, 06-08-2024.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Porsche_970_Panamera,_06-08-2024.jpg",
-   "by": "Ethan Llamas",
-   "lic": "CC BY-SA 4.0",
-   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   "spec": "Porsche Panamera 4 (2024) (53623960658) (cropped).jpg",
+   "file": "porsche-panamera-2027-24f17f.jpg",
+   "title": "File:Porsche Panamera 4 (2024) (53623960658) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_4_(2024)_(53623960658)_(cropped).jpg",
+   "by": "Charles from Port Chester, New York",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "nissan-qashqai-2027": {
    "spec": "?Nissan Qashqai Facelift~qashqai.*(j12|\\(iii).*facelift||?Nissan Qashqai 2024~qashqai.*(2024|2025|2026)",
@@ -1142,15 +1133,6 @@
    "by": "© M 93",
    "lic": "CC BY-SA 3.0 de",
    "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
-  },
-  "lexus-is-2026": {
-   "spec": "?Lexus IS 2026~lexus is\\b.*(2025|2026|2027)",
-   "file": "lexus-is-2026-57c1d2.jpg",
-   "title": "File:Lexus IS at Balm Beach, ON 2026.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Lexus_IS_at_Balm_Beach,_ON_2026.jpg",
-   "by": "Chicken4War",
-   "lic": "CC BY-SA 4.0",
-   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "porsche-cayenne-2027": {
    "spec": "?Porsche Cayenne Facelift~^(?!.*(coup|electric)).*cayenne.*(e3|\\biii\\b|9y).*facelift||?Porsche Cayenne 2024~^(?!.*(coup|electric)).*cayenne.*(2024|2025)",
@@ -1276,7 +1258,6 @@
   "lexus-ux-2026": "lexus-ux-2026",
   "lexus-rx-2026": "lexus-rx-2026",
   "lexus-rz-2026": "lexus-rz-2026",
-  "lexus-is-2026": "lexus-is-2026",
   "lexus-lm-2026": "lexus-lm-2026",
   "bmw-ix3-2027": "bmw-ix3-2027",
   "bmw-3-series-sedan-2026": "bmw-3-series-sedan-2026",
@@ -1292,7 +1273,6 @@
   "m-benz-cla-2026": "m-benz-cla-2026",
   "m-benz-c-class-sedan-2026": "m-benz-c-class-sedan-2026",
   "m-benz-e-class-sedan-2026": "m-benz-e-class-sedan-2026",
-  "m-benz-s-class-2026": "m-benz-s-class-2026",
   "m-benz-gla-2026": "m-benz-gla-2026",
   "m-benz-gle-2026": "m-benz-gle-2026",
   "m-benz-eqa-2026": "m-benz-eqa-2026",
@@ -1349,11 +1329,24 @@
   "specialized-tarmac-sl8*": {
    "spec": "?Specialized Tarmac SL8~tarmac sl ?8",
    "date": "2026-12-29"
+  },
+  "lexus-is-2026": {
+   "spec": "?Lexus IS 2026~^File:202[67] Lexus IS ?\\d",
+   "date": "2026-12-30"
+  },
+  "m-benz-s-class-2026": {
+   "spec": "?Mercedes-Benz W 223 Facelift~[wv] ?223.*(facelift|mopf)",
+   "date": "2026-12-30"
+  },
+  "trek-madone*gen-8": {
+   "spec": "?Trek Madone Gen 8~madone.*gen(eration)? ?8",
+   "date": "2026-12-30"
   }
  },
  "stopped": "",
  "problems": [
-  "skoda-superb-combi-2026：RuntimeError cirrussearch-too-busy-error",
-  "trek-madone*gen-8：RuntimeError cirrussearch-too-busy-error"
+  "lexus-is-2026：沒有合適的照片",
+  "m-benz-s-class-2026：沒有合適的照片",
+  "trek-madone*gen-8：沒有合適的照片"
  ]
 }
