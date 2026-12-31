@@ -6,6 +6,7 @@
 # 以 ? 開頭的是搜尋條件（搜尋字 ~ 檔名必須符合的規則），由 photos.py 自動找。找不到就留空。
 # 用 || 隔開可以放備案，前面的找不到才用後面的。
 # 代號裡的 * 代表任意文字，可以一次對應同一車架的多款車。
+
 # 汽車
 Toyota Corolla Cross | toyota-corolla-cross-2026 | 2024 Toyota Corolla Cross HEV Premium Luxury.jpg
 Toyota RAV4 | toyota-rav4-2027 | 2026 Toyota Rav4 XLE Premium in Wind Chill Pearl, front right, 2026-10-27.jpg
@@ -82,7 +83,7 @@ Subaru WRX | subaru-wrx-2026 | 2022 Subaru WRX front.jpg
 Subaru BRZ | subaru-brz-2027 | Subaru BRZ S (3BA-ZD8) front.jpg
 Suzuki Swift | suzuki-swift-2026 | Suzuki SWIFT HYBRID MZ (5AA-ZCEDS) front.jpg
 Suzuki Jimny | suzuki-jimny-2026 | Suzuki Jimny SIERRA JC (3BA-JB74W-GJCR-J) front.jpg
-Suzuki S-Cross | suzuki-sx4-s-cross-2026 | 2022 Suzuki SX4 S-Cross AllGrip Hybrid 04.jpg
+Suzuki S-Cross | suzuki-sx4-s-cross-2026 | Suzuki S-Cross 1.5 Dualjet Hybrid Comfort (II) – f 17042025.jpg
 Suzuki Vitara | suzuki-vitara-2026 | 2024 Suzuki Vitara (4th generation) IMG 1890.jpg
 Suzuki e Vitara | suzuki-e-vitara-2026 | 2025 Suzuki e Vitara front view.jpg
 Volkswagen Golf | volkswagen-golf-2026 | Volkswagen Golf VIII Facelift IMG 8947.jpg
@@ -99,7 +100,7 @@ Volkswagen ID. Buzz | volkswagen-id-buzz-2026 | 2022 Volkswagen ID. Buzz front v
 Škoda Kamiq | skoda-kamiq-2027 | Škoda Kamiq Facelift IMG 8638.jpg
 Škoda Karoq | skoda-karoq-2027 | Skoda Karoq Facelift 1X7A0318.jpg
 Škoda Kodiaq | skoda-kodiaq-2026 | Škoda Kodiaq II IMG 9433.jpg
-Škoda Superb Combi | skoda-superb-combi-2026 | ?Skoda Superb Combi IV~superb combi.*\(iv\).*[–-] f \d||?Škoda Superb IV Combi~superb iv combi(?!.*9431)
+Škoda Superb Combi | skoda-superb-combi-2026 | Škoda Superb IV Combi IMG 9431.jpg
 Lexus NX | lexus-nx-2026 | Lexus NX 350h AWD Premium AAZH20 Sonic Quartz (1).jpg
 Lexus ES | lexus-es-2026 | ?Lexus ES 2026~lexus es.*(2025|2026|2027|350e|500e)||?Lexus ES 350e~lexus es ?(350e|500e)
 Lexus LBX | lexus-lbx-2026 | Lexus LBX"Cool" (6AA-MAYH10-AWXMB(C)) front.jpg
@@ -148,6 +149,7 @@ Porsche Cayenne | porsche-cayenne-2027 | ?Porsche Cayenne Facelift~^(?!.*(coup|e
 Porsche Taycan | porsche-taycan-2027 | ?Porsche Taycan facelift 2024~porsche taycan(?!.*(turismo)).*(facelift|2024|2025)
 Porsche Panamera | porsche-panamera-2027 | Porsche Panamera 4 (2024) (53623960658) (cropped).jpg
 Porsche 911 Carrera | porsche-911-carrera-2027 | ?Porsche 911 992.2 Carrera~porsche.*(992\.2|992 ?ii|992.*facelift)
+
 # 公路車與三鐵車（同一車架外觀相同，塗裝與零件可能不同）
 Specialized Tarmac SL8 | specialized-tarmac-sl8* | ?Specialized Tarmac SL8~tarmac sl ?8
 Specialized S-Works Tarmac SL8 | specialized-s-works-tarmac-sl8* | ?Specialized S-Works Tarmac SL8~tarmac sl ?8
@@ -242,6 +244,7 @@ Trek Domane AL 5 Gen 4 | trek-domane-al-5-gen-4 |
 Trek Domane AL 4 Gen 4 | trek-domane-al-4-gen-4 | 
 Trek Domane AL 2 Gen 4 | trek-domane-al-2-gen-4 | 
 Trek Speed Concept SLR 7 AXS | trek-speed-concept-slr-7-axs | 
+
 # 輪組
 Giant SLR 0 50 | giant-slr-0-50 | 
 Giant SLR 1 50 | giant-slr-1-50 | 

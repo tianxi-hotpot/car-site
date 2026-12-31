@@ -105,6 +105,8 @@ def run(fetch=links, today=None):
     for k, v in dict(yahoo={}, links={}, patch={}, added=[], news=[], fails=0).items():
         auto.setdefault(k, v)
     known = {family_of(c): c for c in base}
+    # 12 月 28、30 日誤判成新品的兩款 Canyon 補貨車，從動態裡移除
+    auto['news'] = [n for n in auto['news'] if not re.search(r'/ultimate-cfr-(axs/4071|di2/4069)\.html$', n['src'])]
     found, failed, ok = [], [], []
 
     def read(label, url):
@@ -175,6 +177,10 @@ def run(fetch=links, today=None):
             return []
         ok.append(f'{label} {len(now)} 項')
         auto['links'][url] = list(dict.fromkeys([*now, *(seen or [])]))[:600]
+        if 'canyon.com' in url and seen:
+            # 只列有庫存的車，補貨會讓舊款重新出現；商品編號比看過的都大才算新品
+            top = max(int(k.split('/')[-1]) for k in seen)
+            return [v for k, v in now.items() if int(k.split('/')[-1]) > top]
         return [] if seen is None else [v for k, v in now.items() if k not in seen]
 
     def article(u, t):
