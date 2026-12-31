@@ -90,12 +90,21 @@
 "src":"https://cars.tvbs.com.tw/car-news/343335"
 },
 {
-"date":"2027-01",
+"date":"2027-01-06",
 "kind":"汽車",
 "status":"預告",
 "title":"Honda Fit 小改款",
 "price":"未公布",
-"note":"1 月 6 日有媒體活動，U-CAR 推測屆時發表",
-"src":"https://news.u-car.com.tw/news/article/90610"
+"note":"1 月 6 日發表，1 月 9 日展示中心上市",
+"src":"https://news.u-car.com.tw/news/article/90628"
+},
+{
+"date":"2027-01-15",
+"kind":"汽車",
+"status":"預告",
+"title":"BMW X5／iX5 大改款",
+"price":"iX5 接單價 398 萬起，X5 未公布",
+"note":"1 月 15 日上市；iX5 60 xDrive 578 hp，續航約 850 公里（WLTP）",
+"src":"https://news.u-car.com.tw/news/article/90622"
 }
 ]
