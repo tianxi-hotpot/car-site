@@ -1490,16 +1490,6 @@ false,
 "added": [],
 "news": [
 {
-"date": "2026-12-30",
-"kind": "自行車",
-"status": "上架",
-"title": "Canyon Ultimate CFR Di2 Only available in 2XS | M PACE Bar",
-"price": "",
-"note": "Canyon 官網新增",
-"src": "https://www.canyon.com/en-tw/road-bikes/race-bikes/ultimate/cfr/ultimate-cfr-di2/4069.html",
-"auto": 1
-},
-{
 "date": "2026-12-29",
 "kind": "汽車",
 "status": "上架",
@@ -1507,16 +1497,6 @@ false,
 "price": "124.9 萬",
 "note": "Yahoo 汽車新增的車款",
 "src": "https://autos.yahoo.com.tw/new-cars/model/nissan-qashqai-2027",
-"auto": 1
-},
-{
-"date": "2026-12-28",
-"kind": "自行車",
-"status": "上架",
-"title": "Canyon Ultimate CFR AXS PACE Bar",
-"price": "",
-"note": "Canyon 官網新增",
-"src": "https://www.canyon.com/en-tw/road-bikes/race-bikes/ultimate/cfr/ultimate-cfr-axs/4071.html",
 "auto": 1
 }
 ],
